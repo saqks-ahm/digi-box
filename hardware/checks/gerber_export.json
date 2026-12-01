@@ -1,0 +1,179 @@
+{
+  "generated_UTC": "2026-12-01T08:10:22.618792+00:00",
+  "generator": "Windows KiCad CLI 10.0.8",
+  "revision": "v1.0",
+  "source_sha256": {
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842"
+  },
+  "native_CAD_modified": false,
+  "archive": "hardware/digi_box_v1.0_gerbers.zip",
+  "archive_sha256": "6303e27138a1ec6906de6e2b561e9b7cacbe3fe2d3e069172255dfb97e47b646",
+  "archive_bytes": 162547,
+  "members_sha256": {
+    "digi_box-B_Cu.gbl": "7c2735dae07ebcfa971b9ce9b730d3b005c304730159d9f1b02f1be91d5ac06a",
+    "digi_box-B_Mask.gbs": "9dd6a39af2a6788be7e01e5a34c3b15f91b1634e12d78c09f11d5533f1e1d03f",
+    "digi_box-B_Silkscreen.gbo": "6dbbdb3b3a155716730c032bbe79c2dce8d896239d0752e80704d15716bd51c8",
+    "digi_box-Edge_Cuts.gm1": "079f81050ea0669bbe6fe227c2ac21259521db27e4cdb5270efcf70907260068",
+    "digi_box-F_Cu.gtl": "a75492096b9d7f9d632612dd535410ec9ad14d847e77db205246a7b467dc609d",
+    "digi_box-F_Mask.gts": "4998abcbb3182e18e2f4a825b7d699448b53604194f19bd2a335d416d52a6469",
+    "digi_box-F_Silkscreen.gto": "36859439eb15617bf2c4e163edeb559729cc88f19eb38b63cff7faf8f3d52363",
+    "digi_box-NPTH.drl": "315634f3c06ddd803d328f69e066f2d28d001cde80ef8bc3f908561d788248dd",
+    "digi_box-PTH.drl": "b24c5712a02f18d67d5e94817e43eab4dfadfad601302d73926b00dd6085fd5d",
+    "digi_box-job.gbrjob": "2f4aa130cf9d4c32a23f12e213f22bb1bfdf8f30f76613a07c90db3e633284b5"
+  },
+  "settings": {
+    "gerber_format": "X2, 4.6 mm, Protel extensions",
+    "layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.SilkS"
+    ],
+    "drill_format": "Excellon, mm, decimal, separate PTH/NPTH",
+    "origin": "absolute, common to all files",
+    "mirrored": false,
+    "negative_copper": false,
+    "subtract_soldermask_from_silkscreen": true,
+    "zone_refill": "DRC --refill-zones and Gerber export --check-zones; native CAD not saved",
+    "paste_layers": "Not included in bare-PCB package; no stencil requested"
+  },
+  "verification": {
+    "native_DRC": "hardware/checks/gerber_drc.json",
+    "native_DRC_sha256": "149790272342c665c78b6154108e05467e1130cecc7cc7fdb31cdd1e8d7e5312",
+    "DRC_violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "native_ignored_DRC_categories_unchanged": true,
+    "gerber_analyzer_findings": [],
+    "gerber_analyzer_summary": {
+      "total_findings": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "gerber_analyzer_trust_summary": {
+      "total_findings": 0,
+      "trust_level": "high",
+      "by_confidence": {
+        "deterministic": 0,
+        "heuristic": 0,
+        "datasheet_backed": 0
+      },
+      "by_evidence_source": {
+        "datasheet": 0,
+        "topology": 0,
+        "heuristic_rule": 0,
+        "symbol_footprint": 0,
+        "bom": 0,
+        "geometry": 0,
+        "api_lookup": 0
+      },
+      "provenance_coverage_pct": null
+    },
+    "layer_completeness": {
+      "found_layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.SilkS",
+        "Edge.Cuts",
+        "F.Cu",
+        "F.Mask",
+        "F.SilkS"
+      ],
+      "expected_layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.SilkS",
+        "Edge.Cuts",
+        "F.Cu",
+        "F.Mask",
+        "F.SilkS"
+      ],
+      "missing": [],
+      "extra": [],
+      "has_pth_drill": true,
+      "has_npth_drill": true,
+      "complete": true,
+      "source": "gbrjob"
+    },
+    "layer_alignment": {
+      "aligned": true,
+      "issues": [],
+      "layer_extents": {
+        "B.Cu": {
+          "width": 98.5,
+          "height": 78.5
+        },
+        "B.Mask": {
+          "width": 92.54,
+          "height": 73.0
+        },
+        "B.SilkS": {
+          "width": 92.54,
+          "height": 73.0
+        },
+        "Edge.Cuts": {
+          "width": 100.0,
+          "height": 80.0
+        },
+        "F.Cu": {
+          "width": 98.5,
+          "height": 78.5
+        },
+        "F.Mask": {
+          "width": 92.54,
+          "height": 74.05
+        },
+        "F.SilkS": {
+          "width": 97.156,
+          "height": 78.613
+        },
+        "drill_NPTH": {
+          "width": 90.0,
+          "height": 70.0
+        },
+        "drill_PTH": {
+          "width": 94.0,
+          "height": 72.0
+        }
+      }
+    },
+    "outline_mm": [
+      100.0,
+      80.0
+    ],
+    "outline_closed": true,
+    "outline_centerlines_match_native": true,
+    "all_holes_match_native_at_export_precision": true,
+    "drill_coordinate_resolution_mm": 0.001,
+    "maximum_native_to_drill_quantization_mm": 1e-06,
+    "hole_counts": {
+      "PTH": 142,
+      "NPTH": 4
+    },
+    "minimum_drill_mm": 0.4,
+    "zip_integrity": true,
+    "archive_members_verified": 10
+  },
+  "job_size_note": "Native job metadata reports 100.05 x 80.05 mm including the 0.05 mm outline stroke; the closed cutting centerlines are exactly 100 x 80 mm.",
+  "ordering_spec": {
+    "layers": 2,
+    "material": "FR-4",
+    "nominal_thickness_mm": 1.6,
+    "mask": "green",
+    "silkscreen": "white",
+    "nominal_outer_copper_um": 35,
+    "native_finish": "HASL lead-free"
+  },
+  "scope": "Native export integrity and geometry checks only; no fabrication order, purchased-part/enclosure qualification, or prototype approval.",
+  "fabrication_order_placed": false,
+  "physical_qualification_complete": false,
+  "fabrication_released": false
+}

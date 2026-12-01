@@ -6,6 +6,8 @@ Open[digi_box.kicad_pro](digi_box.kicad_pro). The saved[schematic](digi_box.kica
 |---|---|
 | [digi_box_schematic.pdf](digi_box_schematic.pdf) | Single fully wired IECschematic |
 | [digi_box_pcb_layout.pdf](digi_box_pcb_layout.pdf) | Front and mirrored-back PCBdrawings |
+| [digi_box_v1.0_gerbers.zip](digi_box_v1.0_gerbers.zip) | Seven Gerber layers, separate PTH/NPTH drills and native Gerber job file |
+| [checks/gerber_export.json](checks/gerber_export.json) | Export hashes, fresh DRC and native outline/hole comparison |
 | `DigiBox.kicad_sym`, `DigiBox.pretty/` | Required custom symbols/footprints |
 | `sym-lib-table`, `fp-lib-table` | Required project library mappings |
 | [checks/project_review.md](checks/project_review.md) | Current whole-project audit and limits |
@@ -16,6 +18,8 @@ The100 × 80 mm, two-layer1.6mm board has55 functional positions, four M3 holes,
 
 GND_PC/GND_RADIO remain separate across the full-height3 mm copper keepout. J105speaker input floats. CATD+-only mechanical-panel switching remains the agreed topology; it is not a qualified USBdifferential channel and direct CATground is the conductive isolation exception. The radio-side PTTdriver uses an independent protected1S18650, not USBpower.
 
-[Complete pin list](../18_COMPLETE_PCB_CONNECTION_LIST.md), [components](../03_BOM_AND_COMPONENTS.md), [open qualification](../06_OPEN_ISSUES_AND_VERIFICATION.md). No Gerbers/fabrication release exists.
+[Complete pin list](../18_COMPLETE_PCB_CONNECTION_LIST.md), [components](../03_BOM_AND_COMPONENTS.md), [open qualification](../06_OPEN_ISSUES_AND_VERIFICATION.md). Gerbers and drills are exported; no fabrication order or physical qualification is implied.
+
+The ZIP contains only the ten native manufacturing files, without nested folders. Copper, mask, silkscreen, outline and drills use a common absolute origin. Every hole matches the saved PCB at the Excellon export precision; the cutting outline is exactly 100 × 80 mm. Native job metadata includes the outline stroke in its 100.05 × 80.05 mm bounding box. Use the `Edge.Cuts` centerlines for the physical board size. Order settings: two-layer FR-4, nominal 1.6 mm, green mask, white silkscreen, 35 µm outer copper and lead-free HASL. Paste/stencil files are outside this bare-PCB package. Native CAD and existing drawing PDFs were not changed by export.
 
 `checks/` contains current evidence and an approved placement baseline; `datasheets/` contains central manufacturer references/final extractions; `tools/` contains [documented exporters and checks](tools/README.md). There is no separate exports or version-copy directory. PDFs remain A4 landscape without page-size filename suffixes. Superseded proposals/review runs, intermediate extraction tasks and redundant previews were removed.

@@ -158,7 +158,7 @@
     "native_CAD_common_basename": "digi_box",
     "page_size_in_filenames": false
   },
-  "status": "v1.0 circuit frozen; PCB routed and ground pours filled; physical/fabrication qualification open",
+  "status": "v1.0 circuit frozen; PCB routed; Gerbers and drills exported and checked; physical/fabrication qualification open",
   "current_design_authority": "hardware/digi_box.kicad_sch",
   "hardware": {
     "main_project": "hardware/digi_box.kicad_pro",
@@ -167,7 +167,9 @@
     "schematic_PDF": "hardware/digi_box_schematic.pdf",
     "PCB_PDF": "hardware/digi_box_pcb_layout.pdf",
     "schematic_checks": "hardware/checks/summary.json",
-    "PCB_checks": "hardware/checks/pcb_routing.json"
+    "PCB_checks": "hardware/checks/pcb_routing.json",
+    "fabrication_archive": "hardware/digi_box_v1.0_gerbers.zip",
+    "fabrication_checks": "hardware/checks/gerber_export.json"
   },
   "board": {
     "outline_mm": [

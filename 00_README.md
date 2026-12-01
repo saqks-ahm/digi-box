@@ -9,6 +9,8 @@ The current design is a USB-connected digital-mode interface for uBITX v5 and si
 | Editable routed board | [digi_box.kicad_pcb](hardware/digi_box.kicad_pcb) |
 | Schematic drawing | [digi_box_schematic.pdf](hardware/digi_box_schematic.pdf) |
 | Front/back PCB drawing | [digi_box_pcb_layout.pdf](hardware/digi_box_pcb_layout.pdf) |
+| Gerber and drill package | [digi_box_v1.0_gerbers.zip](hardware/digi_box_v1.0_gerbers.zip) |
+| Manufacturing export checks | [gerber_export.json](hardware/checks/gerber_export.json) |
 | Project audit | [project_review.md](hardware/checks/project_review.md) |
 | Every component and pin | [complete connection list](18_COMPLETE_PCB_CONNECTION_LIST.md) |
 | Remaining qualification | [open issues](06_OPEN_ISSUES_AND_VERIFICATION.md) |
@@ -19,7 +21,7 @@ The hub, soundcard, UART and CAT USB interface remain separate modules/cables. T
 
 The single selector is CAT / PTT / OFF. It switches CATD+only and hardware-PTT optical/red feed; CATVBUS,D−,ground and shield remain continuous. Stop software CAT transmission before OFF. Direct CAT USB is a conductive exception to the audio/PTT isolation.
 
-This is not a fabrication release or proof of universal module/radio compatibility. The CAT switch harness, actual modules/startup/power budget, purchased-part fit, enclosure and prototype audio/PTT/RF performance remain unqualified. No Gerbers have been generated.
+The Gerber/drill package has been exported using Windows KiCad 10.0.8 and checked against the unchanged native PCB. This is not a fabrication release or proof of universal module/radio compatibility. The CAT switch harness, actual modules/startup/power budget, purchased-part fit, enclosure and prototype audio/PTT/RF performance remain unqualified.
 
 ## Project organization
 
