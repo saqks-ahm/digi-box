@@ -1,0 +1,29 @@
+{
+  "purpose": "Exact original project-local skill versions; installed files are not tracked going forward.",
+  "source": {
+    "type": "local_git_snapshot",
+    "commit": "7d2aea2963966619f3aefd46f603d6fdd550ada0",
+    "upstream_reference": "https://github.com/aklofas/kicad-happy",
+    "upstream_reference_basis": "URL embedded in installed kicad/scripts/export_issues.py; installation origin/release not independently recorded.",
+    "upstream_revision": null
+  },
+  "restore_command": "git restore --source=7d2aea2963966619f3aefd46f603d6fdd550ada0 --worktree -- .agents/skills/",
+  "skills": {
+    "bom": {
+      "path": ".agents/skills/bom",
+      "git_tree": "8e61d8ba5627abf4ebd36b8e244d91ffe434186d"
+    },
+    "datasheets": {
+      "path": ".agents/skills/datasheets",
+      "git_tree": "b41d68671f6f16d72d27747b8909a147dcd5f42c"
+    },
+    "kicad": {
+      "path": ".agents/skills/kicad",
+      "git_tree": "7f04458a7eed2a6f4c9521ba219c8cd79549ed37"
+    },
+    "spice": {
+      "path": ".agents/skills/spice",
+      "git_tree": "2a5df0cd7c121ac69cc1a139ecc80e96fad8d809"
+    }
+  }
+}

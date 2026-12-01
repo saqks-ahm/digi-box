@@ -235,7 +235,8 @@ The four `system_*.cir` decks,source/deck hashes,full numerical summaries and pl
                'physical_qualification':False,'schematic_modified':False,
                'report_pdf_pages':len(pages),'report_paper_mm':[297,210],
                'outputs_sha256':{name:hashlib.sha256((OUT/name).read_bytes()).hexdigest()
-                                  for name in ['system_report.md','simulation_report.pdf','system_audio_response.png','system_results.json','system_plot_data.json','system_control.cpp','system_control_results.json','system_reference.json']}}
+                                  for name in ['system_report.md','simulation_report.pdf','system_audio_response.png','system_results.json','system_control.cpp','system_control_results.json','system_reference.json']},
+               'regenerable_inputs_sha256':{'system_plot_data.json':hashlib.sha256((OUT/'system_plot_data.json').read_bytes()).hexdigest()}}
     (OUT/'system_receipt.json').write_text(json.dumps(integrity,indent=2)+'\n')
     print(json.dumps({'electrical_cases':total,'control_tests':control['stock_control_fragment_tests'],
                       'A4_landscape_report_pages':len(pages),'PTT_active_max_V':worst_ptt},indent=2))

@@ -38,3 +38,9 @@ Run these in order after a real schematic/layout edit:
 Optional PDF/plot dependencies are listed in `requirements.txt`; install them in the Python environment used for those exporters (`python -m pip install -r hardware/tools/requirements.txt`). No project code depends on a hardcoded `/tmp` package installation. The native checks and portable project audit do not require these plotting packages.
 
 The present generated PDFs remain A4 landscape. Required custom libraries and the approved placement baseline stay in the project; disposable editor caches and preview copies do not. Frozen v1.0CAD changes require engineering review; a clean repository audit alone is not fabrication release.
+
+## Local generated files
+
+Git retains reviewed ERC/DRC, source bindings, component/package checks, simulation summaries and report snapshots. `.gitignore` lists routine analysis intermediates that remain local. Installed `.agents/skills/` tools are also local; the root `skills.lock.json` records their exact original snapshot.
+
+After a checkout, `check_project.py` works without those optional intermediates. Retained receipts distinguish required evidence from local intermediate hashes; a present intermediate must still match its recorded hash. `simulate_system.py` regenerates `checks/simulation/system_plot_data.json`, required as input to `report_system_simulation.py`. `simulate_circuit.py` regenerates `checks/simulation/audio_response.csv`. Run the corresponding simulation before regenerating its plots/report on a fresh checkout. `check_project.py` regenerates its own ignored `checks/project_integrity.json` report.

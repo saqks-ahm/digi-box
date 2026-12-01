@@ -17,9 +17,11 @@
     "simulation_report.pdf": "fad2644400db37989d8ef43e1e2f80b22926226f4520aa07edfebfd47bc761e5",
     "system_audio_response.png": "46d1c0b186ba369c84278ff8e71e4a94e08e3e9073afe273e30cb01a557c3955",
     "system_results.json": "dea19d32cf10a15b59e7615a9fa7603030d177e649d4f84af8b677b2f78cc31d",
-    "system_plot_data.json": "37b57d13b0d5e02ab56475847a6c49092e75bba3deaccfce55a41e6ed9dfcf9d",
     "system_control.cpp": "11095dbea85dbf2a87e2a1fad501f76432a5c9ef5bc0152fdf186e787db67640",
     "system_control_results.json": "48621139ed6b638e5b10814a25521be0664038dd4f90960688dfaac3563c5e8d",
     "system_reference.json": "559c266eb23509b1386aaddb25dea3323b70fc559490add0da1e88408f46ab84"
+  },
+  "regenerable_inputs_sha256": {
+    "system_plot_data.json": "37b57d13b0d5e02ab56475847a6c49092e75bba3deaccfce55a41e6ed9dfcf9d"
   }
 }

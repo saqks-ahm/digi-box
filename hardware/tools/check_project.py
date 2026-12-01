@@ -56,6 +56,10 @@ def main():
         for name,expected in data[key].items():
             p=base/name
             if not p.is_file() or digest(p)!=expected:errors.append(f'Stale/missing bound output: {record} -> {name}')
+        for name,expected in data.get('regenerable_inputs_sha256',{}).items():
+            p=base/name
+            if p.exists() and (not p.is_file() or digest(p)!=expected):
+                errors.append(f'Stale local intermediate: {record} -> {name}')
     for record in ['hardware/checks/pcb_routing.json','hardware/checks/mechanical_fit.json','hardware/checks/pcb_geometry.json']:
         data=json.loads((ROOT/record).read_text())
         if data['source_sha256']!=manifest['source_sha256']:errors.append('Stale native audit: '+record)
@@ -63,6 +67,10 @@ def main():
     for name,expected in receipt['artifacts_sha256'].items():
         p=ROOT/name
         if not p.is_file() or digest(p)!=expected:errors.append('Stale routing binding: '+name)
+    for name,expected in receipt.get('local_artifacts_sha256',{}).items():
+        p=ROOT/name
+        if p.exists() and (not p.is_file() or digest(p)!=expected):
+            errors.append('Stale local routing intermediate: '+name)
     for path in [HARDWARE/'digi_box_schematic.pdf',HARDWARE/'digi_box_pcb_layout.pdf',HARDWARE/'checks/simulation/simulation_report.pdf']:
         if not path.is_file():errors.append('Missing drawing: '+str(path.relative_to(ROOT)))
     for path in files:
@@ -71,7 +79,8 @@ def main():
             errors.append('Page size in generated filename: '+str(path.relative_to(ROOT)))
     groups=defaultdict(list)
     for path in files:
-        if path.resolve()!=args.output.resolve():groups[digest(path)].append(str(path.relative_to(ROOT)))
+        if path.resolve()!=args.output.resolve() and path.suffix not in ['.kicad_prl','.pyc','.bak','.lck']:
+            groups[digest(path)].append(str(path.relative_to(ROOT)))
     duplicate=[v for v in groups.values() if len(v)>1]
     if duplicate:errors.append('Exact duplicate files: '+json.dumps(duplicate))
     drc=json.loads((HARDWARE/'checks/pcb_routing_drc.json').read_text())

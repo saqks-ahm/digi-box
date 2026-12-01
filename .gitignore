@@ -9,6 +9,20 @@ __pycache__/
 *-backups/
 .venv/
 
+# Installed tools: exact local versions are recorded in skills.lock.json.
+/.agents/skills/
+
+# Routine analysis intermediates; reviewed evidence remains tracked.
+/hardware/checks/capability_mode.json
+/hardware/checks/cross_analysis.json
+/hardware/checks/cross_verification.json
+/hardware/checks/parasitics.json
+/hardware/checks/review_delta.json
+/hardware/checks/thermal_analysis.json
+/hardware/checks/project_integrity.json
+/hardware/checks/simulation/system_plot_data.json
+/hardware/checks/simulation/audio_response.csv
+
 # Machine-local settings and credentials
 /.aws/
 /.codex/
