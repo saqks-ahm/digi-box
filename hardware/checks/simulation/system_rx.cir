@@ -1,0 +1,120 @@
+Connected RX: v5 speaker coupling to native Digi Box / assumed USB ADC
+* From native KiCad XML; source SHA256 c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421
+* n0 = +5V_PC
+* n1 = /TX_DRIVE
+* n2 = /TX_MONO
+* n3 = BAT_RADIO
+* 0 = GND_PC
+* n5 = GND_RADIO
+* n6 = Net-(C1-Pad1)
+* n7 = Net-(C2-Pad1)
+* n8 = Net-(C101-Pad2)
+* n9 = Net-(C102-Pad2)
+* n10 = Net-(C103-Pad1)
+* n11 = Net-(C103-Pad2)
+* n12 = Net-(J2-HIGH)
+* n13 = Net-(J2-WIPER)
+* n14 = Net-(J101-L)
+* n15 = Net-(J101-R)
+* n16 = Net-(J102-MIC)
+* n17 = Net-(J103-DTR#)
+* n18 = Net-(J103-RTS#)
+* n19 = Net-(J104-MIC)
+* n20 = Net-(J104-PTT#)
+* n21 = Net-(J105-SPK_+)
+* n22 = Net-(J105-SPK_-)
+* n23 = Net-(J106-GRN_A)
+* n24 = Net-(J106-RED_A)
+* n25 = Net-(J107-CAT_D+_IN)
+* n26 = Net-(J107-CAT_D+_OUT)
+* n27 = Net-(J107-DRIVE)
+* n28 = Net-(J107-FEED)
+* n29 = Net-(J110-D-)
+* n30 = Net-(J110-SHIELD)
+* n31 = Net-(J110-VBUS)
+* n32 = Net-(JP1-Pad4)
+* n33 = Net-(JP1-Pad6)
+* n34 = Net-(JP2-Pad2)
+* n35 = Net-(JP2-Pad4)
+* n36 = Net-(JP2-Pad6)
+* n37 = Net-(JP3-Pad2)
+* n38 = Net-(JP4-Pad2)
+* n39 = Net-(Q1-B)
+* n40 = Net-(Q2-B)
+* n41 = Net-(Q3-B)
+* n42 = Net-(Q3-C)
+* n43 = Net-(Q3-E)
+* n44 = Net-(R101-Pad1)
+* n45 = Net-(U1-A)
+* n46 = Net-(U1-E)
+* n47 = unconnected-(J107-SPARE-Pad3)
+* n48 = unconnected-(J107-SPARE-Pad5)
+* n49 = unconnected-(U1-B-Pad6)
+* n50 = unconnected-(U1-NC-Pad3)
+.param radio=12 lm=2.8 rdc=66 lleak=0.014 rloss=9k ratio=1
+.param txpot=0.25 rxpot=1 amp=0.1 rsource=100 micbias=2 rbias=2.2k
+.param adcfs=0.1 speakerload=1e12
+.param rsens=1e12 rnorm=1m rstrong=1e12 biaslink=1e12
+.model RADIO3904 NPN(IS=1e-14 BF=150 VAF=80 CJE=10p CJC=4p TF=0.4n)
+.model MUTE7000 NMOS(VTO=2 KP=0.08 LAMBDA=0.02)
+.model RADIO_D D(IS=1e-10 N=1.5)
+.model RELAY_SW SW(RON=0.1 ROFF=1e12 VT=6 VH=0.1)
+.options reltol=1e-4 abstol=1e-12 vntol=1e-7 method=gear maxord=2
+VRG rg 0 0
+VRADIO radio12 rg {radio}
+VTR radio_tr rg 0
+* Radio detector source/volume and LM386 are bounded behavioral models.
+VRX detector rg DC 0 AC 0.05 SIN(0 {amp*sqrt(2)/20} 1500)
+RR70 detector volh 1k
+Rvolhigh volh volm 1m
+Rvolume volm rg 10k
+Rlm_input volm rg 50k
+CR78 volm rg 1n
+RR78 radio_tr mute_gate 100k
+DD14 radio_tr mute_gate RADIO_D
+CR79 mute_gate rg 1u
+MQ74 volh mute_gate rg rg MUTE7000
+RR71 radio12 lm_supply 100
+CR71 lm_supply rg 47u
+* Output swing, output impedance and supply draw are estimates, not TI SPICE.
+Blm lm_ideal rg V={max(0.6,min(v(lm_supply,rg)-0.6,v(lm_supply,rg)/2+20*v(volm,rg)))}
+Rlm_out lm_ideal lm_out 1
+Blm_supply lm_supply rg I={0.004+max(0,i(Vspksense))}
+CR74 lm_out spk_after 47u
+Vspksense spk_after n21 0
+Vspkreturn n22 rg 0
+Rheadphone n21 rg {speakerload}
+RR76 lm_out zobel_mid 4.7
+CR75 zobel_mid rg 0.1u
+RJP1_s n21 n10 {rsens}
+RJP1_n n21 n32 {rnorm}
+RJP1_h n21 n33 {rstrong}
+RJP2_s n22 n34 {rsens}
+RJP2_n n22 n35 {rnorm}
+RJP2_h n22 n36 {rstrong}
+R4 n32 n10 1000
+R15 n35 n34 1000
+R9 n33 n10 4700
+R16 n36 n34 4700
+C103 n10 n11 1e-05
+R5 n12 0 680
+R6 n13 n7 100
+C2 n7 n16 1e-05
+C4 n16 0 1e-09
+R144 n38 0 2200
+Rbiaslink n16 n38 {biaslink}
+Rrxlow n13 0 {max(1m,rxpot*10000.0)}
+Rrxhigh n12 n13 {max(1m,(1-rxpot)*10000.0)}
+RT2p n11 T2p {rdc}
+RT2s n12 T2s {rdc}
+LT2p T2p n34 {lm}
+LT2s T2s 0 {lm*ratio*ratio}
+KT2 LT2p LT2s {sqrt(1-lleak/lm)}
+RT2loss T2p n34 {rloss}
+VMICBIAS card_bias 0 {micbias}
+Rcardbias card_bias n16 {rbias}
+Cadc n16 adc_in 1u
+Radc adc_in adc_ref 50k
+VADCREF adc_ref 0 1.65
+Badc adc_clipped 0 V={max(-adcfs*sqrt(2),min(adcfs*sqrt(2),v(adc_in,adc_ref)))}
+.end

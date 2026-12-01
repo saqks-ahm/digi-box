@@ -1,0 +1,22 @@
+# Local state and temporary build products
+__pycache__/
+*.py[cod]
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+.venv/
+
+# Machine-local settings and credentials
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

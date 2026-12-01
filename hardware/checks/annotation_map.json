@@ -1,0 +1,13 @@
+{
+  "Q_PC": "Q1",
+  "Q_RAD": "Q2",
+  "U_OPTO": "U1",
+  "C_RADIO": "C110",
+  "R_LED": "R112",
+  "R_POWER_LED": "R113",
+  "R_PTT_LED": "R114",
+  "R_RADIO_BASE": "R115",
+  "R_RADIO_BE": "R116",
+  "R_UART_SINK": "R110",
+  "R_REF_BOTTOM": "R111"
+}

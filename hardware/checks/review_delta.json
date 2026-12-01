@@ -1,0 +1,16 @@
+{
+  "diff_version": "1.0",
+  "analyzer_type": "pcb",
+  "base_file": "/tmp/digibox-project-refactor/before/hardware/checks/pcb_routing_analysis.json",
+  "head_file": "hardware/checks/pcb_routing_analysis.json",
+  "has_changes": false,
+  "summary": {
+    "total_changes": 0,
+    "added": 0,
+    "removed": 0,
+    "modified": 0,
+    "metric_changes": [],
+    "severity": "none"
+  },
+  "diff": {}
+}

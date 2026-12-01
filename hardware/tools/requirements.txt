@@ -1,0 +1,4 @@
+# Versions used to verify PDF/plot exporters; Python 3.11 or newer.
+pypdfium2==5.15.2
+matplotlib==3.11.2
+numpy==2.4.6

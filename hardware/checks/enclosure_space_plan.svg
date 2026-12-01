@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="297" height="210" fill="white"/>
+<g font-family="sans-serif" fill="#182633">
+<text x="50" y="10" font-size="5">Digi Box v1.0 — provisional enclosure space plan</text>
+<text x="50" y="16" font-size="3.2">Usable internal dimensions; module packing and enclosure selection pending</text>
+<path d="M50 26V21H230V26 M50 23H230" fill="none" stroke="#34495e" stroke-width=".3"/>
+<text x="140" y="21" text-anchor="middle" font-size="3.3">180 mm</text>
+<rect x="50" y="30" width="180" height="140" fill="none" stroke="#263e50" stroke-width=".6"/>
+<rect x="50" y="30" width="180" height="25" fill="#e8eff7" stroke="#587088" stroke-width=".25"/>
+<rect x="50" y="145" width="180" height="25" fill="#e8eff7" stroke="#587088" stroke-width=".25"/>
+<text x="140" y="42" text-anchor="middle" font-size="4">FRONT: controls / sockets / selector</text>
+<text x="140" y="49" text-anchor="middle" font-size="3.2">25 mm provisional hardware allowance</text>
+<text x="140" y="157" text-anchor="middle" font-size="4">REAR: USB / cable hardware</text>
+<text x="140" y="164" text-anchor="middle" font-size="3.2">25 mm provisional hardware allowance</text>
+<rect x="50" y="55" width="110" height="90" fill="#f1f8f3" stroke="#688575" stroke-width=".3"/>
+<rect x="55" y="60" width="100" height="80" fill="#d2e9da" stroke="#286047" stroke-width=".6"/>
+<g fill="white" stroke="#286047" stroke-width=".4"><circle cx="60" cy="65" r="1.6"/><circle cx="150" cy="65" r="1.6"/><circle cx="60" cy="135" r="1.6"/><circle cx="150" cy="135" r="1.6"/></g>
+<text x="105" y="94" text-anchor="middle" font-size="4.8">100 × 80 mm PCB</text>
+<text x="105" y="103" text-anchor="middle" font-size="3.5">110 × 90 mm mounting bay</text>
+<text x="105" y="111" text-anchor="middle" font-size="3.2">90 × 70 mm M3 hole pattern</text>
+<text x="105" y="119" text-anchor="middle" font-size="3.2">PCB bay height: allow 40 mm</text>
+<rect x="160" y="55" width="70" height="90" fill="#fff2d7" stroke="#997637" stroke-width=".3"/>
+<text x="195" y="85" text-anchor="middle" font-size="4.2">Accessory bay</text>
+<text x="195" y="94" text-anchor="middle" font-size="3.8">70 × 90 mm</text>
+<text x="195" y="106" text-anchor="middle" font-size="3.2">Hub / UART / sound card</text>
+<text x="195" y="113" text-anchor="middle" font-size="3.2">Battery and cables</text>
+<text x="195" y="124" text-anchor="middle" font-size="3.2" fill="#8b4c22">Packing not verified</text>
+<path d="M234 30H240V170H234" fill="none" stroke="#34495e" stroke-width=".3"/>
+<text x="246" y="100" transform="rotate(90 246 100)" text-anchor="middle" font-size="3.5">140 mm</text>
+<text x="50" y="181" font-size="4.2">Whole-box working target: 180 × 140 × 50 mm usable inside</text>
+<text x="50" y="189" font-size="3.2">Height allows provisional standoffs, connected plugs and wire bends.</text>
+<text x="50" y="197" font-size="3.2">Space budget only. Check actual modules, panel bodies, lid lips and posts before selection.</text>
+</g></svg>

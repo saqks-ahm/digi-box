@@ -1,0 +1,244 @@
+{
+  "project": "VU3HZW Digi Interface",
+  "revision": "v1.0",
+  "updated": "2026-12-01",
+  "mode_specification": {
+    "radio_modifications": false,
+    "cat_includes_cat_ptt": true,
+    "single_switch": true,
+    "switch_function_user_confirmed": "ON-ON-OFF",
+    "physical_order": [
+      "CAT",
+      "PTT",
+      "OFF"
+    ],
+    "physical_terminal_map_verified": false,
+    "off_cancels_retained_cat_tx": false,
+    "switched_functions": [
+      "CAT D+",
+      "positive optocoupler/red feed"
+    ],
+    "continuous_USB_conductors": [
+      "CAT VBUS",
+      "CAT D-",
+      "GND_PC",
+      "optional shield"
+    ],
+    "required_contacts": {
+      "CAT": [
+        [
+          "J107.1",
+          "J107.2"
+        ]
+      ],
+      "PTT": [
+        [
+          "J107.4",
+          "J107.6"
+        ]
+      ],
+      "OFF": []
+    },
+    "USB_path_qualified": false,
+    "whole_box_galvanic_isolation": false
+  },
+  "uart_combined_connector": {
+    "date": "2026-12-01",
+    "reference": "J103",
+    "pins": {
+      "1": "+5V_PC",
+      "2": "GND_PC",
+      "3": "DTR_N",
+      "4": "RTS_N"
+    },
+    "JP3": {
+      "1": "DTR_N",
+      "2": "PTT_CMD_N",
+      "3": "RTS_N"
+    },
+    "shunts_allowed": 1,
+    "default": "DTR1-2",
+    "alternative": "RTS2-3",
+    "control": "normal active-LOW3.3V/5V TTL",
+    "configuration": {
+      "Invert_DTR": false,
+      "Invert_RTS": false,
+      "High_Current_IOs_required": false,
+      "idle": "HIGH",
+      "asserted": "LOW",
+      "programmed_or_readback_verified": false,
+      "Pull_down_IO_USB_suspend_required": false,
+      "note": "Restore default polarity if module previously inverted. A forced LOW in reset/suspend/COM-open is a transmit command, not guaranteed OFF."
+    },
+    "module_qualified": false
+  },
+  "panel_selector_harness": {
+    "reference": "J107",
+    "pins": {
+      "1": "CAT_DPLUS_IN",
+      "2": "CAT_DPLUS_OUT",
+      "3": null,
+      "4": "PTT_DRV_COL",
+      "5": null,
+      "6": "HW_LED_FEED"
+    },
+    "required_functional_closures": {
+      "CAT": [
+        [
+          "J107.1",
+          "J107.2"
+        ]
+      ],
+      "PTT": [
+        [
+          "J107.4",
+          "J107.6"
+        ]
+      ],
+      "OFF": []
+    },
+    "order": "CAT/PTT/OFF",
+    "switched_functions": [
+      "CATD+",
+      "optical/red positive feed"
+    ],
+    "physical_terminal_map_verified": false
+  },
+  "panel_LED_connector": {
+    "reference": "J106",
+    "family": "XH2.50mm",
+    "pins": {
+      "1": "GND_PC",
+      "2": "POWER_LED_A",
+      "3": "PTT_LED_A"
+    },
+    "polarity": "common cathodes at pin1/GND_PC; green/red anodes at pins2/3",
+    "resistors_ohm": {
+      "R113": 10000,
+      "R114": 10000
+    },
+    "physical_mating_verified": false
+  },
+  "ptt_concept": {
+    "date": "2026-12-01",
+    "PC_driver": "Q3BC547B common-base input + Q1BC557B high-side driver",
+    "normal_active_LOW": true,
+    "UART_inversion_required": false,
+    "high_drive_programming_required": false,
+    "input_bands_V": {
+      "LOW_ON_max": 0.6,
+      "HIGH_OFF_min": 2.2
+    },
+    "resistors_ohm": {
+      "R110": 470,
+      "R111": 1800,
+      "R112": 270,
+      "R117": 2700,
+      "R118": 10000,
+      "R119": 4700,
+      "R120": 100000
+    },
+    "C111_F": 1e-07,
+    "opto": "Everlight4N35",
+    "radio_driver": "P2N2222AG/2N2222A family; unchanged",
+    "radio_supply": "Independent protected1S18650; unchanged",
+    "startup_qualified": false,
+    "bypass_links": false,
+    "analysis": "hardware/checks/active_low_ptt.json"
+  },
+  "output_organization": {
+    "CAD_and_PDF": "hardware/",
+    "scripts": "hardware/tools/",
+    "validation": "hardware/checks/",
+    "references": "hardware/datasheets/",
+    "separate_exports_folder": false,
+    "schematic_PDF": "hardware/digi_box_schematic.pdf",
+    "PCB_layout_PDF": "hardware/digi_box_pcb_layout.pdf",
+    "simulation_PDF": "hardware/checks/simulation/simulation_report.pdf",
+    "native_CAD_common_basename": "digi_box",
+    "page_size_in_filenames": false
+  },
+  "status": "v1.0 circuit frozen; PCB routed and ground pours filled; physical/fabrication qualification open",
+  "current_design_authority": "hardware/digi_box.kicad_sch",
+  "hardware": {
+    "main_project": "hardware/digi_box.kicad_pro",
+    "main_schematic": "hardware/digi_box.kicad_sch",
+    "main_PCB": "hardware/digi_box.kicad_pcb",
+    "schematic_PDF": "hardware/digi_box_schematic.pdf",
+    "PCB_PDF": "hardware/digi_box_pcb_layout.pdf",
+    "schematic_checks": "hardware/checks/summary.json",
+    "PCB_checks": "hardware/checks/pcb_routing.json"
+  },
+  "board": {
+    "outline_mm": [
+      100,
+      80
+    ],
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "substrate": "FR-4",
+    "solder_mask": "green",
+    "silkscreen": "white",
+    "marking": "Designed by VU3HZW v1.0",
+    "functional_positions": 55,
+    "mechanical_mounts": 4,
+    "pad_net_entries": 149,
+    "functional_nets": 47,
+    "native_DRC": {
+      "violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0
+    },
+    "track_segments": 382,
+    "vias": 45,
+    "ground_zones": 4
+  },
+  "source_sha256": {
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842"
+  },
+  "fabrication_released": false,
+  "physical_qualification_complete": false,
+  "documents": [
+    "00_README.md",
+    "01_PROJECT_BRIEF_AND_ARCHITECTURE.md",
+    "02_SIGNAL_PATHS_AND_CONNECTORS.md",
+    "03_BOM_AND_COMPONENTS.md",
+    "04_PCB_AND_PANEL_DESIGN.md",
+    "05_CIRCUIT_DETAILS_AND_SAFETY.md",
+    "06_OPEN_ISSUES_AND_VERIFICATION.md",
+    "07_AI_AGENT_INSTRUCTIONS.md",
+    "08_HARDWARE_PTT_CIRCUIT.md",
+    "09_DESIGN_DECISIONS.md",
+    "10_UART_DTR_VERIFICATION.md",
+    "11_PTT_COMPONENT_VERIFICATION.md",
+    "12_PTT_STARTING_VALUES.md",
+    "13_MODE_SELECTOR.md",
+    "14_PANEL_LED_CIRCUIT.md",
+    "15_POWER_PTT_INTEGRATION_REVIEW.md",
+    "16_USB_POWER_REQUIREMENTS.md",
+    "17_USB_SIDE_LOAD_CHECK.md",
+    "18_COMPLETE_PCB_CONNECTION_LIST.md",
+    "hardware/README.md",
+    "hardware/tools/README.md"
+  ],
+  "review": {
+    "date": "2026-12-01",
+    "report": "hardware/checks/project_review.md",
+    "data": "hardware/checks/project_review.json",
+    "integrity": "hardware/checks/project_integrity.json",
+    "BOM": "hardware/checks/bom_review.json",
+    "components": "hardware/checks/component_review.json",
+    "geometry": "hardware/checks/pcb_geometry.json",
+    "fit": "hardware/checks/mechanical_fit.json",
+    "fabrication_released": false
+  },
+  "refactor": {
+    "CAD_and_libraries_unchanged": true,
+    "obsolete_full_review_files_removed": 34,
+    "superseded_design_evidence_directories_removed": true,
+    "required_placement_baseline": "hardware/checks/placement_baseline.json",
+    "optional_PDF_plot_dependencies": "hardware/tools/requirements.txt"
+  }
+}

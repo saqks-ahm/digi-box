@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-26",
+  "method": "Retained manufacturer/supplier references; PDF hashes and selected pinout pages manually checked. Not full purchased-part qualification.",
+  "files": [
+    {
+      "file": "LM-NP-1001-B1L.pdf",
+      "source": "https://www.bourns.com/data/global/pdfs/LMNPLP.pdf",
+      "sha256": "3ad23168c4218a64b7c7741608681cb28d36c11a3f240273e166819f2f2b2f20"
+    },
+    {
+      "file": "P2N2222A.pdf",
+      "source": "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf",
+      "sha256": "e67cb25a25529a21b464d2422c676b1c6194efd1069c8162425f4fdeda443618"
+    },
+    {
+      "file": "uBITX_V5.pdf",
+      "source": "https://www.hfsignals.com/wp-content/uploads/2019/02/ubitx_v5.pdf",
+      "sha256": "224e5c91b98bcfea05d8078aa5d6d063cc36397b10f84767977cdedb5e9e6e51"
+    },
+    {
+      "file": "Runtron_RM065_RM063.pdf",
+      "source": "https://components101.com/sites/default/files/component_datasheet/Preset%20Potentiometer%20%28Trimpot%29.pdf",
+      "sha256": "9ef480c67f986005603c5c761f3a3fca94706a629367c9b6effe7283beceefe3",
+      "scope": "Runtron-authored RM-065 reference geometry; not proof of generic Quartz part manufacturer"
+    },
+    {
+      "file": "Quartz_CMP-QC0202_dimensions.png",
+      "source": "https://cdn.shopify.com/s/files/1/0300/6424/6919/files/Dimensions_of_the_Preset_Potentiometer_600x600.png?v=1615794599",
+      "sha256": "650d0865f64b42f122b5acb392c8d0a360fbcbc3cf24d96253eb12d6371b339f",
+      "scope": "Supplier dimension image, visually inspected; supplemented by supplier-linked RM-065 reference"
+    },
+    {
+      "file": "BC547B_onsemi.pdf",
+      "source": "https://www.onsemi.com/pdf/datasheet/bc546-d.pdf",
+      "sha256": "3c9cb390e5daadfaca42bf6fb73a30e2b7ee94f68ed70444f19bc029e4ce0eb7",
+      "scope": "onsemi BC546/D Rev8 pinout and Case29 Style17 package reference; local PDF now available. Obsolete watermark is not sourcing approval."
+    },
+    {
+      "file": "4N35_Everlight.pdf",
+      "source": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf",
+      "sha256": "7e8bde6775c093f0e62f22cdbe4d17c4b1d0a7df356bf7d9300366c0f80c882e",
+      "scope": "Selected Everlight4N35 manufacturer pinout and standard DIP package; visually checked pages1/7/8"
+    },
+    {
+      "file": "Nichicon_UES.pdf",
+      "source": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf",
+      "sha256": "7de25e14dde9d7d04fe8b6586b69e6f07d5974a4b735d62bb700c4f388988c7f",
+      "scope": "UES1H100MPM bipolar10uF50V reference; manufacturer drawing/page1 and part row/page2; footprint geometry only"
+    },
+    {
+      "file": "RC1206FR-07100RL_Yageo.pdf",
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL",
+      "sha256": "c7ce82b1cd27a9b51dca3ec0df989bde2eeb583a47f7fd46d0dc521469758906",
+      "scope": "Selected1206 package reference: manufacturer page1 ratings, tolerance and geometry; other resistor value-specific page1 facts recorded in smd_passive_selection.json"
+    },
+    {
+      "file": "CC1206JRNPO9BN102_Yageo.pdf",
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102",
+      "sha256": "fbe0a0b85ebd1aa20ac475d010dc506849110b2382412af7fa4aac01ccb4bf15",
+      "scope": "Selected1206 package reference: manufacturer page1 ratings, tolerance and geometry; other resistor value-specific page1 facts recorded in smd_passive_selection.json"
+    },
+    {
+      "file": "CC1206KRX7R9BB104_Yageo.pdf",
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104",
+      "sha256": "48d30e13666a784b01492b23a54f977ffbd1882f1ef81434696b288f69429c03",
+      "scope": "Selected1206 package reference: manufacturer page1 ratings, tolerance and geometry; other resistor value-specific page1 facts recorded in smd_passive_selection.json"
+    },
+    {
+      "file": "BC557B_onsemi.pdf",
+      "source": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf",
+      "sha256": "5a28847b38a52309c117409c8ed927732f5df8d15f65be04d63e28c80a9c1c64"
+    },
+    {
+      "file": "FT232R_v2.16.pdf",
+      "source": "https://ftdichip.com/wp-content/uploads/2020/08/DS_FT232R.pdf",
+      "sha256": "ab81490c3ddaf5edc26e1e271490a2891683d3ef5fc199c62236aa5b0ec6b087"
+    },
+    {
+      "file": "JST_XH.pdf",
+      "source": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "sha256": "9426b136902f11900825077535e5c65032b7fbc31ffb59c5e9e1f463bb20fb90"
+    }
+  ],
+  "cleanup_date": "2026-11-29",
+  "updated": "2026-12-01"
+}

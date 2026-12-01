@@ -1,0 +1,40 @@
+# Project tools
+
+The tools read native CAD and write derived reports/PDFs. None regenerates the schematic or board. Run from any working directory; paths resolve relative to the script. Native KiCad remains the source of truth.
+
+| Tool | Purpose | Python environment |
+|---|---|---|
+| `check_project.py` | Repository links, JSON, Python syntax, required files and active hashes | Standard Python3 |
+| `check_connections.py` | Independent connection record and144 conditional mode cases | Standard Python3 |
+| `check_components.py` | All55positions and33 passive/pot values; cited semiconductor pinouts | Standard Python3 |
+| `check_schematic.py` | Saved export/hash/ERC/netlist/margin consistency | Standard Python3 |
+| `export_schematic.py` | Native ERC,XML,temporary SVGmargin check and schematic PDF | Python3with KiCadCLI |
+| `export_pcb.py` | Native front/back PDFpages, lossless concatenation, export receipt | Python3with KiCadCLIandpypdfium2 |
+| `check_pcb_routing.py` | Native pad/net/placement/copper/domain/DRCconsistency | KiCadbundled Python withpcbnew |
+| `measure_pcb_geometry.py` | Native pad/body/courtyard/reference-envelope measurements | KiCadbundled Python |
+| `check_mechanical_fit.py` | Current routed-board reference plug/enclosure allowances | KiCadbundled Python |
+| `simulate_circuit.py` | Source-linked passive/PTTmodel study | Python3with sharedngspice |
+| `check_active_low_ptt.py` | Input-load bound,144 genericDCcases and4 transients | Python3with sharedngspice |
+| `check_audio_filters.py` | Two ideal100Ω/1nFfilter checks | Python3with sharedngspice |
+| `check_radio_ptt.py` | Radio-side imposed-photocurrent sensitivity | Python3with sharedngspice |
+| `simulate_system.py` | Bounded connected radio/PC/audio/PTTstudy | Python3with sharedngspice |
+| `report_system_simulation.py` | Simulation report PDF/plots and output receipt | Python3withmatplotlib/numpy |
+
+`project_paths.py`, `net_connectivity.py` and `ngspice_shared.py` are support modules. The former stage-specific unrouted-board checkers and duplicate geometry helpers were removed.
+
+## Native tools on this Windows/WSL system
+
+KiCad 10.0is installed at `C:\Program Files\KiCad\10.0\bin`. Use its `python.exe` forpcbnewand the bundledngspiceDLL. Ordinary WSLPython does not include pcbnew. `KICAD_CLI` or `--kicad-cli PATH` overrides CLI discovery. `DIGIBOX_NGSPICE_LIBRARY` overrides shared-library discovery; otherwise the simulation wrapper first checks beside the native Python executable or the platform library loader.
+
+Run these in order after a real schematic/layout edit:
+
+1. Save native CAD, then `python hardware/tools/export_schematic.py` to refresh source-linked exports. For layout-only work, preserve the unchanged schematic/export receipt.
+2. Refill zones in KiCad after layout changes. Run `kicad-cli pcb drc --format json --severity-all --schematic-parity -o hardware/checks/pcb_routing_drc.json hardware/digi_box.kicad_pcb`.
+3. Run `check_connections.py`, `check_schematic.py` and native `check_pcb_routing.py`; a routed board must have0 unconnected items, not an ignored unrouted allowance.
+4. Run native geometry/mechanical checks and export the board with `export_pcb.py`. This creates only `hardware/digi_box_pcb_layout.pdf`; temporary intermediate pages are deleted.
+5. Rerun relevant simulations after electrical changes, then `report_system_simulation.py`. Generic semiconductor simulations are measurements, not hardware approval.
+6. Review changed results, refresh their source bindings/manifest, then run `check_project.py`. Do not rehash a failed/stale result merely to make integrity checks pass.
+
+Optional PDF/plot dependencies are listed in `requirements.txt`; install them in the Python environment used for those exporters (`python -m pip install -r hardware/tools/requirements.txt`). No project code depends on a hardcoded `/tmp` package installation. The native checks and portable project audit do not require these plotting packages.
+
+The present generated PDFs remain A4 landscape. Required custom libraries and the approved placement baseline stay in the project; disposable editor caches and preview copies do not. Frozen v1.0CAD changes require engineering review; a clean repository audit alone is not fabrication release.

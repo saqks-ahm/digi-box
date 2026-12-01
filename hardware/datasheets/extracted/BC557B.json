@@ -1,0 +1,610 @@
+{
+  "base": {
+    "absolute_max": {
+      "IB_peak_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 0.2,
+          "min": null,
+          "notes": "Published signed PNP rating -200 mA",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "IC_continuous_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 0.1,
+          "min": null,
+          "notes": "Published signed PNP rating -100 mA; absolute maximum, not recommended LED current",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "IC_peak_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 0.2,
+          "min": null,
+          "notes": "Published signed PNP rating -200 mA",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PD": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 0.625,
+          "min": null,
+          "notes": "Derate 5.0 mW/\u00b0C above 25\u00b0C",
+          "typ": null,
+          "unit": "W"
+        },
+        {
+          "condition": "TC=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 1.5,
+          "min": null,
+          "notes": "Derate 12 mW/\u00b0C above 25\u00b0C",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "TJ_Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": "Operating and storage junction temperature range",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCBO_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 50,
+          "min": null,
+          "notes": "BC557-specific; published signed PNP rating -50 V",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VCEO_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 45,
+          "min": null,
+          "notes": "BC557-specific; published signed PNP rating -45 V",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VEBO_magnitude": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Maximum Ratings"
+          },
+          "max": 5,
+          "min": null,
+          "notes": "Published signed PNP rating -5 V; reverse emitter-base stress rating, not a recommended operating voltage",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [],
+    "description": "BC557B PNP transistor; BC556B/D family datasheet, onsemi TO-92 Style 17. Ratings expressed as positive magnitudes where explicitly named magnitude.",
+    "esd": null,
+    "family": "PNP silicon amplifier transistor",
+    "moisture_sensitivity": null,
+    "package": {
+      "code": "TO-92 CASE 29 STYLE 17",
+      "evidence": {
+        "confidence": "high",
+        "method": "prose",
+        "page": 1,
+        "section": "Package and pin assignment"
+      },
+      "pin_count": 3,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Collector terminal of PNP transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor diagram and TO-92 CASE 29 STYLE 17"
+        },
+        "is_5v_tolerant": null,
+        "name": "COLLECTOR",
+        "notes": "onsemi TO-92 CASE 29 STYLE 17 only. Page 8 Style 17 confirms 1=collector, 2=base, 3=emitter. Do not transfer this assignment to another manufacturer or legacy Fairchild BC557BTA without its own datasheet.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Base terminal of PNP transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor diagram and TO-92 CASE 29 STYLE 17"
+        },
+        "is_5v_tolerant": null,
+        "name": "BASE",
+        "notes": "onsemi TO-92 CASE 29 STYLE 17 only. Page 8 Style 17 confirms 1=collector, 2=base, 3=emitter. Do not transfer this assignment to another manufacturer or legacy Fairchild BC557BTA without its own datasheet.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Emitter terminal of PNP transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor diagram and TO-92 CASE 29 STYLE 17"
+        },
+        "is_5v_tolerant": null,
+        "name": "EMITTER",
+        "notes": "onsemi TO-92 CASE 29 STYLE 17 only. Page 8 Style 17 confirms 1=collector, 2=base, 3=emitter. Do not transfer this assignment to another manufacturer or legacy Fairchild BC557BTA without its own datasheet.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {},
+    "thermal": {
+      "theta_ja": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Thermal Characteristics"
+          },
+          "max": 200,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Thermal Characteristics"
+          },
+          "max": 83.3,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "transistor"
+  ],
+  "extraction": {
+    "extracted_at": "2026-11-26T14:00:55Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": null,
+    "quality_score": 79,
+    "retention_note": "Final validated extraction retained; intermediate task/scout/plan files removed during project refactor."
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "transistor": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "2007-03",
+    "datasheet_revision": "BC556B/D Rev. 3",
+    "family_ref": null,
+    "local_path": "hardware/datasheets/BC557B_onsemi.pdf",
+    "manufacturer": "onsemi (ON Semiconductor)",
+    "mpn": "BC557B",
+    "page_count": 9,
+    "sha256": "sha256:5a28847b38a52309c117409c8ed927732f5df8d15f65be04d63e28c80a9c1c64",
+    "source_url": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf"
+  },
+  "transistor": {
+    "body_diode_vf": null,
+    "ciss": null,
+    "coss": null,
+    "crss": null,
+    "ft": [
+      {
+        "condition": "IC=-10mA, VCE=-5V, f=100MHz; BC557",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 320000000.0,
+        "unit": "Hz"
+      }
+    ],
+    "hfe": [
+      {
+        "condition": "IC=-10\u00b5A, VCE=-5V, TA=25\u00b0C; B series",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 150,
+        "unit": null
+      },
+      {
+        "condition": "IC=-2mA, VCE=-5V, TA=25\u00b0C; BC557 B series",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": 460,
+        "min": 180,
+        "notes": null,
+        "typ": 290,
+        "unit": null
+      },
+      {
+        "condition": "IC=-100mA, VCE=-5V, TA=25\u00b0C; B series",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 180,
+        "unit": null
+      }
+    ],
+    "ic_max": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        },
+        "max": 0.1,
+        "min": null,
+        "notes": "Published signed PNP rating -100 mA; absolute maximum, not recommended LED current",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "id_max": null,
+    "package": {
+      "code": "TO-92 CASE 29 STYLE 17",
+      "evidence": {
+        "confidence": "high",
+        "method": "prose",
+        "page": 1,
+        "section": "Package and pin assignment"
+      },
+      "pin_count": 3,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_assignment": {
+      "base_pin": "2",
+      "collector_pin": "1",
+      "drain_pin": null,
+      "emitter_pin": "3",
+      "gate_pin": null,
+      "source_pin": null
+    },
+    "power_dissipation": [
+      {
+        "condition": "TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        },
+        "max": 0.625,
+        "min": null,
+        "notes": "Derate 5.0 mW/\u00b0C above 25\u00b0C",
+        "typ": null,
+        "unit": "W"
+      },
+      {
+        "condition": "TC=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        },
+        "max": 1.5,
+        "min": null,
+        "notes": "Derate 12 mW/\u00b0C above 25\u00b0C",
+        "typ": null,
+        "unit": "W"
+      }
+    ],
+    "qg": null,
+    "qgd": null,
+    "rds_on": null,
+    "thermal_resistance": {
+      "rtheta_ja": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Thermal Characteristics"
+          },
+          "max": 200,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jc": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Thermal Characteristics"
+          },
+          "max": 83.3,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jl": null
+    },
+    "tj_max": [
+      {
+        "condition": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Maximum Ratings"
+        },
+        "max": 150,
+        "min": -55,
+        "notes": "Operating and storage junction temperature range",
+        "typ": null,
+        "unit": "\u00b0C"
+      }
+    ],
+    "transistor_type": "bjt_pnp",
+    "vbe_sat": [
+      {
+        "condition": "IC=-10mA, IB=-0.5mA, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Positive magnitude of published typical -0.7V; no maximum stated.",
+        "typ": 0.7,
+        "unit": "V"
+      },
+      {
+        "condition": "IC=-100mA, IB=-5mA, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Positive magnitude of published typical -1.0V; no maximum stated.",
+        "typ": 1,
+        "unit": "V"
+      }
+    ],
+    "vcbo_max": [
+      {
+        "condition": "IC=-100\u00b5A, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": 50,
+        "notes": "Magnitude; published PNP value -50 V",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vce_sat": [
+      {
+        "condition": "IC=-10mA, IB=-0.5mA, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": 0.3,
+        "min": null,
+        "notes": "Positive magnitudes of published negative PNP voltages; forced beta=20. Not a turn-on/off timing specification.",
+        "typ": 0.075,
+        "unit": "V"
+      },
+      {
+        "condition": "IC=-10mA, IB=see Note 1, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": 0.6,
+        "min": null,
+        "notes": "Positive magnitudes. Note1: IC=-10mA on constant base-current characteristic giving IC=-11mA at VCE=-1V.",
+        "typ": 0.3,
+        "unit": "V"
+      },
+      {
+        "condition": "IC=-100mA, IB=-5mA, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": 0.65,
+        "min": null,
+        "notes": "Positive magnitudes of published negative PNP voltages.",
+        "typ": 0.25,
+        "unit": "V"
+      }
+    ],
+    "vceo_max": [
+      {
+        "condition": "IC=-2mA, IB=0, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": 45,
+        "notes": "Magnitude; published PNP value -45 V",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vds_max": null,
+    "vebo_max": [
+      {
+        "condition": "IE=-100\u00b5A, IC=0, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics (TA=25\u00b0C unless otherwise noted)"
+        },
+        "max": null,
+        "min": 5,
+        "notes": "Magnitude; published PNP value -5 V; not an operating target",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vgs_max": null,
+    "vgs_th": null
+  }
+}

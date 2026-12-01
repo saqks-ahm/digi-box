@@ -1,0 +1,9 @@
+# Preserve reviewed file bytes, including KiCad's Windows line endings.
+* -text
+
+# Drawings and reference images are binary artifacts.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

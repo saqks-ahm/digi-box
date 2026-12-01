@@ -1,0 +1,929 @@
+{
+  "schematic": "hardware/digi_box.kicad_sch",
+  "convention": {
+    "field_mapping": {
+      "mpn": "MPN",
+      "manufacturer": "Manufacturer"
+    },
+    "populated_counts": {
+      "mpn": 36,
+      "manufacturer": 36
+    },
+    "preferred_distributor": null,
+    "names_canonical": true,
+    "suggested_fields": [
+      "MPN",
+      "Manufacturer"
+    ]
+  },
+  "stats": {
+    "schematic_files": [
+      "hardware/digi_box.kicad_sch"
+    ],
+    "total_bom_lines": 37,
+    "total_components": 55,
+    "dnp_lines": 0,
+    "active_lines": 37,
+    "active_components": 55,
+    "with_mpn": 20,
+    "without_mpn": 17,
+    "with_datasheet": 20,
+    "without_datasheet": 17,
+    "with_digikey": 0,
+    "without_digikey": 37,
+    "with_mouser": 0,
+    "without_mouser": 37,
+    "with_lcsc": 0,
+    "without_lcsc": 37,
+    "with_element14": 0,
+    "without_element14": 37
+  },
+  "bom": [
+    {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "mpn": "UES1H100MPM",
+      "manufacturer": "Nichicon",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf",
+      "description": "",
+      "bom_comments": [
+        "10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"
+      ],
+      "references": [
+        "C1",
+        "C103",
+        "C2"
+      ],
+      "quantity": 3,
+      "dnp": false,
+      "type": "capacitor",
+      "gaps": []
+    },
+    {
+      "value": "1n C0G",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "mpn": "CC1206JRNPO9BN102",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102",
+      "description": "",
+      "bom_comments": [
+        "1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads"
+      ],
+      "references": [
+        "C3",
+        "C4"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "capacitor",
+      "gaps": []
+    },
+    {
+      "value": "2u2 film",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity2 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."
+      ],
+      "references": [
+        "C101",
+        "C102"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "capacitor",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "100n",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "mpn": "CC1206KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104",
+      "description": "",
+      "bom_comments": [
+        "100nF X7R ceramic, non-polar; 1206 SMD; 50V; +/-10%; battery decoupling; minimum16V requirement retained; enlarged hand-solder pads",
+        "PC reference decoupling; 100nF X7R 50V 10%; 1206 SMD hand-solder"
+      ],
+      "references": [
+        "C110",
+        "C111"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "capacitor",
+      "gaps": []
+    },
+    {
+      "value": "TX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "TX front-panel pot alternative; ;"
+      ],
+      "references": [
+        "J1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "RX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "RX front-panel pot alternative; ;"
+      ],
+      "references": [
+        "J2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "PLAYBACK",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "Sound-card playback L/R/return; ;"
+      ],
+      "references": [
+        "J101"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "RECORD MIC",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "Sound-card microphone input/return; ;"
+      ],
+      "references": [
+        "J102"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "UART TTL",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "Harness order +5V,GND,DTR#,RTS#; normal active-LOW 3.3V/5V TTL control; no FT_PROG inversion; remap each module header"
+      ],
+      "references": [
+        "J103"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "RADIO",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "Radio MIC/PTT/return; ;"
+      ],
+      "references": [
+        "J104"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "SPEAKER",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "Floating radio speaker pair; ;"
+      ],
+      "references": [
+        "J105"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "PANEL LEDs",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "External LEDs: pin1 common cathodes GND_PC; pin2 green anode; pin3 red anode. Rewire old common-anode harness."
+      ],
+      "references": [
+        "J106"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "CAT / PTT / OFF",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "CAT/PTT/OFF: CAT closes1-2; PTT closes4-6 high-side optical/red feed;3/5 NC; actual switch body mapping required"
+      ],
+      "references": [
+        "J107"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "HUB IN / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "CAT IN from internal hub; ;"
+      ],
+      "references": [
+        "J110"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "PANEL OUT / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "CAT OUT to rear panel USB-A female; ;"
+      ],
+      "references": [
+        "J111"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "1S BATTERY",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "mpn": "B2B-XH-A",
+      "manufacturer": "JST",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "description": "",
+      "bom_comments": [
+        "Two-pin XH-style2.50mm vertical THT battery input; JST B2B-XH-A reference geometry, compatible parts must match. Pin1 BAT_RADIO/BAT+, pin2 GND_RADIO/BAT-. Roboman ETE0665 prewired1S1200mAh BMS pack selected; factory plug type/polarity unverified. Fit matching XHP-2 female-contact housing if required; measure final plug polarity before connection. Battery powers radio-side PTT only, design range3.2-4.2V. Unplug both leads for external compatible1S charging; no onboard charger."
+      ],
+      "references": [
+        "J112"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": []
+    },
+    {
+      "value": "RX +",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "JP1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "RX -",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "JP2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "DTR 1-2 / RTS 2-3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "JP3"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "OPEN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "JP4"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "BC557B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "mpn": "BC557B",
+      "manufacturer": "onsemi",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf",
+      "description": "",
+      "bom_comments": [
+        "Active-LOW PTT high-side optical/red driver; driven by common-base BC547B Q3; no UART inversion required"
+      ],
+      "references": [
+        "Q1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "transistor",
+      "gaps": []
+    },
+    {
+      "value": "P2N2222AG",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "mpn": "P2N2222AG",
+      "manufacturer": "onsemi",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "Q2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "transistor",
+      "gaps": []
+    },
+    {
+      "value": "BC547B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "mpn": "BC547B",
+      "manufacturer": "onsemi",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/bc546-d.pdf",
+      "description": "",
+      "bom_comments": [
+        "Common-base active-LOW TTL input; emitter to selected DTR/RTS through R110; base referenced by R117/R111; idle HIGH keeps Q3 off"
+      ],
+      "references": [
+        "Q3"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "transistor",
+      "gaps": []
+    },
+    {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-071KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "description": "",
+      "bom_comments": [
+        "Left-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "Right-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "NORMAL positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "NORMAL negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"
+      ],
+      "references": [
+        "R1",
+        "R2",
+        "R4",
+        "R15"
+      ],
+      "quantity": 4,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "100R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-07100RL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL",
+      "description": "",
+      "bom_comments": [
+        "TX series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "RX output series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"
+      ],
+      "references": [
+        "R3",
+        "R6"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-074K7L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L",
+      "description": "",
+      "bom_comments": [
+        "STRONG positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "STRONG negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "BC557B base drive current limit; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R9",
+        "R16",
+        "R119"
+      ],
+      "quantity": 3,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "680R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-07680RL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL",
+      "description": "",
+      "bom_comments": [
+        "TX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "RX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"
+      ],
+      "references": [
+        "R101",
+        "R5"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "470R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-07470RL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07470RL",
+      "description": "",
+      "bom_comments": [
+        "UART sink-current limit at Q3 emitter; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R110"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "1k8",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-071K8L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071K8L",
+      "description": "",
+      "bom_comments": [
+        "PC reference divider bottom; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R111"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "270R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-07270RL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL",
+      "description": "",
+      "bom_comments": [
+        "4N35 LED current limit; supplied by mode-gated high-side driver; 1206 0.25W 1%"
+      ],
+      "references": [
+        "R112"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-0710KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "description": "",
+      "bom_comments": [
+        "Subtle red PTT LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "Subtle green POWER LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "Radio NPN base-emitter pull-down; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "BC557B base-emitter OFF bias; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R114",
+        "R113",
+        "R116",
+        "R118"
+      ],
+      "quantity": 4,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "2k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-072K7L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K7L",
+      "description": "",
+      "bom_comments": [
+        "PC reference divider top; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R117"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-07100KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100KL",
+      "description": "",
+      "bom_comments": [
+        "Open-command OFF bias to PC_REF; no direct 5V pull-up on UART; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"
+      ],
+      "references": [
+        "R120"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "2k2",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "mpn": "RC1206FR-072K2L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L",
+      "description": "",
+      "bom_comments": [
+        "Optional sound-card MIC bias/detection load, enabled only by JP4; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+        "Radio NPN base current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"
+      ],
+      "references": [
+        "R144",
+        "R115"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": []
+    },
+    {
+      "value": "10k linear",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "RV1",
+        "RV2"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor",
+      "gaps": [
+        "mpn"
+      ]
+    },
+    {
+      "value": "1:1 LM-NP-1001",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "mpn": "LM-NP-1001-B1L",
+      "manufacturer": "Bourns",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.bourns.com/pdfs/LMNPLP.pdf",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "T1",
+        "T2"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "transformer",
+      "gaps": []
+    },
+    {
+      "value": "4N35 (Everlight)",
+      "footprint": "Package_DIP:DIP-6_W7.62mm",
+      "mpn": "4N35",
+      "manufacturer": "Everlight",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf",
+      "description": "",
+      "bom_comments": [
+        "; ;"
+      ],
+      "references": [
+        "U1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "ic",
+      "gaps": []
+    }
+  ],
+  "unrecognized_fields": {
+    "Design Record Alias": [
+      "C101 (looks like lcsc)",
+      "C102 (looks like lcsc)",
+      "C103 (looks like lcsc)",
+      "C111 (looks like lcsc)"
+    ]
+  }
+}

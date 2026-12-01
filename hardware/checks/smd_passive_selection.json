@@ -1,0 +1,404 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "scope": "User-directed mixed construction:18 fixed resistors and3 small ceramic capacitors converted to1206 SMD; electrical values and topology retained",
+  "resistor_references": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R9",
+    "R15",
+    "R16",
+    "R101",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R144"
+  ],
+  "capacitor_references": [
+    "C3",
+    "C4",
+    "C110"
+  ],
+  "smd_position_count": 21,
+  "retained_through_hole_audio_capacitors": [
+    "C101",
+    "C102",
+    "C1",
+    "C2",
+    "C103"
+  ],
+  "other_through_hole_parts_retained": "Connectors, setup headers, pots, transformers, Q1/Q2 and U1; J112 still needs actual plug mapping",
+  "assignments": {
+    "R1": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-071KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "BOM Comments": "Left-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R2": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-071KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "BOM Comments": "Right-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R101": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07680RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL",
+      "BOM Comments": "TX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R3": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07100RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL",
+      "BOM Comments": "TX series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "C3": {
+      "Footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "MPN": "CC1206JRNPO9BN102",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102",
+      "BOM Comments": "1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R4": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-071KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "BOM Comments": "NORMAL positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R9": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-074K7L",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L",
+      "BOM Comments": "STRONG positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R15": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-071KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "BOM Comments": "NORMAL negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R16": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-074K7L",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L",
+      "BOM Comments": "STRONG negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R5": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07680RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL",
+      "BOM Comments": "RX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R6": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07100RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL",
+      "BOM Comments": "RX output series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "C4": {
+      "Footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "MPN": "CC1206JRNPO9BN102",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102",
+      "BOM Comments": "1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R144": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-072K2L",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L",
+      "BOM Comments": "Optional sound-card MIC bias/detection load, enabled only by JP4; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R110": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07820RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07820RL",
+      "BOM Comments": "BC547B base current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R111": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-071KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "BOM Comments": "BC547B base-emitter pull-down; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R112": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-07270RL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL",
+      "BOM Comments": "4N35 input current limit; not panel brightness control; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R114": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-0710KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "BOM Comments": "Subtle red PTT LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R113": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-0710KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "BOM Comments": "Subtle green POWER LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R115": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-072K2L",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L",
+      "BOM Comments": "Radio NPN base current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "R116": {
+      "Footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "MPN": "RC1206FR-0710KL",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "BOM Comments": "Radio NPN base-emitter pull-down; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    },
+    "C110": {
+      "Footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "MPN": "CC1206KRX7R9BB104",
+      "Manufacturer": "YAGEO",
+      "Datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104",
+      "BOM Comments": "100nF X7R ceramic, non-polar; 1206 SMD; 50V; +/-10%; battery decoupling; minimum16V requirement retained; enlarged hand-solder pads",
+      "Footprint Status": "Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"
+    }
+  },
+  "sources": [
+    {
+      "MPN": "RC1206FR-07100RL",
+      "bytes": 56265,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL",
+      "pdf_sha256": "c7ce82b1cd27a9b51dca3ec0df989bde2eeb583a47f7fd46d0dc521469758906",
+      "manufacturer_page1_text": "RC1206FR-07100RL\r\nAliases (RC1206FR07100RL)\r\nYAGEO, RC, Thick Film, SMD Chip, 100 Ohms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 100 Ohms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO",
+      "cached_file": "hardware/datasheets/RC1206FR-07100RL_Yageo.pdf"
+    },
+    {
+      "MPN": "RC1206FR-07270RL",
+      "bytes": 56274,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL",
+      "pdf_sha256": "6d01ecdf2368dc74b57f91245d60650c0b997356cbbc227a4649079e38df193c",
+      "manufacturer_page1_text": "RC1206FR-07270RL\r\nAliases (RC1206FR07270RL)\r\nYAGEO, RC, Thick Film, SMD Chip, 270 Ohms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 270 Ohms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-07680RL",
+      "bytes": 56436,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL",
+      "pdf_sha256": "6be05749168f6dc6f679fd127996235e94fcb1814e41f54338bb89bdd7db9aa6",
+      "manufacturer_page1_text": "RC1206FR-07680RL\r\nAliases (RC1206FR07680RL)\r\nYAGEO, RC, Thick Film, SMD Chip, 680 Ohms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 680 Ohms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-07820RL",
+      "bytes": 56428,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07820RL",
+      "pdf_sha256": "1eeb8555f51cf31e6681d4570aedb839c04a975db922ec861194c99999d2caa9",
+      "manufacturer_page1_text": "RC1206FR-07820RL\r\nAliases (RC1206FR07820RL)\r\nYAGEO, RC, Thick Film, SMD Chip, 820 Ohms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 820 Ohms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-071KL",
+      "bytes": 56382,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL",
+      "pdf_sha256": "7dc1418324aa3e0dfab49b7a74c1839baaf667fd6d799d4877958c9b3b90ec1f",
+      "manufacturer_page1_text": "RC1206FR-071KL\r\nAliases (RC1206FR071KL)\r\nYAGEO, RC, Thick Film, SMD Chip, 1 kOhms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 1 kOhms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-072K2L",
+      "bytes": 56377,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L",
+      "pdf_sha256": "7e1c10e5de2b4a1aaa6437de410b1bb486f374a6540992622a1737b920b1d336",
+      "manufacturer_page1_text": "RC1206FR-072K2L\r\nAliases (RC1206FR072K2L)\r\nYAGEO, RC, Thick Film, SMD Chip, 2.2 kOhms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 2.2 kOhms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-074K7L",
+      "bytes": 56447,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L",
+      "pdf_sha256": "e9340afeeeeaf736a0f9b95d0ab46ca43995a97f38e6bdc13a8a88ef266521b7",
+      "manufacturer_page1_text": "RC1206FR-074K7L\r\nAliases (RC1206FR074K7L)\r\nYAGEO, RC, Thick Film, SMD Chip, 4.7 kOhms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 4.7 kOhms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "RC1206FR-0710KL",
+      "bytes": 56383,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "pdf_sha256": "409905519b63001718085f9178ca6582a1b6c9c4eb0f7689b9d4b1cdbd522def",
+      "manufacturer_page1_text": "RC1206FR-0710KL\r\nAliases (RC1206FR0710KL)\r\nYAGEO, RC, Thick Film, SMD Chip, 10 kOhms, 1%, 1206 / 3216\r\nB1\r\nW L\r\nB2\r\nT\r\nClick here for the 3D model.\r\nGeneral Information\r\nSupplier YAGEO\r\nSeries RC\r\nStyle SMD Chip\r\nDescription Standard Thick Film Chip \r\nResistors\r\nRoHS Yes\r\nTermination Tin\r\nShelf Life 104 Weeks\r\nCase Code (EIA / mm) 1206 / 3216\r\nDimensions\r\nL 3.1mm +/-0.1mm\r\nW 1.6mm +/-0.1mm\r\nT 0.55mm +/-0.1mm\r\nB1 0.45mm +/-0.2mm\r\nB2 0.45mm +/-0.2mm\r\nSpecifications\r\nResistance 10 kOhms\r\nResistance Tolerance 1%\r\nPower 0.25 W (70C)\r\nTemp. Coefficient -/+100 ppm/C\r\nTemperature Range -55/+155°C\r\nVoltage DC 200 V (Max Continuous Voltage \r\nat Full Rated Power), 400 Max \r\nOver Voltage, 500 Dielectric \r\nWithstanding Voltage\r\nPackaging Specifications\r\nPackaging T&R, 178mm\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO"
+    },
+    {
+      "MPN": "CC1206JRNPO9BN102",
+      "bytes": 254043,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102",
+      "pdf_sha256": "fbe0a0b85ebd1aa20ac475d010dc506849110b2382412af7fa4aac01ccb4bf15",
+      "manufacturer_page1_text": "CC1206JRNPO9BN102\r\nCC NPO, Ceramic, 1,000 pF, 5%, 50 VDC, C0G, SMD, MLCC, General \r\nPurpose, 1206 / 3216\r\nClick here for the 3D model.\r\nGeneral Information\r\nSeries CC NPO\r\nStyle SMD Chip\r\nDescription SMD, MLCC, General Purpose\r\nRoHS Yes\r\nTermination Tin\r\nHalogen Free Yes\r\nMSL 1\r\nDimensions\r\nL 3.2mm +/-0.15mm\r\nW 1.6mm +/-0.15mm\r\nT 0.6mm +/-0.1mm\r\nB 0.5mm +/-0.25mm\r\nCase Code (EIA / mm) 1206 / 3216\r\nSpecifications\r\nCapacitance 1,000 pF\r\nTolerance 5%\r\nVoltage DC 50 VDC\r\nTemperature Range -55/+125°C\r\nTemp. Coefficient C0G\r\nDissipation Factor 0.1%\r\nInsulation Resistance 10 GOhms\r\nEndurance (% Rated voltage) 200%\r\nPackaging Specifications\r\nPackaging T&R, 178mm, Paper Tape\r\nPackaging Quantity 4000\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO",
+      "cached_file": "hardware/datasheets/CC1206JRNPO9BN102_Yageo.pdf"
+    },
+    {
+      "MPN": "CC1206KRX7R9BB104",
+      "bytes": 290825,
+      "source": "https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104",
+      "pdf_sha256": "48d30e13666a784b01492b23a54f977ffbd1882f1ef81434696b288f69429c03",
+      "manufacturer_page1_text": "CC1206KRX7R9BB104\r\nCC X7R, Ceramic, 0.1 uF, 10%, 50 VDC, X7R, SMD, MLCC, General Purpose, \r\n1206 / 3216\r\nClick here for the 3D model.\r\nGeneral Information\r\nSeries CC X7R\r\nStyle SMD Chip\r\nDescription SMD, MLCC, General Purpose\r\nRoHS Yes\r\nTermination Tin\r\nHalogen Free Yes\r\nMSL 1\r\nDimensions\r\nL 3.2mm +/-0.15mm\r\nW 1.6mm +/-0.15mm\r\nT 0.85mm +/-0.1mm\r\nB 0.525mm +/-0.275mm\r\nCase Code (EIA / mm) 1206 / 3216\r\nSpecifications\r\nCapacitance 0.1 uF\r\nTolerance 10%\r\nVoltage DC 50 VDC\r\nTemperature Range -55/+125°C\r\nTemp. Coefficient X7R\r\nDissipation Factor 2.5%\r\nInsulation Resistance 5 GOhms\r\nEndurance (% Rated voltage) 200%\r\nPackaging Specifications\r\nPackaging T&R, 178mm, Paper Tape\r\nPackaging Quantity 4000\r\nStatements of suitability for certain applications are based on our knowledge of typical operating conditions for such applications, but are not intended to constitute - and \r\nwe specifically disclaim - any warranty concerning suitability for a specific customer application or use. This Information is intended for use only by customers who have the \r\nrequisite experience and capability to determine the correct products for their application. Any technical advice inferred from this Information or otherwise provided by us \r\nwith reference to the use of our products is given gratis, and we assume no obligation or liability for the advice given or results obtained.\r\nGenerated 11/30/2026 ©︎ 2006 - 2026 YAGEO",
+      "cached_file": "hardware/datasheets/CC1206KRX7R9BB104_Yageo.pdf"
+    }
+  ],
+  "native_footprint_checks": [
+    {
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "loaded": true,
+      "pads": {
+        "1": [
+          -1.55,
+          0.0
+        ],
+        "2": [
+          1.55,
+          0.0
+        ]
+      },
+      "pad_size_mm": [
+        1.3,
+        1.75
+      ],
+      "smd_two_pads_no_drill": true,
+      "courtyard_extents_mm": [
+        -2.45,
+        -1.13,
+        2.45,
+        1.13
+      ],
+      "native_parser": "KiCad pcbnew 10.0.8",
+      "board_created": false,
+      "file_sha256": "02130b2779593c239aa88e2877acf54b797baa6cf580f29c9f59e584c291d751"
+    },
+    {
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "loaded": true,
+      "pads": {
+        "1": [
+          -1.5625,
+          0.0
+        ],
+        "2": [
+          1.5625,
+          0.0
+        ]
+      },
+      "pad_size_mm": [
+        1.325,
+        1.8
+      ],
+      "smd_two_pads_no_drill": true,
+      "courtyard_extents_mm": [
+        -2.48,
+        -1.15,
+        2.48,
+        1.15
+      ],
+      "native_parser": "KiCad pcbnew 10.0.8",
+      "board_created": false,
+      "file_sha256": "2d37b5f8c29279d9a22ec2f327575b7234c41e02750220d18657cbdb303f88ab"
+    }
+  ],
+  "maximum_body_geometry_mm": {
+    "resistors": [
+      3.2,
+      1.7,
+      0.65
+    ],
+    "C3_C4": [
+      3.35,
+      1.75,
+      0.7
+    ],
+    "C110": [
+      3.35,
+      1.75,
+      0.95
+    ]
+  },
+  "body_courtyard_clearance_min_mm": {
+    "resistors": 0.28,
+    "capacitors": 0.275
+  },
+  "power_rating_basis": "Yageo RC1206 reference parts specify0.25W at70C; preserve original0.25W class; actual PCB thermal behavior is unqualified",
+  "R112_existing_conservative_power_bound_W": 0.1074561403508772,
+  "R112_bound_scope": "Zero junction drop and -5% resistance retained as a conservative prior bound; selected tolerance is1%; not a new whole-radio stress or thermal qualification",
+  "india_sourcing_examples": [
+    {
+      "part": "RC1206FR-07820RL",
+      "url": "https://www.digikey.in/en/products/detail/yageo/RC1206FR-07820RL/732080"
+    },
+    {
+      "part": "CC1206JRNPO9BN102",
+      "url": "https://www.digikey.in/en/products/detail/yageo/CC1206JRNPO9BN102/303073"
+    },
+    {
+      "part": "CC1206KRX7R9BB104",
+      "url": "https://in.element14.com/yageo/cc1206krx7r9bb104/cap-0-1-f-50v-10-x7r-1206/dp/718646"
+    }
+  ],
+  "sourcing_scope": "Manufacturer-reference selections, not orders; India distributor listings checked for representative820ohm resistor and both capacitor types; not every resistance has individually rechecked live stock",
+  "prior_schematic_sha256": "9c9bde47635f2c87fd6f2531d3ee48c9ab9508133ee5aebbc96a9a3630c824f0",
+  "schematic_sha256": "32e8a300a8bc691c7eceae630dc3017d309c03f2897fbf209e93fc18792d27fc",
+  "only_planned_metadata_fields_changed": true,
+  "nominal_electrical_values_changed": false,
+  "resistor_tolerances": "All selected reference parts1%; improves former5% maxima where applicable",
+  "physical_fit_qualified": false,
+  "board_created": false,
+  "trust_summary": {
+    "manufacturer_part_values_ratings_geometry": "high: direct manufacturer per-MPN PDF page1, cached text and source hashes",
+    "CAD_footprint_assignment": "high: raw metadata reversal comparison and native pcbnew load",
+    "power_bound": "calculated conservative bound; no new thermal qualification",
+    "actual_hardware": "unqualified"
+  },
+  "instance_footprint_cache_synchronized": 21,
+  "metadata_change_scope": "126 existing symbol properties and21 matching legacy symbol_instances footprint cache entries; reversal reproduces old source exactly",
+  "native_netlist_partitions_unchanged": true,
+  "native_component_values_unchanged": true,
+  "only_selected21_footprints_changed": true,
+  "native_exported_footprints_match_all21_assignments": true,
+  "native_ERC_violations": 0,
+  "connected_terminals_checked": 132,
+  "text_margin_violations": 0,
+  "native_export_receipt": "hardware/checks/export_receipt.json"
+}

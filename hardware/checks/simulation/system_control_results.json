@@ -1,0 +1,12 @@
+{
+  "stock_control_fragment_tests": 8,
+  "failed": 0,
+  "full_AVR_emulation": false,
+  "USB_packets_executed": false,
+  "source_sha256": "11095dbea85dbf2a87e2a1fad501f76432a5c9ef5bc0152fdf186e787db67640",
+  "basis": "Actual stock startTx/stopTx/checkPTT and two CAT cases with host hardware/peripheral stubs",
+  "compiler_warnings": "hardware/checks/simulation/system_control.cpp: In function \u2018void startTx(byte)\u2019:\nhardware/checks/simulation/system_control.cpp:21:17: warning: unused variable \u2018tx_freq\u2019 [-Wunused-variable]\n   21 |   unsigned long tx_freq = 0;\n      |                 ^~~~~~~\n",
+  "source_firmware_sha256": "8676cbe9a3cc0249de08a6904341d4627076c028994979b8baf1f9b511e419c9",
+  "host_tests_rerun": "2026-12-01",
+  "host_compiler": "g++ -std=c++17 -Wall -Wextra"
+}

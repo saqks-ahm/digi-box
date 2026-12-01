@@ -1,0 +1,2968 @@
+{
+  "stackup": {
+    "copper_thickness_mm": 0.035,
+    "board_thickness_mm": 1.6,
+    "dielectric_er": 4.5
+  },
+  "nets": {
+    "+5V_PC": {
+      "total_trace_resistance_ohm": 0.110116,
+      "total_via_resistance_ohm": 0.001825,
+      "total_via_inductance_nH": 1.331,
+      "total_length_mm": 114.705,
+      "via_count": 2,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.546,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002444
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.18,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000173
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001629
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.808,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.004616
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001901
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 15.0,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.0144
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.8,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002688
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000272
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.335,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000322
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.004224
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 48.8,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.046848
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.112,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000108
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.215,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000206
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.00024
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 9.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.009024
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000198
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.269,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000258
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000576
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.8,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.003648
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.0,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.00672
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001086
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.003264
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J104-PTT#)": {
+      "total_trace_resistance_ohm": 0.132133,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 82.582,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 43.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.07008
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00448
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 12.728,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.020365
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 10.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01728
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00096
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 7.92,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.012672
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J107-FEED)": {
+      "total_trace_resistance_ohm": 0.125821,
+      "total_via_resistance_ohm": 0.003651,
+      "total_via_inductance_nH": 2.662,
+      "total_length_mm": 78.637,
+      "via_count": 4,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 17.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0272
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.391,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000626
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.374,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008598
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 14.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0224
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.96,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.006336
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00224
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00832
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.354,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.011766
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.202,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.013123
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00448
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00672
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J107-DRIVE)": {
+      "total_trace_resistance_ohm": 0.110762,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 69.225,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.92,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.012672
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 11.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01792
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00128
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 12.728,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.020365
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 8.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01344
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 18.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.02912
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 5.94,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.009504
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "/TX_DRIVE": {
+      "total_trace_resistance_ohm": 0.104038,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 65.024,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00352
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.314,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000502
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 24.607,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.039371
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.091,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008146
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.312,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000499
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00096
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.001358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.677,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.005883
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00352
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.394,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        }
+      ]
+    },
+    "/TX_MONO": {
+      "total_trace_resistance_ohm": 0.090501,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 56.562,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.808,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.007693
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 34.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.05472
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.96,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.006336
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.215,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        }
+      ]
+    },
+    "Net-(JP2-Pad2)": {
+      "total_trace_resistance_ohm": 0.085869,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 53.669,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00736
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.505,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.010408
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 27.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.04352
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.26,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000416
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.96,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.006336
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        }
+      ]
+    },
+    "Net-(J2-HIGH)": {
+      "total_trace_resistance_ohm": 0.084256,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 52.66,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00256
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00576
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.216,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000346
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.788,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.010861
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00576
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.505,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.010408
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.12,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000192
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.361,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000578
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.269,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00043
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 14.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.02368
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008
+        }
+      ]
+    },
+    "Net-(JP3-Pad2)": {
+      "total_trace_resistance_ohm": 0.071374,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 44.609,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.94,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.009504
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01152
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.001358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 9.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01504
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.001358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00288
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00352
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(C2-Pad1)": {
+      "total_trace_resistance_ohm": 0.055626,
+      "total_via_resistance_ohm": 0.001825,
+      "total_via_inductance_nH": 1.331,
+      "total_length_mm": 34.765,
+      "via_count": 2,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 13.294,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.02127
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00544
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00928
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.18,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000288
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00192
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 5.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00928
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.546,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004074
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(C103-Pad1)": {
+      "total_trace_resistance_ohm": 0.053933,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 33.708,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.263,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003621
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.55,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00088
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01024
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.96,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.006336
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.808,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.007693
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00736
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.26,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000416
+        }
+      ]
+    },
+    "Net-(JP1-Pad6)": {
+      "total_trace_resistance_ohm": 0.050874,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 31.796,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.677,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.005883
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.394,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01248
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00736
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.525,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00724
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.134,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000214
+        }
+      ]
+    },
+    "Net-(J110-SHIELD)": {
+      "total_trace_resistance_ohm": 0.050088,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 31.305,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.808,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.007693
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 19.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0304
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 5.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J102-MIC)": {
+      "total_trace_resistance_ohm": 0.047885,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 29.927,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00864
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.383,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000613
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.107,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000171
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.5,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0104
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0096
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 9.334,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.014934
+        }
+      ]
+    },
+    "Net-(J110-D-)": {
+      "total_trace_resistance_ohm": 0.04745,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 29.657,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 20.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        }
+      ]
+    },
+    "BAT_RADIO": {
+      "total_trace_resistance_ohm": 0.025944,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 27.027,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.005184
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.214,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000205
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.525,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.004344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.199,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000191
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001086
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002112
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000272
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.8,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001728
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.0,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.245,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000235
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000192
+        }
+      ]
+    },
+    "Net-(J110-VBUS)": {
+      "total_trace_resistance_ohm": 0.024809,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 25.843,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 18.4,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.017664
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.546,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002444
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.001629
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.6,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.002496
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.5,
+          "resistance_ohm": 0.000576
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J105-SPK_+)": {
+      "total_trace_resistance_ohm": 0.040083,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 25.051,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.54,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 11.597,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.018555
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.361,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000578
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01056
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.54,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004064
+        }
+      ]
+    },
+    "Net-(J2-WIPER)": {
+      "total_trace_resistance_ohm": 0.03917,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 24.482,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01216
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.269,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00043
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00704
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00544
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.18,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000288
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.546,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004074
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.312,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000499
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        }
+      ]
+    },
+    "Net-(J101-L)": {
+      "total_trace_resistance_ohm": 0.037563,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 23.477,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00896
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 15.556,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.02489
+        }
+      ]
+    },
+    "Net-(J105-SPK_-)": {
+      "total_trace_resistance_ohm": 0.03439,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 21.494,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 15.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.024
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.54,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.54,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004064
+        }
+      ]
+    },
+    "Net-(J104-MIC)": {
+      "total_trace_resistance_ohm": 0.033931,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 21.207,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00832
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.258,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000413
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.341,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000546
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 11.597,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.018555
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.7,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00112
+        }
+      ]
+    },
+    "Net-(J107-CAT_D+_IN)": {
+      "total_trace_resistance_ohm": 0.02649,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 16.556,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 15.556,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.02489
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0016
+        }
+      ]
+    },
+    "Net-(J107-CAT_D+_OUT)": {
+      "total_trace_resistance_ohm": 0.026158,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 16.349,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 14.849,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.023758
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.5,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0024
+        }
+      ]
+    },
+    "Net-(J106-GRN_A)": {
+      "total_trace_resistance_ohm": 0.025317,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 15.822,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.391,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000626
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01216
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00448
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.111,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004978
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        }
+      ]
+    },
+    "Net-(Q3-B)": {
+      "total_trace_resistance_ohm": 0.025037,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 15.648,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.302,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000483
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.209,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000334
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00416
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0048
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.107,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000171
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.112,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000179
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        }
+      ]
+    },
+    "Net-(JP2-Pad6)": {
+      "total_trace_resistance_ohm": 0.023666,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 14.791,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00352
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.374,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008598
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0048
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.134,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000214
+        }
+      ]
+    },
+    "Net-(C103-Pad2)": {
+      "total_trace_resistance_ohm": 0.023024,
+      "total_via_resistance_ohm": 0.000913,
+      "total_via_inductance_nH": 0.665,
+      "total_length_mm": 14.39,
+      "via_count": 1,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 8.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01312
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 5.374,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008598
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "Net-(J103-RTS#)": {
+      "total_trace_resistance_ohm": 0.021477,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 13.422,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.239,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000382
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.0,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00736
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00032
+        }
+      ]
+    },
+    "Net-(Q2-B)": {
+      "total_trace_resistance_ohm": 0.021152,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 13.221,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.244,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00039
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00128
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.091,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008146
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.304,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000486
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.244,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00039
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        }
+      ]
+    },
+    "Net-(Q3-E)": {
+      "total_trace_resistance_ohm": 0.021027,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 13.142,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00288
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00384
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.215,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000344
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000906
+        }
+      ]
+    },
+    "Net-(JP1-Pad4)": {
+      "total_trace_resistance_ohm": 0.019922,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 12.451,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00416
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.267,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000427
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.637,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.012219
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        }
+      ]
+    },
+    "Net-(JP2-Pad4)": {
+      "total_trace_resistance_ohm": 0.019922,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 12.451,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00416
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.637,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.012219
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.267,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000427
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002715
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        }
+      ]
+    },
+    "Net-(R101-Pad1)": {
+      "total_trace_resistance_ohm": 0.0188,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 11.75,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00736
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.32,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.35,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00696
+        }
+      ]
+    },
+    "Net-(Q1-B)": {
+      "total_trace_resistance_ohm": 0.018794,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 11.747,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.677,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.005883
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.269,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00043
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.45,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00232
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00512
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.244,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00039
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.244,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00039
+        }
+      ]
+    },
+    "Net-(J101-R)": {
+      "total_trace_resistance_ohm": 0.017645,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 11.027,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.224,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000358
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.361,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000578
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.394,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00543
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.2,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00992
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.001358
+        }
+      ]
+    },
+    "Net-(J103-DTR#)": {
+      "total_trace_resistance_ohm": 0.017163,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 10.727,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.65,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.01064
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.263,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.003621
+        }
+      ]
+    },
+    "Net-(C1-Pad1)": {
+      "total_trace_resistance_ohm": 0.016171,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 10.107,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.45,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00712
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.657,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.009051
+        }
+      ]
+    },
+    "Net-(JP4-Pad2)": {
+      "total_trace_resistance_ohm": 0.011501,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 7.188,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.306,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00049
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.091,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.008146
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.391,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000626
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.4,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00224
+        }
+      ]
+    },
+    "Net-(Q3-C)": {
+      "total_trace_resistance_ohm": 0.010333,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 6.458,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.05,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00168
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00096
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.677,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.005883
+        }
+      ]
+    },
+    "Net-(J106-RED_A)": {
+      "total_trace_resistance_ohm": 0.010272,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 6.42,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002262
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        }
+      ]
+    },
+    "Net-(C101-Pad2)": {
+      "total_trace_resistance_ohm": 0.00904,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 5.65,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000453
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.361,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.000578
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.8,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00768
+        }
+      ]
+    },
+    "Net-(C102-Pad2)": {
+      "total_trace_resistance_ohm": 0.006874,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 4.296,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.546,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004074
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.5,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0024
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.25,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.0004
+        }
+      ]
+    },
+    "Net-(U1-E)": {
+      "total_trace_resistance_ohm": 0.006174,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 3.859,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00096
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.206,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00033
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.225,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00036
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.828,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.004525
+        }
+      ]
+    },
+    "Net-(U1-A)": {
+      "total_trace_resistance_ohm": 0.005104,
+      "total_via_resistance_ohm": 0.0,
+      "total_via_inductance_nH": 0.0,
+      "total_length_mm": 3.191,
+      "via_count": 0,
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00181
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.79,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.002864
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.269,
+          "width_mm": 0.3,
+          "resistance_ohm": 0.00043
+        }
+      ]
+    },
+    "GND_RADIO": {
+      "total_trace_resistance_ohm": 0.0,
+      "total_via_resistance_ohm": 0.010952,
+      "total_via_inductance_nH": 7.985,
+      "total_length_mm": 0.0,
+      "via_count": 12,
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    },
+    "GND_PC": {
+      "total_trace_resistance_ohm": 0.0,
+      "total_via_resistance_ohm": 0.017341,
+      "total_via_inductance_nH": 12.643,
+      "total_length_mm": 0.0,
+      "via_count": 19,
+      "via_details": [
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        },
+        {
+          "drill_mm": 0.4,
+          "resistance_ohm": 0.000913,
+          "inductance_nH": 0.665
+        }
+      ]
+    }
+  },
+  "coupling": []
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "source_of_truth": "hardware/digi_box.kicad_sch",
+  "kicad_version": "10.0.8",
+  "sheet": "A4 landscape, 297 x 210 mm",
+  "native_PDF_pages": 1,
+  "requirements_records": 55,
+  "connected_terminals_checked": 145,
+  "intentional_NC": 4,
+  "NC_markers": 4,
+  "native_ERC_violations": 0,
+  "requirements_netlist_mismatches": [],
+  "requirements_component_mismatches": {
+    "missing": [],
+    "extra": []
+  },
+  "text_margin_violations": 0,
+  "native_export_integrity_passed": true,
+  "confidence": "High for native ERC, export integrity, rendered margins and agreement with recorded requirements; not electrical or physical qualification",
+  "scope_limits": [
+    "Footprints assigned; actual part fit, module voltage/startup and whole USB power budget remain open",
+    "Actual selector body mapping, battery connector/polarity, transformer/pot package mapping remain open",
+    "PTT sink-current, optical-transfer, audio/USB/RF and prototype operation are not qualified",
+    "This check establishes schematic/export consistency only; PCB, SPICE and fabrication evidence are separate"
+  ],
+  "files": {
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "DigiBox.kicad_sym": "a02dbab4f8a4ff7e22cc34a05d23cc325a0745bfb773a46c23d488d2ed19109f",
+    "digi_box_schematic.pdf": "889a2853cf4a17733064bbf33a05d45787ea7439e642adb8f78d69ee28d372cd",
+    "checks/netlist.xml": "3366d141ec394dcfae9469a5030b0b172b337092256e347d6234dd64220c3625",
+    "checks/erc.json": "8c5e5d9d45cd686165945bc190801c994eb1c297d15eebad4f4f322a3c9b1bfc",
+    "checks/page_margins.json": "997f80df99317fd9d00493b484bd74584e3b986e17464e4bd88a1038a10569b8",
+    "checks/export_receipt.json": "0453676f075ddcce02cfbdc172acc5503992c8e6326d26bdeae5427c01792ff9"
+  }
+}

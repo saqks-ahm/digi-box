@@ -1,0 +1,1922 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Approved placement baseline for the frozen v1.0 routed board",
+  "units": "mm relative to PCB top-left (native origin50,50)",
+  "approved_placement_source_sha256": {
+    "digi_box.kicad_pcb": "6f6d51fe30a7ed462c481657e32c928f03ca163dfb983fe697b863bec5d0daf0",
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "digi_box.kicad_pro": "f53a2c3c745d169fb04b810658e88a891bb3fb229a206f11c9ca6cccd0a3053a"
+  },
+  "footprints": {
+    "C1": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        80.0,
+        22.0
+      ],
+      "orientation": 0.0
+    },
+    "C101": {
+      "value": "2u2 film",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "xy": [
+        15.5,
+        29.0
+      ],
+      "orientation": 0.0
+    },
+    "C102": {
+      "value": "2u2 film",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "xy": [
+        15.5,
+        41.0
+      ],
+      "orientation": 0.0
+    },
+    "C103": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        72.5,
+        44.0
+      ],
+      "orientation": 0.0
+    },
+    "C110": {
+      "value": "100n",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        62.6,
+        72.54
+      ],
+      "orientation": 0.0
+    },
+    "C111": {
+      "value": "100n",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        37.5,
+        59.0
+      ],
+      "orientation": 90.0
+    },
+    "C2": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        15.0,
+        70.0
+      ],
+      "orientation": 0.0
+    },
+    "C3": {
+      "value": "1n C0G",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        76.0,
+        13.5
+      ],
+      "orientation": 0.0
+    },
+    "C4": {
+      "value": "1n C0G",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        11.5,
+        56.0
+      ],
+      "orientation": 90.0
+    },
+    "H1": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        5.0,
+        5.0
+      ],
+      "orientation": 0.0
+    },
+    "H2": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        95.0,
+        5.0
+      ],
+      "orientation": 0.0
+    },
+    "H3": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        5.0,
+        75.0
+      ],
+      "orientation": 0.0
+    },
+    "H4": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        95.0,
+        75.0
+      ],
+      "orientation": 0.0
+    },
+    "J1": {
+      "value": "TX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "xy": [
+        6.0,
+        34.0
+      ],
+      "orientation": 90.0
+    },
+    "J101": {
+      "value": "PLAYBACK",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        6.0,
+        47.0
+      ],
+      "orientation": 90.0
+    },
+    "J102": {
+      "value": "RECORD MIC",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        5.0,
+        58.0
+      ],
+      "orientation": 90.0
+    },
+    "J103": {
+      "value": "UART TTL",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "xy": [
+        27.0,
+        75.0
+      ],
+      "orientation": 0.0
+    },
+    "J104": {
+      "value": "RADIO",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        72.0,
+        6.0
+      ],
+      "orientation": 0.0
+    },
+    "J105": {
+      "value": "SPEAKER",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        92.5,
+        18.0
+      ],
+      "orientation": 0.0
+    },
+    "J106": {
+      "value": "PANEL LEDs",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        49.0,
+        13.0
+      ],
+      "orientation": 90.0
+    },
+    "J107": {
+      "value": "CAT / PTT / OFF",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "xy": [
+        22.0,
+        6.0
+      ],
+      "orientation": 0.0
+    },
+    "J110": {
+      "value": "HUB IN / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "xy": [
+        6.0,
+        18.0
+      ],
+      "orientation": 0.0
+    },
+    "J111": {
+      "value": "PANEL OUT / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "xy": [
+        30.0,
+        18.0
+      ],
+      "orientation": 0.0
+    },
+    "J112": {
+      "value": "1S BATTERY",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        83.0,
+        70.0
+      ],
+      "orientation": 0.0
+    },
+    "J2": {
+      "value": "RX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "xy": [
+        17.0,
+        56.0
+      ],
+      "orientation": 0.0
+    },
+    "JP1": {
+      "value": "RX +",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "xy": [
+        83.0,
+        34.0
+      ],
+      "orientation": 0.0
+    },
+    "JP2": {
+      "value": "RX -",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "xy": [
+        94.0,
+        34.0
+      ],
+      "orientation": 0.0
+    },
+    "JP3": {
+      "value": "DTR 1-2 / RTS 2-3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "xy": [
+        41.25,
+        78.0
+      ],
+      "orientation": 90.0
+    },
+    "JP4": {
+      "value": "OPEN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "xy": [
+        4.0,
+        65.5
+      ],
+      "orientation": 90.0
+    },
+    "Q1": {
+      "value": "BC557B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        43.0,
+        65.0
+      ],
+      "orientation": 0.0
+    },
+    "Q2": {
+      "value": "P2N2222AG",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        69.0,
+        75.0
+      ],
+      "orientation": 90.0
+    },
+    "Q3": {
+      "value": "BC547B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        33.0,
+        65.0
+      ],
+      "orientation": 0.0
+    },
+    "R1": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        41.0,
+        27.0
+      ],
+      "orientation": 90.0
+    },
+    "R101": {
+      "value": "680R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        70.0,
+        18.5
+      ],
+      "orientation": 90.0
+    },
+    "R110": {
+      "value": "470R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        30.5,
+        69.0
+      ],
+      "orientation": 0.0
+    },
+    "R111": {
+      "value": "1k8",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        30.5,
+        59.0
+      ],
+      "orientation": 90.0
+    },
+    "R112": {
+      "value": "270R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        48.5,
+        70.5
+      ],
+      "orientation": 90.0
+    },
+    "R113": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        40.5,
+        5.5
+      ],
+      "orientation": 90.0
+    },
+    "R114": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        43.0,
+        10.5
+      ],
+      "orientation": 90.0
+    },
+    "R115": {
+      "value": "2k2",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        62.5,
+        78.0
+      ],
+      "orientation": 0.0
+    },
+    "R116": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        74.3,
+        71.0
+      ],
+      "orientation": 90.0
+    },
+    "R117": {
+      "value": "2k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        34.0,
+        59.0
+      ],
+      "orientation": -90.0
+    },
+    "R118": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        44.5,
+        59.0
+      ],
+      "orientation": -90.0
+    },
+    "R119": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        39.0,
+        69.0
+      ],
+      "orientation": 0.0
+    },
+    "R120": {
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        41.0,
+        59.0
+      ],
+      "orientation": -90.0
+    },
+    "R144": {
+      "value": "2k2",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        10.5,
+        69.5
+      ],
+      "orientation": 90.0
+    },
+    "R15": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        94.0,
+        46.0
+      ],
+      "orientation": 0.0
+    },
+    "R16": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        94.0,
+        51.0
+      ],
+      "orientation": 0.0
+    },
+    "R2": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        40.5,
+        43.0
+      ],
+      "orientation": 0.0
+    },
+    "R3": {
+      "value": "100R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        70.0,
+        26.0
+      ],
+      "orientation": 0.0
+    },
+    "R4": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        83.0,
+        46.0
+      ],
+      "orientation": 0.0
+    },
+    "R5": {
+      "value": "680R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        44.5,
+        44.0
+      ],
+      "orientation": 90.0
+    },
+    "R6": {
+      "value": "100R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        33.9,
+        54.5
+      ],
+      "orientation": 0.0
+    },
+    "R9": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        83.0,
+        51.0
+      ],
+      "orientation": 0.0
+    },
+    "RV1": {
+      "value": "10k linear",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "xy": [
+        40.5,
+        34.0
+      ],
+      "orientation": 0.0
+    },
+    "RV2": {
+      "value": "10k linear",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "xy": [
+        40.5,
+        49.0
+      ],
+      "orientation": 0.0
+    },
+    "T1": {
+      "value": "1:1 LM-NP-1001",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "xy": [
+        57.0,
+        30.0
+      ],
+      "orientation": 90.0
+    },
+    "T2": {
+      "value": "1:1 LM-NP-1001",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "xy": [
+        57.0,
+        52.0
+      ],
+      "orientation": -90.0
+    },
+    "U1": {
+      "value": "4N35 (Everlight)",
+      "footprint": "Package_DIP:DIP-6_W7.62mm",
+      "xy": [
+        51.19,
+        70.0
+      ],
+      "orientation": 0.0
+    }
+  },
+  "pads": [
+    {
+      "ref": "R9",
+      "pin": "1",
+      "xy": [
+        81.45,
+        51.0
+      ],
+      "net": "Net-(JP1-Pad6)"
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "xy": [
+        84.55,
+        51.0
+      ],
+      "net": "Net-(C103-Pad1)"
+    },
+    {
+      "ref": "R117",
+      "pin": "1",
+      "xy": [
+        34.0,
+        57.45
+      ],
+      "net": "+5V_PC"
+    },
+    {
+      "ref": "R117",
+      "pin": "2",
+      "xy": [
+        34.0,
+        60.55
+      ],
+      "net": "Net-(Q3-B)"
+    },
+    {
+      "ref": "Q3",
+      "pin": "1",
+      "xy": [
+        33.0,
+        65.0
+      ],
+      "net": "Net-(Q3-C)"
+    },
+    {
+      "ref": "Q3",
+      "pin": "2",
+      "xy": [
+        35.54,
+        65.0
+      ],
+      "net": "Net-(Q3-B)"
+    },
+    {
+      "ref": "Q3",
+      "pin": "3",
+      "xy": [
+        38.08,
+        65.0
+      ],
+      "net": "Net-(Q3-E)"
+    },
+    {
+      "ref": "H1",
+      "pin": "",
+      "xy": [
+        5.0,
+        5.0
+      ],
+      "net": ""
+    },
+    {
+      "ref": "C110",
+      "pin": "1",
+      "xy": [
+        61.0375,
+        72.54
+      ],
+      "net": "BAT_RADIO"
+    },
+    {
+      "ref": "C110",
+      "pin": "2",
+      "xy": [
+        64.1625,
+        72.54
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "J106",
+      "pin": "1",
+      "xy": [
+        49.0,
+        13.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J106",
+      "pin": "2",
+      "xy": [
+        49.0,
+        10.5
+      ],
+      "net": "Net-(J106-GRN_A)"
+    },
+    {
+      "ref": "J106",
+      "pin": "3",
+      "xy": [
+        49.0,
+        8.0
+      ],
+      "net": "Net-(J106-RED_A)"
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "xy": [
+        17.0,
+        56.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "xy": [
+        20.96,
+        56.0
+      ],
+      "net": "Net-(J2-WIPER)"
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "xy": [
+        24.92,
+        56.0
+      ],
+      "net": "Net-(J2-HIGH)"
+    },
+    {
+      "ref": "R6",
+      "pin": "1",
+      "xy": [
+        32.35,
+        54.5
+      ],
+      "net": "Net-(J2-WIPER)"
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "xy": [
+        35.45,
+        54.5
+      ],
+      "net": "Net-(C2-Pad1)"
+    },
+    {
+      "ref": "R110",
+      "pin": "1",
+      "xy": [
+        28.95,
+        69.0
+      ],
+      "net": "Net-(JP3-Pad2)"
+    },
+    {
+      "ref": "R110",
+      "pin": "2",
+      "xy": [
+        32.05,
+        69.0
+      ],
+      "net": "Net-(Q3-E)"
+    },
+    {
+      "ref": "R116",
+      "pin": "1",
+      "xy": [
+        74.3,
+        72.55
+      ],
+      "net": "Net-(Q2-B)"
+    },
+    {
+      "ref": "R116",
+      "pin": "2",
+      "xy": [
+        74.3,
+        69.45
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "R16",
+      "pin": "1",
+      "xy": [
+        92.45,
+        51.0
+      ],
+      "net": "Net-(JP2-Pad6)"
+    },
+    {
+      "ref": "R16",
+      "pin": "2",
+      "xy": [
+        95.55,
+        51.0
+      ],
+      "net": "Net-(JP2-Pad2)"
+    },
+    {
+      "ref": "R15",
+      "pin": "1",
+      "xy": [
+        92.45,
+        46.0
+      ],
+      "net": "Net-(JP2-Pad4)"
+    },
+    {
+      "ref": "R15",
+      "pin": "2",
+      "xy": [
+        95.55,
+        46.0
+      ],
+      "net": "Net-(JP2-Pad2)"
+    },
+    {
+      "ref": "J110",
+      "pin": "1",
+      "xy": [
+        6.0,
+        18.0
+      ],
+      "net": "Net-(J110-VBUS)"
+    },
+    {
+      "ref": "J110",
+      "pin": "2",
+      "xy": [
+        8.5,
+        18.0
+      ],
+      "net": "Net-(J110-D-)"
+    },
+    {
+      "ref": "J110",
+      "pin": "3",
+      "xy": [
+        11.0,
+        18.0
+      ],
+      "net": "Net-(J107-CAT_D+_IN)"
+    },
+    {
+      "ref": "J110",
+      "pin": "4",
+      "xy": [
+        13.5,
+        18.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J110",
+      "pin": "5",
+      "xy": [
+        16.0,
+        18.0
+      ],
+      "net": "Net-(J110-SHIELD)"
+    },
+    {
+      "ref": "R144",
+      "pin": "1",
+      "xy": [
+        10.5,
+        71.05
+      ],
+      "net": "Net-(JP4-Pad2)"
+    },
+    {
+      "ref": "R144",
+      "pin": "2",
+      "xy": [
+        10.5,
+        67.95
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "H2",
+      "pin": "",
+      "xy": [
+        95.0,
+        5.0
+      ],
+      "net": ""
+    },
+    {
+      "ref": "C4",
+      "pin": "1",
+      "xy": [
+        11.5,
+        57.5625
+      ],
+      "net": "Net-(J102-MIC)"
+    },
+    {
+      "ref": "C4",
+      "pin": "2",
+      "xy": [
+        11.5,
+        54.4375
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "H3",
+      "pin": "",
+      "xy": [
+        5.0,
+        75.0
+      ],
+      "net": ""
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "xy": [
+        44.5,
+        45.55
+      ],
+      "net": "Net-(J2-HIGH)"
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "xy": [
+        44.5,
+        42.45
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "Q1",
+      "pin": "1",
+      "xy": [
+        43.0,
+        65.0
+      ],
+      "net": "Net-(J107-DRIVE)"
+    },
+    {
+      "ref": "Q1",
+      "pin": "2",
+      "xy": [
+        45.54,
+        65.0
+      ],
+      "net": "Net-(Q1-B)"
+    },
+    {
+      "ref": "Q1",
+      "pin": "3",
+      "xy": [
+        48.08,
+        65.0
+      ],
+      "net": "+5V_PC"
+    },
+    {
+      "ref": "JP4",
+      "pin": "1",
+      "xy": [
+        4.0,
+        65.5
+      ],
+      "net": "Net-(J102-MIC)"
+    },
+    {
+      "ref": "JP4",
+      "pin": "2",
+      "xy": [
+        6.54,
+        65.5
+      ],
+      "net": "Net-(JP4-Pad2)"
+    },
+    {
+      "ref": "Q2",
+      "pin": "1",
+      "xy": [
+        69.0,
+        75.0
+      ],
+      "net": "Net-(J104-PTT#)"
+    },
+    {
+      "ref": "Q2",
+      "pin": "2",
+      "xy": [
+        69.0,
+        72.46
+      ],
+      "net": "Net-(Q2-B)"
+    },
+    {
+      "ref": "Q2",
+      "pin": "3",
+      "xy": [
+        69.0,
+        69.92
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "R119",
+      "pin": "1",
+      "xy": [
+        37.45,
+        69.0
+      ],
+      "net": "Net-(Q3-C)"
+    },
+    {
+      "ref": "R119",
+      "pin": "2",
+      "xy": [
+        40.55,
+        69.0
+      ],
+      "net": "Net-(Q1-B)"
+    },
+    {
+      "ref": "RV1",
+      "pin": "1",
+      "xy": [
+        40.5,
+        34.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "RV1",
+      "pin": "2",
+      "xy": [
+        43.0,
+        39.0
+      ],
+      "net": "/TX_DRIVE"
+    },
+    {
+      "ref": "RV1",
+      "pin": "3",
+      "xy": [
+        45.5,
+        34.0
+      ],
+      "net": "/TX_MONO"
+    },
+    {
+      "ref": "J107",
+      "pin": "1",
+      "xy": [
+        22.0,
+        6.0
+      ],
+      "net": "Net-(J107-CAT_D+_IN)"
+    },
+    {
+      "ref": "J107",
+      "pin": "2",
+      "xy": [
+        24.5,
+        6.0
+      ],
+      "net": "Net-(J107-CAT_D+_OUT)"
+    },
+    {
+      "ref": "J107",
+      "pin": "3",
+      "xy": [
+        27.0,
+        6.0
+      ],
+      "net": "unconnected-(J107-SPARE-Pad3)"
+    },
+    {
+      "ref": "J107",
+      "pin": "4",
+      "xy": [
+        29.5,
+        6.0
+      ],
+      "net": "Net-(J107-DRIVE)"
+    },
+    {
+      "ref": "J107",
+      "pin": "5",
+      "xy": [
+        32.0,
+        6.0
+      ],
+      "net": "unconnected-(J107-SPARE-Pad5)"
+    },
+    {
+      "ref": "J107",
+      "pin": "6",
+      "xy": [
+        34.5,
+        6.0
+      ],
+      "net": "Net-(J107-FEED)"
+    },
+    {
+      "ref": "J102",
+      "pin": "1",
+      "xy": [
+        5.0,
+        58.0
+      ],
+      "net": "Net-(J102-MIC)"
+    },
+    {
+      "ref": "J102",
+      "pin": "2",
+      "xy": [
+        5.0,
+        55.5
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J104",
+      "pin": "1",
+      "xy": [
+        72.0,
+        6.0
+      ],
+      "net": "Net-(J104-MIC)"
+    },
+    {
+      "ref": "J104",
+      "pin": "2",
+      "xy": [
+        74.5,
+        6.0
+      ],
+      "net": "Net-(J104-PTT#)"
+    },
+    {
+      "ref": "J104",
+      "pin": "3",
+      "xy": [
+        77.0,
+        6.0
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "J101",
+      "pin": "1",
+      "xy": [
+        6.0,
+        47.0
+      ],
+      "net": "Net-(J101-L)"
+    },
+    {
+      "ref": "J101",
+      "pin": "2",
+      "xy": [
+        6.0,
+        44.5
+      ],
+      "net": "Net-(J101-R)"
+    },
+    {
+      "ref": "J101",
+      "pin": "3",
+      "xy": [
+        6.0,
+        42.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "R113",
+      "pin": "1",
+      "xy": [
+        40.5,
+        7.05
+      ],
+      "net": "+5V_PC"
+    },
+    {
+      "ref": "R113",
+      "pin": "2",
+      "xy": [
+        40.5,
+        3.95
+      ],
+      "net": "Net-(J106-GRN_A)"
+    },
+    {
+      "ref": "C3",
+      "pin": "1",
+      "xy": [
+        74.4375,
+        13.5
+      ],
+      "net": "Net-(J104-MIC)"
+    },
+    {
+      "ref": "C3",
+      "pin": "2",
+      "xy": [
+        77.5625,
+        13.5
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "RV2",
+      "pin": "1",
+      "xy": [
+        40.5,
+        49.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "RV2",
+      "pin": "2",
+      "xy": [
+        43.0,
+        54.0
+      ],
+      "net": "Net-(J2-WIPER)"
+    },
+    {
+      "ref": "RV2",
+      "pin": "3",
+      "xy": [
+        45.5,
+        49.0
+      ],
+      "net": "Net-(J2-HIGH)"
+    },
+    {
+      "ref": "R112",
+      "pin": "1",
+      "xy": [
+        48.5,
+        72.05
+      ],
+      "net": "Net-(J107-FEED)"
+    },
+    {
+      "ref": "R112",
+      "pin": "2",
+      "xy": [
+        48.5,
+        68.95
+      ],
+      "net": "Net-(U1-A)"
+    },
+    {
+      "ref": "C111",
+      "pin": "1",
+      "xy": [
+        37.5,
+        60.5625
+      ],
+      "net": "Net-(Q3-B)"
+    },
+    {
+      "ref": "C111",
+      "pin": "2",
+      "xy": [
+        37.5,
+        57.4375
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J111",
+      "pin": "1",
+      "xy": [
+        30.0,
+        18.0
+      ],
+      "net": "Net-(J110-VBUS)"
+    },
+    {
+      "ref": "J111",
+      "pin": "2",
+      "xy": [
+        32.5,
+        18.0
+      ],
+      "net": "Net-(J110-D-)"
+    },
+    {
+      "ref": "J111",
+      "pin": "3",
+      "xy": [
+        35.0,
+        18.0
+      ],
+      "net": "Net-(J107-CAT_D+_OUT)"
+    },
+    {
+      "ref": "J111",
+      "pin": "4",
+      "xy": [
+        37.5,
+        18.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J111",
+      "pin": "5",
+      "xy": [
+        40.0,
+        18.0
+      ],
+      "net": "Net-(J110-SHIELD)"
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "xy": [
+        81.45,
+        46.0
+      ],
+      "net": "Net-(JP1-Pad4)"
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "xy": [
+        84.55,
+        46.0
+      ],
+      "net": "Net-(C103-Pad1)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "1",
+      "xy": [
+        83.0,
+        34.0
+      ],
+      "net": "Net-(J105-SPK_+)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "2",
+      "xy": [
+        85.54,
+        34.0
+      ],
+      "net": "Net-(C103-Pad1)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "3",
+      "xy": [
+        83.0,
+        36.54
+      ],
+      "net": "Net-(J105-SPK_+)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "4",
+      "xy": [
+        85.54,
+        36.54
+      ],
+      "net": "Net-(JP1-Pad4)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "5",
+      "xy": [
+        83.0,
+        39.08
+      ],
+      "net": "Net-(J105-SPK_+)"
+    },
+    {
+      "ref": "JP1",
+      "pin": "6",
+      "xy": [
+        85.54,
+        39.08
+      ],
+      "net": "Net-(JP1-Pad6)"
+    },
+    {
+      "ref": "J103",
+      "pin": "1",
+      "xy": [
+        27.0,
+        75.0
+      ],
+      "net": "+5V_PC"
+    },
+    {
+      "ref": "J103",
+      "pin": "2",
+      "xy": [
+        29.5,
+        75.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J103",
+      "pin": "3",
+      "xy": [
+        32.0,
+        75.0
+      ],
+      "net": "Net-(J103-DTR#)"
+    },
+    {
+      "ref": "J103",
+      "pin": "4",
+      "xy": [
+        34.5,
+        75.0
+      ],
+      "net": "Net-(J103-RTS#)"
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "xy": [
+        41.0,
+        28.55
+      ],
+      "net": "Net-(C101-Pad2)"
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "xy": [
+        41.0,
+        25.45
+      ],
+      "net": "/TX_MONO"
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "xy": [
+        38.95,
+        43.0
+      ],
+      "net": "Net-(C102-Pad2)"
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "xy": [
+        42.05,
+        43.0
+      ],
+      "net": "/TX_MONO"
+    },
+    {
+      "ref": "J105",
+      "pin": "1",
+      "xy": [
+        92.5,
+        18.0
+      ],
+      "net": "Net-(J105-SPK_+)"
+    },
+    {
+      "ref": "J105",
+      "pin": "2",
+      "xy": [
+        95.0,
+        18.0
+      ],
+      "net": "Net-(J105-SPK_-)"
+    },
+    {
+      "ref": "J112",
+      "pin": "1",
+      "xy": [
+        83.0,
+        70.0
+      ],
+      "net": "BAT_RADIO"
+    },
+    {
+      "ref": "J112",
+      "pin": "2",
+      "xy": [
+        85.5,
+        70.0
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "R120",
+      "pin": "1",
+      "xy": [
+        41.0,
+        57.45
+      ],
+      "net": "Net-(JP3-Pad2)"
+    },
+    {
+      "ref": "R120",
+      "pin": "2",
+      "xy": [
+        41.0,
+        60.55
+      ],
+      "net": "Net-(Q3-B)"
+    },
+    {
+      "ref": "U1",
+      "pin": "1",
+      "xy": [
+        51.19,
+        70.0
+      ],
+      "net": "Net-(U1-A)"
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "xy": [
+        51.19,
+        72.54
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "xy": [
+        51.19,
+        75.08
+      ],
+      "net": "unconnected-(U1-NC-Pad3)"
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "xy": [
+        58.81,
+        75.08
+      ],
+      "net": "Net-(U1-E)"
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "xy": [
+        58.81,
+        72.54
+      ],
+      "net": "BAT_RADIO"
+    },
+    {
+      "ref": "U1",
+      "pin": "6",
+      "xy": [
+        58.81,
+        70.0
+      ],
+      "net": "unconnected-(U1-B-Pad6)"
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "xy": [
+        6.0,
+        34.0
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "xy": [
+        6.0,
+        30.04
+      ],
+      "net": "/TX_DRIVE"
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "xy": [
+        6.0,
+        26.08
+      ],
+      "net": "/TX_MONO"
+    },
+    {
+      "ref": "T2",
+      "pin": "1",
+      "xy": [
+        63.35,
+        48.19
+      ],
+      "net": "Net-(C103-Pad2)"
+    },
+    {
+      "ref": "T2",
+      "pin": "4",
+      "xy": [
+        63.35,
+        55.81
+      ],
+      "net": "Net-(JP2-Pad2)"
+    },
+    {
+      "ref": "T2",
+      "pin": "5",
+      "xy": [
+        50.65,
+        55.81
+      ],
+      "net": "Net-(J2-HIGH)"
+    },
+    {
+      "ref": "T2",
+      "pin": "8",
+      "xy": [
+        50.65,
+        48.19
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "C1",
+      "pin": "1",
+      "xy": [
+        80.0,
+        22.0
+      ],
+      "net": "Net-(C1-Pad1)"
+    },
+    {
+      "ref": "C1",
+      "pin": "2",
+      "xy": [
+        83.5,
+        22.0
+      ],
+      "net": "Net-(J104-MIC)"
+    },
+    {
+      "ref": "R114",
+      "pin": "1",
+      "xy": [
+        43.0,
+        12.05
+      ],
+      "net": "Net-(J107-FEED)"
+    },
+    {
+      "ref": "R114",
+      "pin": "2",
+      "xy": [
+        43.0,
+        8.95
+      ],
+      "net": "Net-(J106-RED_A)"
+    },
+    {
+      "ref": "T1",
+      "pin": "1",
+      "xy": [
+        50.65,
+        33.81
+      ],
+      "net": "/TX_DRIVE"
+    },
+    {
+      "ref": "T1",
+      "pin": "4",
+      "xy": [
+        50.65,
+        26.19
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "T1",
+      "pin": "5",
+      "xy": [
+        63.35,
+        26.19
+      ],
+      "net": "Net-(R101-Pad1)"
+    },
+    {
+      "ref": "T1",
+      "pin": "8",
+      "xy": [
+        63.35,
+        33.81
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "H4",
+      "pin": "",
+      "xy": [
+        95.0,
+        75.0
+      ],
+      "net": ""
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "xy": [
+        68.45,
+        26.0
+      ],
+      "net": "Net-(R101-Pad1)"
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "xy": [
+        71.55,
+        26.0
+      ],
+      "net": "Net-(C1-Pad1)"
+    },
+    {
+      "ref": "C2",
+      "pin": "1",
+      "xy": [
+        15.0,
+        70.0
+      ],
+      "net": "Net-(C2-Pad1)"
+    },
+    {
+      "ref": "C2",
+      "pin": "2",
+      "xy": [
+        18.5,
+        70.0
+      ],
+      "net": "Net-(J102-MIC)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "1",
+      "xy": [
+        94.0,
+        34.0
+      ],
+      "net": "Net-(J105-SPK_-)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "2",
+      "xy": [
+        96.54,
+        34.0
+      ],
+      "net": "Net-(JP2-Pad2)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "3",
+      "xy": [
+        94.0,
+        36.54
+      ],
+      "net": "Net-(J105-SPK_-)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "4",
+      "xy": [
+        96.54,
+        36.54
+      ],
+      "net": "Net-(JP2-Pad4)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "5",
+      "xy": [
+        94.0,
+        39.08
+      ],
+      "net": "Net-(J105-SPK_-)"
+    },
+    {
+      "ref": "JP2",
+      "pin": "6",
+      "xy": [
+        96.54,
+        39.08
+      ],
+      "net": "Net-(JP2-Pad6)"
+    },
+    {
+      "ref": "R101",
+      "pin": "1",
+      "xy": [
+        70.0,
+        20.05
+      ],
+      "net": "Net-(R101-Pad1)"
+    },
+    {
+      "ref": "R101",
+      "pin": "2",
+      "xy": [
+        70.0,
+        16.95
+      ],
+      "net": "GND_RADIO"
+    },
+    {
+      "ref": "C102",
+      "pin": "1",
+      "xy": [
+        15.5,
+        41.0
+      ],
+      "net": "Net-(J101-R)"
+    },
+    {
+      "ref": "C102",
+      "pin": "2",
+      "xy": [
+        35.5,
+        41.0
+      ],
+      "net": "Net-(C102-Pad2)"
+    },
+    {
+      "ref": "C101",
+      "pin": "1",
+      "xy": [
+        15.5,
+        29.0
+      ],
+      "net": "Net-(J101-L)"
+    },
+    {
+      "ref": "C101",
+      "pin": "2",
+      "xy": [
+        35.5,
+        29.0
+      ],
+      "net": "Net-(C101-Pad2)"
+    },
+    {
+      "ref": "C103",
+      "pin": "1",
+      "xy": [
+        72.5,
+        44.0
+      ],
+      "net": "Net-(C103-Pad1)"
+    },
+    {
+      "ref": "C103",
+      "pin": "2",
+      "xy": [
+        76.0,
+        44.0
+      ],
+      "net": "Net-(C103-Pad2)"
+    },
+    {
+      "ref": "R115",
+      "pin": "1",
+      "xy": [
+        60.95,
+        78.0
+      ],
+      "net": "Net-(U1-E)"
+    },
+    {
+      "ref": "R115",
+      "pin": "2",
+      "xy": [
+        64.05,
+        78.0
+      ],
+      "net": "Net-(Q2-B)"
+    },
+    {
+      "ref": "R111",
+      "pin": "1",
+      "xy": [
+        30.5,
+        60.55
+      ],
+      "net": "Net-(Q3-B)"
+    },
+    {
+      "ref": "R111",
+      "pin": "2",
+      "xy": [
+        30.5,
+        57.45
+      ],
+      "net": "GND_PC"
+    },
+    {
+      "ref": "R118",
+      "pin": "1",
+      "xy": [
+        44.5,
+        57.45
+      ],
+      "net": "+5V_PC"
+    },
+    {
+      "ref": "R118",
+      "pin": "2",
+      "xy": [
+        44.5,
+        60.55
+      ],
+      "net": "Net-(Q1-B)"
+    },
+    {
+      "ref": "JP3",
+      "pin": "1",
+      "xy": [
+        41.25,
+        78.0
+      ],
+      "net": "Net-(J103-DTR#)"
+    },
+    {
+      "ref": "JP3",
+      "pin": "2",
+      "xy": [
+        43.79,
+        78.0
+      ],
+      "net": "Net-(JP3-Pad2)"
+    },
+    {
+      "ref": "JP3",
+      "pin": "3",
+      "xy": [
+        46.33,
+        78.0
+      ],
+      "net": "Net-(J103-RTS#)"
+    }
+  ]
+}

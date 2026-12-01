@@ -1,0 +1,12 @@
+{
+  "source_of_truth": "hardware/digi_box.kicad_sch",
+  "schematic_sha256": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+  "schematic_modified_by_export": false,
+  "outputs_sha256": {
+    "digi_box_schematic.pdf": "889a2853cf4a17733064bbf33a05d45787ea7439e642adb8f78d69ee28d372cd",
+    "checks/erc.json": "8c5e5d9d45cd686165945bc190801c994eb1c297d15eebad4f4f322a3c9b1bfc",
+    "checks/netlist.xml": "3366d141ec394dcfae9469a5030b0b172b337092256e347d6234dd64220c3625",
+    "checks/page_margins.json": "997f80df99317fd9d00493b484bd74584e3b986e17464e4bd88a1038a10569b8"
+  },
+  "native_ERC_rechecked": "2026-12-01"
+}

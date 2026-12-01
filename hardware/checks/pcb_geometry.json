@@ -1,0 +1,7639 @@
+{
+  "date": "2026-12-01",
+  "native_CAD_modified": false,
+  "source_sha256": {
+    "digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842"
+  },
+  "units": "mm relative to PCB top-left (native origin50,50)",
+  "footprints": {
+    "C1": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        80.0,
+        22.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        76.975,
+        17.225,
+        86.525,
+        26.775
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C3",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "J105",
+          "gap_mm": 3.0
+        },
+        {
+          "ref": "R3",
+          "gap_mm": 4.5
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 5.43
+        }
+      ],
+      "reference_box": [
+        80.78143,
+        15.4879,
+        82.71857,
+        16.9621
+      ]
+    },
+    "C101": {
+      "value": "2u2 film",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "xy": [
+        15.5,
+        29.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        13.475,
+        24.475,
+        37.525,
+        33.525
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "RV1",
+          "gap_mm": 1.92
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "R1",
+          "gap_mm": 2.32
+        },
+        {
+          "ref": "J110",
+          "gap_mm": 2.55
+        }
+      ],
+      "reference_box": [
+        23.67429,
+        22.7379,
+        27.32572,
+        24.2121
+      ]
+    },
+    "C102": {
+      "value": "2u2 film",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "xy": [
+        15.5,
+        41.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        13.475,
+        36.475,
+        37.525,
+        45.525
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R2",
+          "gap_mm": 0.5
+        },
+        {
+          "ref": "RV1",
+          "gap_mm": 1.92
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 2.7012
+        }
+      ],
+      "reference_box": [
+        23.67429,
+        34.7379,
+        27.32572,
+        36.2121
+      ]
+    },
+    "C103": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        72.5,
+        44.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        69.475,
+        39.225,
+        79.025,
+        48.775
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R4",
+          "gap_mm": 1.5
+        },
+        {
+          "ref": "R9",
+          "gap_mm": 1.8425
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 2.18
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 2.95
+        }
+      ],
+      "reference_box": [
+        72.42429,
+        37.4879,
+        76.07572,
+        38.9621
+      ]
+    },
+    "C110": {
+      "value": "100n",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        62.6,
+        72.54
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        60.095,
+        71.365,
+        65.105,
+        73.715
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "U1",
+          "gap_mm": 0.21
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 0.62
+        },
+        {
+          "ref": "R115",
+          "gap_mm": 3.13
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 8.04
+        }
+      ],
+      "reference_box": [
+        60.77429,
+        69.6279,
+        64.42571,
+        71.1021
+      ]
+    },
+    "C111": {
+      "value": "100n",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        37.5,
+        59.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        36.325,
+        56.495,
+        38.675,
+        61.505
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q3",
+          "gap_mm": 0.22
+        },
+        {
+          "ref": "R6",
+          "gap_mm": 0.84
+        },
+        {
+          "ref": "R117",
+          "gap_mm": 1.17
+        },
+        {
+          "ref": "R120",
+          "gap_mm": 1.17
+        }
+      ],
+      "reference_box": [
+        38.5714,
+        57.35714,
+        39.9286,
+        60.64286
+      ]
+    },
+    "C2": {
+      "value": "10u BP",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "xy": [
+        15.0,
+        70.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        11.975,
+        65.225,
+        21.525,
+        74.775
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R144",
+          "gap_mm": 0.32
+        },
+        {
+          "ref": "J103",
+          "gap_mm": 2.5
+        },
+        {
+          "ref": "H3",
+          "gap_mm": 3.5
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 3.63
+        }
+      ],
+      "reference_box": [
+        15.78143,
+        75.0379,
+        17.71857,
+        76.5121
+      ]
+    },
+    "C3": {
+      "value": "1n C0G",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        76.0,
+        13.5
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        73.495,
+        12.325,
+        78.505,
+        14.675
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J104",
+          "gap_mm": 2.4
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 2.7015
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 9.0676
+        }
+      ],
+      "reference_box": [
+        75.03143,
+        14.9379,
+        76.96857,
+        16.4121
+      ]
+    },
+    "C4": {
+      "value": "1n C0G",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "xy": [
+        11.5,
+        56.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        10.325,
+        53.495,
+        12.675,
+        58.505
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J102",
+          "gap_mm": 1.4
+        },
+        {
+          "ref": "J2",
+          "gap_mm": 1.85
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 3.5427
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 5.5642
+        }
+      ],
+      "reference_box": [
+        10.53143,
+        51.7579,
+        12.46857,
+        53.2321
+      ]
+    },
+    "H1": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        5.0,
+        5.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        1.525,
+        1.525,
+        8.475,
+        8.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J110",
+          "gap_mm": 6.65
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 10.55
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 15.13
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 16.7631
+        }
+      ],
+      "reference_box": [
+        3.875,
+        0.00175,
+        6.125,
+        1.69825
+      ]
+    },
+    "H2": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        95.0,
+        5.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        91.525,
+        1.525,
+        98.475,
+        8.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J105",
+          "gap_mm": 6.65
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 10.0778
+        },
+        {
+          "ref": "J104",
+          "gap_mm": 11.55
+        },
+        {
+          "ref": "C3",
+          "gap_mm": 13.5773
+        }
+      ],
+      "reference_box": [
+        93.875,
+        0.00175,
+        96.125,
+        1.69825
+      ]
+    },
+    "H3": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        5.0,
+        75.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        1.525,
+        71.525,
+        8.475,
+        78.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R144",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 3.5
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 4.23
+        },
+        {
+          "ref": "J102",
+          "gap_mm": 10.55
+        }
+      ],
+      "reference_box": [
+        3.875,
+        70.00175,
+        6.125,
+        71.69825
+      ]
+    },
+    "H4": {
+      "value": "M3 NPTH",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "xy": [
+        95.0,
+        75.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        91.525,
+        71.525,
+        98.475,
+        78.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J112",
+          "gap_mm": 3.05
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 16.07
+        },
+        {
+          "ref": "R16",
+          "gap_mm": 19.37
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 19.75
+        }
+      ],
+      "reference_box": [
+        93.875,
+        70.00175,
+        96.125,
+        71.69825
+      ]
+    },
+    "J1": {
+      "value": "TX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "xy": [
+        6.0,
+        34.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        1.775,
+        23.605,
+        11.325,
+        36.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J110",
+          "gap_mm": 1.68
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 2.55
+        }
+      ],
+      "reference_box": [
+        5.13857,
+        36.9629,
+        6.86143,
+        38.4371
+      ]
+    },
+    "J101": {
+      "value": "PLAYBACK",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        6.0,
+        47.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        3.125,
+        39.025,
+        9.925,
+        49.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J102",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "C4",
+          "gap_mm": 3.5427
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 3.55
+        }
+      ],
+      "reference_box": [
+        4.28143,
+        50.4629,
+        7.71857,
+        51.9371
+      ]
+    },
+    "J102": {
+      "value": "RECORD MIC",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        5.0,
+        58.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        2.125,
+        52.525,
+        8.925,
+        60.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C4",
+          "gap_mm": 1.4
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 2.73
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 5.2312
+        }
+      ],
+      "reference_box": [
+        3.28143,
+        61.3629,
+        6.71857,
+        62.8371
+      ]
+    },
+    "J103": {
+      "value": "UART TTL",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "xy": [
+        27.0,
+        75.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        24.025,
+        72.125,
+        37.475,
+        78.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R110",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "JP3",
+          "gap_mm": 1.98
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 2.5
+        }
+      ],
+      "reference_box": [
+        21.9879,
+        73.80643,
+        23.4621,
+        77.24357
+      ]
+    },
+    "J104": {
+      "value": "RADIO",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        72.0,
+        6.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        69.025,
+        3.125,
+        79.975,
+        9.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C3",
+          "gap_mm": 2.4
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 6.1
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 7.3
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 10.8422
+        }
+      ],
+      "reference_box": [
+        66.9879,
+        4.80643,
+        68.4621,
+        8.24357
+      ]
+    },
+    "J105": {
+      "value": "SPEAKER",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        92.5,
+        18.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        89.525,
+        15.125,
+        97.975,
+        21.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C1",
+          "gap_mm": 3.0
+        },
+        {
+          "ref": "H2",
+          "gap_mm": 6.65
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 10.28
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 10.5086
+        }
+      ],
+      "reference_box": [
+        91.28143,
+        12.8629,
+        94.71857,
+        14.3371
+      ]
+    },
+    "J106": {
+      "value": "PANEL LEDs",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "xy": [
+        49.0,
+        13.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        46.125,
+        5.025,
+        52.925,
+        15.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R114",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 3.15
+        },
+        {
+          "ref": "R113",
+          "gap_mm": 4.47
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 4.5
+        }
+      ],
+      "reference_box": [
+        48.28143,
+        17.0629,
+        51.71857,
+        18.5371
+      ]
+    },
+    "J107": {
+      "value": "CAT / PTT / OFF",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "xy": [
+        22.0,
+        6.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        19.025,
+        3.125,
+        37.475,
+        9.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R113",
+          "gap_mm": 1.87
+        },
+        {
+          "ref": "R114",
+          "gap_mm": 4.37
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 5.2
+        },
+        {
+          "ref": "J110",
+          "gap_mm": 5.2002
+        }
+      ],
+      "reference_box": [
+        16.28143,
+        0.7629,
+        19.71857,
+        2.2371
+      ]
+    },
+    "J110": {
+      "value": "HUB IN / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "xy": [
+        6.0,
+        18.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        3.025,
+        15.125,
+        18.975,
+        21.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J1",
+          "gap_mm": 1.68
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 5.2002
+        },
+        {
+          "ref": "H1",
+          "gap_mm": 6.65
+        }
+      ],
+      "reference_box": [
+        9.28143,
+        12.6629,
+        12.71857,
+        14.1371
+      ]
+    },
+    "J111": {
+      "value": "PANEL OUT / XH5",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "xy": [
+        30.0,
+        18.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        27.025,
+        15.125,
+        42.975,
+        21.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R114",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "R1",
+          "gap_mm": 2.6
+        },
+        {
+          "ref": "J106",
+          "gap_mm": 3.15
+        }
+      ],
+      "reference_box": [
+        33.28143,
+        12.6629,
+        36.71857,
+        14.1371
+      ]
+    },
+    "J112": {
+      "value": "1S BATTERY",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "xy": [
+        83.0,
+        70.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        80.025,
+        67.125,
+        88.475,
+        73.925
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "H4",
+          "gap_mm": 3.05
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 4.57
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 8.25
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 14.6154
+        }
+      ],
+      "reference_box": [
+        77.9879,
+        68.80643,
+        79.4621,
+        72.24357
+      ]
+    },
+    "J2": {
+      "value": "RX PANEL / VH3",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "xy": [
+        17.0,
+        56.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        14.525,
+        51.775,
+        27.395,
+        61.325
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C4",
+          "gap_mm": 1.85
+        },
+        {
+          "ref": "R111",
+          "gap_mm": 1.95
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 3.9
+        },
+        {
+          "ref": "R6",
+          "gap_mm": 4.03
+        }
+      ],
+      "reference_box": [
+        20.13857,
+        49.0629,
+        21.86143,
+        50.5371
+      ]
+    },
+    "JP1": {
+      "value": "RX +",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "xy": [
+        83.0,
+        34.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        81.205,
+        32.205,
+        87.345,
+        40.875
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C103",
+          "gap_mm": 2.18
+        },
+        {
+          "ref": "R4",
+          "gap_mm": 3.97
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 4.86
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 5.43
+        }
+      ],
+      "reference_box": [
+        82.95857,
+        29.8629,
+        85.58143,
+        31.3371
+      ]
+    },
+    "JP2": {
+      "value": "RX -",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "xy": [
+        94.0,
+        34.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        92.205,
+        32.205,
+        98.345,
+        40.875
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R15",
+          "gap_mm": 3.97
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 4.86
+        },
+        {
+          "ref": "R4",
+          "gap_mm": 7.8137
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 7.8579
+        }
+      ],
+      "reference_box": [
+        93.95857,
+        29.8629,
+        96.58143,
+        31.3371
+      ]
+    },
+    "JP3": {
+      "value": "DTR 1-2 / RTS 2-3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "xy": [
+        41.25,
+        78.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        39.455,
+        76.205,
+        48.125,
+        79.795
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "J103",
+          "gap_mm": 1.98
+        },
+        {
+          "ref": "U1",
+          "gap_mm": 1.98
+        },
+        {
+          "ref": "R112",
+          "gap_mm": 3.23
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 6.05
+        }
+      ],
+      "reference_box": [
+        38.68857,
+        73.0629,
+        41.31143,
+        74.5371
+      ]
+    },
+    "JP4": {
+      "value": "OPEN",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "xy": [
+        4.0,
+        65.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        2.205,
+        63.705,
+        8.345,
+        67.295
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R144",
+          "gap_mm": 1.0
+        },
+        {
+          "ref": "J102",
+          "gap_mm": 2.73
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 3.63
+        },
+        {
+          "ref": "H3",
+          "gap_mm": 4.23
+        }
+      ],
+      "reference_box": [
+        3.96357,
+        67.5579,
+        6.58643,
+        69.0321
+      ]
+    },
+    "Q1": {
+      "value": "BC557B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        43.0,
+        65.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        41.475,
+        61.725,
+        49.625,
+        67.775
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R119",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 0.2
+        },
+        {
+          "ref": "R112",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "R120",
+          "gap_mm": 0.25
+        }
+      ],
+      "reference_box": [
+        39.4379,
+        63.76,
+        40.9121,
+        65.74
+      ]
+    },
+    "Q2": {
+      "value": "P2N2222AG",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        69.0,
+        75.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        65.725,
+        68.375,
+        71.775,
+        76.525
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C110",
+          "gap_mm": 0.62
+        },
+        {
+          "ref": "R115",
+          "gap_mm": 0.8154
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 1.37
+        },
+        {
+          "ref": "U1",
+          "gap_mm": 5.84
+        }
+      ],
+      "reference_box": [
+        67.76,
+        66.6379,
+        69.74,
+        68.1121
+      ]
+    },
+    "Q3": {
+      "value": "BC547B",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "xy": [
+        33.0,
+        65.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        31.475,
+        61.725,
+        39.625,
+        67.775
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R110",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "C111",
+          "gap_mm": 0.22
+        },
+        {
+          "ref": "R117",
+          "gap_mm": 0.25
+        }
+      ],
+      "reference_box": [
+        29.185,
+        64.0129,
+        31.165,
+        65.4871
+      ]
+    },
+    "R1": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        41.0,
+        27.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        39.845,
+        24.525,
+        42.155,
+        29.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C101",
+          "gap_mm": 2.32
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 2.6
+        },
+        {
+          "ref": "RV1",
+          "gap_mm": 2.95
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 5.32
+        }
+      ],
+      "reference_box": [
+        40.03143,
+        29.7379,
+        41.96857,
+        31.2121
+      ]
+    },
+    "R101": {
+      "value": "680R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        70.0,
+        18.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        68.845,
+        16.025,
+        71.155,
+        20.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "T1",
+          "gap_mm": 2.32
+        },
+        {
+          "ref": "C3",
+          "gap_mm": 2.7015
+        },
+        {
+          "ref": "R3",
+          "gap_mm": 3.87
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 5.82
+        }
+      ],
+      "reference_box": [
+        68.17429,
+        14.2879,
+        71.82572,
+        15.7621
+      ]
+    },
+    "R110": {
+      "value": "470R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        30.5,
+        69.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        28.025,
+        67.845,
+        32.975,
+        70.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q3",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "J103",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 3.55
+        },
+        {
+          "ref": "R117",
+          "gap_mm": 6.37
+        }
+      ],
+      "reference_box": [
+        28.67429,
+        66.2629,
+        32.32572,
+        67.7371
+      ]
+    },
+    "R111": {
+      "value": "1k8",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        30.5,
+        59.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        29.345,
+        56.525,
+        31.655,
+        61.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q3",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "R6",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "R117",
+          "gap_mm": 1.19
+        },
+        {
+          "ref": "J2",
+          "gap_mm": 1.95
+        }
+      ],
+      "reference_box": [
+        31.5714,
+        57.35714,
+        32.9286,
+        60.64286
+      ]
+    },
+    "R112": {
+      "value": "270R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        48.5,
+        70.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        47.345,
+        68.025,
+        49.655,
+        72.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q1",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "U1",
+          "gap_mm": 0.45
+        },
+        {
+          "ref": "JP3",
+          "gap_mm": 3.23
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 5.87
+        }
+      ],
+      "reference_box": [
+        45.3079,
+        68.67428,
+        46.7821,
+        72.32571
+      ]
+    },
+    "R113": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        40.5,
+        5.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        39.345,
+        3.025,
+        41.655,
+        7.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R114",
+          "gap_mm": 0.1965
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 1.87
+        },
+        {
+          "ref": "J106",
+          "gap_mm": 4.47
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 7.15
+        }
+      ],
+      "reference_box": [
+        38.67429,
+        1.2879,
+        42.32572,
+        2.7621
+      ]
+    },
+    "R114": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        43.0,
+        10.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        41.845,
+        8.025,
+        44.155,
+        12.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R113",
+          "gap_mm": 0.1965
+        },
+        {
+          "ref": "J106",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 4.37
+        }
+      ],
+      "reference_box": [
+        39.8079,
+        8.67428,
+        41.2821,
+        12.32571
+      ]
+    },
+    "R115": {
+      "value": "2k2",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        62.5,
+        78.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        60.025,
+        76.845,
+        64.975,
+        79.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "U1",
+          "gap_mm": 0.2608
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 0.8154
+        },
+        {
+          "ref": "C110",
+          "gap_mm": 3.13
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 8.8377
+        }
+      ],
+      "reference_box": [
+        60.67429,
+        75.1079,
+        64.32572,
+        76.5821
+      ]
+    },
+    "R116": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        74.3,
+        71.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        73.145,
+        68.525,
+        75.455,
+        73.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q2",
+          "gap_mm": 1.37
+        },
+        {
+          "ref": "J112",
+          "gap_mm": 4.57
+        },
+        {
+          "ref": "C110",
+          "gap_mm": 8.04
+        },
+        {
+          "ref": "R115",
+          "gap_mm": 8.8377
+        }
+      ],
+      "reference_box": [
+        72.47429,
+        66.7879,
+        76.12571,
+        68.2621
+      ]
+    },
+    "R117": {
+      "value": "2k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        34.0,
+        59.0
+      ],
+      "orientation": -90.0,
+      "courtyard": [
+        32.845,
+        56.525,
+        35.155,
+        61.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q3",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "R6",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "C111",
+          "gap_mm": 1.17
+        },
+        {
+          "ref": "R111",
+          "gap_mm": 1.19
+        }
+      ],
+      "reference_box": [
+        35.0714,
+        57.35714,
+        36.4286,
+        60.64286
+      ]
+    },
+    "R118": {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        44.5,
+        59.0
+      ],
+      "orientation": -90.0,
+      "courtyard": [
+        43.345,
+        56.525,
+        45.655,
+        61.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q1",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "R120",
+          "gap_mm": 1.19
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 1.47
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 1.82
+        }
+      ],
+      "reference_box": [
+        45.5714,
+        57.35714,
+        46.9286,
+        60.64286
+      ]
+    },
+    "R119": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        39.0,
+        69.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        36.525,
+        67.845,
+        41.475,
+        70.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q3",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "Q1",
+          "gap_mm": 0.07
+        },
+        {
+          "ref": "J103",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "R110",
+          "gap_mm": 3.55
+        }
+      ],
+      "reference_box": [
+        37.17429,
+        70.4179,
+        40.82572,
+        71.8921
+      ]
+    },
+    "R120": {
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        41.0,
+        59.0
+      ],
+      "orientation": -90.0,
+      "courtyard": [
+        39.845,
+        56.525,
+        42.155,
+        61.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q1",
+          "gap_mm": 0.25
+        },
+        {
+          "ref": "Q3",
+          "gap_mm": 0.333
+        },
+        {
+          "ref": "C111",
+          "gap_mm": 1.17
+        },
+        {
+          "ref": "R118",
+          "gap_mm": 1.19
+        }
+      ],
+      "reference_box": [
+        42.0714,
+        57.35714,
+        43.4286,
+        60.64286
+      ]
+    },
+    "R144": {
+      "value": "2k2",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        10.5,
+        69.5
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        9.345,
+        67.025,
+        11.655,
+        71.975
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C2",
+          "gap_mm": 0.32
+        },
+        {
+          "ref": "H3",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 1.0
+        },
+        {
+          "ref": "J102",
+          "gap_mm": 6.0646
+        }
+      ],
+      "reference_box": [
+        5.47429,
+        69.1629,
+        9.12571,
+        70.6371
+      ]
+    },
+    "R15": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        94.0,
+        46.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        91.525,
+        44.845,
+        96.475,
+        47.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R16",
+          "gap_mm": 2.69
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 3.97
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 5.7648
+        },
+        {
+          "ref": "R4",
+          "gap_mm": 6.05
+        }
+      ],
+      "reference_box": [
+        92.60286,
+        47.4179,
+        95.39714,
+        48.8921
+      ]
+    },
+    "R16": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        94.0,
+        51.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        91.525,
+        49.845,
+        96.475,
+        52.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R15",
+          "gap_mm": 2.69
+        },
+        {
+          "ref": "R9",
+          "gap_mm": 6.05
+        },
+        {
+          "ref": "R4",
+          "gap_mm": 6.6211
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 8.97
+        }
+      ],
+      "reference_box": [
+        88.82786,
+        50.2629,
+        91.62214,
+        51.7371
+      ]
+    },
+    "R2": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        40.5,
+        43.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        38.025,
+        41.845,
+        42.975,
+        44.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R5",
+          "gap_mm": 0.37
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 0.5
+        },
+        {
+          "ref": "RV1",
+          "gap_mm": 1.79
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 3.27
+        }
+      ],
+      "reference_box": [
+        39.53143,
+        40.1079,
+        41.46857,
+        41.5821
+      ]
+    },
+    "R3": {
+      "value": "100R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        70.0,
+        26.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        67.525,
+        24.845,
+        72.475,
+        27.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "T1",
+          "gap_mm": 1.0
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 3.87
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 4.5
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 10.0854
+        }
+      ],
+      "reference_box": [
+        69.03143,
+        23.1079,
+        70.96857,
+        24.5821
+      ]
+    },
+    "R4": {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        83.0,
+        46.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        80.525,
+        44.845,
+        85.475,
+        47.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C103",
+          "gap_mm": 1.5
+        },
+        {
+          "ref": "R9",
+          "gap_mm": 2.69
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 3.97
+        },
+        {
+          "ref": "R15",
+          "gap_mm": 6.05
+        }
+      ],
+      "reference_box": [
+        82.03143,
+        47.4179,
+        83.96857,
+        48.8921
+      ]
+    },
+    "R5": {
+      "value": "680R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        44.5,
+        44.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        43.345,
+        41.525,
+        45.655,
+        46.475
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "R2",
+          "gap_mm": 0.37
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 0.95
+        },
+        {
+          "ref": "RV1",
+          "gap_mm": 1.47
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 1.82
+        }
+      ],
+      "reference_box": [
+        45.9629,
+        43.03143,
+        47.4371,
+        44.96857
+      ]
+    },
+    "R6": {
+      "value": "100R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        33.9,
+        54.5
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        31.425,
+        53.345,
+        36.375,
+        55.655
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C111",
+          "gap_mm": 0.84
+        },
+        {
+          "ref": "R117",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "R111",
+          "gap_mm": 0.87
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 3.07
+        }
+      ],
+      "reference_box": [
+        32.93143,
+        51.6079,
+        34.86857,
+        53.0821
+      ]
+    },
+    "R9": {
+      "value": "4k7",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "xy": [
+        83.0,
+        51.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        80.525,
+        49.845,
+        85.475,
+        52.155
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C103",
+          "gap_mm": 1.8425
+        },
+        {
+          "ref": "R4",
+          "gap_mm": 2.69
+        },
+        {
+          "ref": "R16",
+          "gap_mm": 6.05
+        },
+        {
+          "ref": "R15",
+          "gap_mm": 6.6211
+        }
+      ],
+      "reference_box": [
+        82.03143,
+        52.4179,
+        83.96857,
+        53.8921
+      ]
+    },
+    "RV1": {
+      "value": "10k linear",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "xy": [
+        40.5,
+        34.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        39.445,
+        32.425,
+        46.555,
+        40.055
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "T1",
+          "gap_mm": 0.92
+        },
+        {
+          "ref": "R5",
+          "gap_mm": 1.47
+        },
+        {
+          "ref": "R2",
+          "gap_mm": 1.79
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 1.92
+        }
+      ],
+      "reference_box": [
+        36.79071,
+        35.5029,
+        39.49929,
+        36.9771
+      ]
+    },
+    "RV2": {
+      "value": "10k linear",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "xy": [
+        40.5,
+        49.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        39.445,
+        47.425,
+        46.555,
+        55.055
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "T2",
+          "gap_mm": 0.92
+        },
+        {
+          "ref": "R5",
+          "gap_mm": 0.95
+        },
+        {
+          "ref": "R120",
+          "gap_mm": 1.47
+        },
+        {
+          "ref": "R118",
+          "gap_mm": 1.47
+        }
+      ],
+      "reference_box": [
+        36.79071,
+        50.5029,
+        39.49929,
+        51.9771
+      ]
+    },
+    "T1": {
+      "value": "1:1 LM-NP-1001",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "xy": [
+        57.0,
+        30.0
+      ],
+      "orientation": 90.0,
+      "courtyard": [
+        47.475,
+        20.475,
+        66.525,
+        39.525
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "RV1",
+          "gap_mm": 0.92
+        },
+        {
+          "ref": "R3",
+          "gap_mm": 1.0
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 2.32
+        },
+        {
+          "ref": "R5",
+          "gap_mm": 2.7041
+        }
+      ],
+      "reference_box": [
+        54.13857,
+        18.2629,
+        55.86143,
+        19.7371
+      ]
+    },
+    "T2": {
+      "value": "1:1 LM-NP-1001",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "xy": [
+        57.0,
+        52.0
+      ],
+      "orientation": -90.0,
+      "courtyard": [
+        47.475,
+        42.475,
+        66.525,
+        61.525
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "Q1",
+          "gap_mm": 0.2
+        },
+        {
+          "ref": "RV2",
+          "gap_mm": 0.92
+        },
+        {
+          "ref": "R5",
+          "gap_mm": 1.82
+        },
+        {
+          "ref": "R118",
+          "gap_mm": 1.82
+        }
+      ],
+      "reference_box": [
+        54.13857,
+        40.2629,
+        55.86143,
+        41.7371
+      ]
+    },
+    "U1": {
+      "value": "4N35 (Everlight)",
+      "footprint": "Package_DIP:DIP-6_W7.62mm",
+      "xy": [
+        51.19,
+        70.0
+      ],
+      "orientation": 0.0,
+      "courtyard": [
+        50.105,
+        68.455,
+        59.885,
+        76.625
+      ],
+      "nearest_courtyards": [
+        {
+          "ref": "C110",
+          "gap_mm": 0.21
+        },
+        {
+          "ref": "R115",
+          "gap_mm": 0.2608
+        },
+        {
+          "ref": "R112",
+          "gap_mm": 0.45
+        },
+        {
+          "ref": "Q1",
+          "gap_mm": 0.8323
+        }
+      ],
+      "reference_box": [
+        54.01,
+        66.2629,
+        55.99,
+        67.7371
+      ]
+    }
+  },
+  "pads": [
+    {
+      "ref": "R9",
+      "pin": "1",
+      "xy": [
+        81.45,
+        51.0
+      ],
+      "bbox": [
+        80.8,
+        50.125,
+        82.1,
+        51.875
+      ],
+      "net": "Net-(JP1-Pad6)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "xy": [
+        84.55,
+        51.0
+      ],
+      "bbox": [
+        83.9,
+        50.125,
+        85.2,
+        51.875
+      ],
+      "net": "Net-(C103-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R117",
+      "pin": "1",
+      "xy": [
+        34.0,
+        57.45
+      ],
+      "bbox": [
+        33.125,
+        56.8,
+        34.875,
+        58.1
+      ],
+      "net": "+5V_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R117",
+      "pin": "2",
+      "xy": [
+        34.0,
+        60.55
+      ],
+      "bbox": [
+        33.125,
+        59.9,
+        34.875,
+        61.2
+      ],
+      "net": "Net-(Q3-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "Q3",
+      "pin": "1",
+      "xy": [
+        33.0,
+        65.0
+      ],
+      "bbox": [
+        32.0,
+        64.0,
+        34.0,
+        66.0
+      ],
+      "net": "Net-(Q3-C)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q3",
+      "pin": "2",
+      "xy": [
+        35.54,
+        65.0
+      ],
+      "bbox": [
+        34.54,
+        64.0,
+        36.54,
+        66.0
+      ],
+      "net": "Net-(Q3-B)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q3",
+      "pin": "3",
+      "xy": [
+        38.08,
+        65.0
+      ],
+      "bbox": [
+        37.08,
+        64.0,
+        39.08,
+        66.0
+      ],
+      "net": "Net-(Q3-E)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "H1",
+      "pin": "",
+      "xy": [
+        5.0,
+        5.0
+      ],
+      "bbox": [
+        3.4,
+        3.4,
+        6.6,
+        6.6
+      ],
+      "net": "",
+      "size": [
+        3.2,
+        3.2
+      ],
+      "drill": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "ref": "C110",
+      "pin": "1",
+      "xy": [
+        61.0375,
+        72.54
+      ],
+      "bbox": [
+        60.375,
+        71.64,
+        61.7,
+        73.44
+      ],
+      "net": "BAT_RADIO",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C110",
+      "pin": "2",
+      "xy": [
+        64.1625,
+        72.54
+      ],
+      "bbox": [
+        63.5,
+        71.64,
+        64.825,
+        73.44
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J106",
+      "pin": "1",
+      "xy": [
+        49.0,
+        13.0
+      ],
+      "bbox": [
+        48.025,
+        12.15,
+        49.975,
+        13.85
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J106",
+      "pin": "2",
+      "xy": [
+        49.0,
+        10.5
+      ],
+      "bbox": [
+        48.025,
+        9.65,
+        49.975,
+        11.35
+      ],
+      "net": "Net-(J106-GRN_A)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J106",
+      "pin": "3",
+      "xy": [
+        49.0,
+        8.0
+      ],
+      "bbox": [
+        48.025,
+        7.15,
+        49.975,
+        8.85
+      ],
+      "net": "Net-(J106-RED_A)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "xy": [
+        17.0,
+        56.0
+      ],
+      "bbox": [
+        15.65,
+        54.65,
+        18.35,
+        57.35
+      ],
+      "net": "GND_PC",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "xy": [
+        20.96,
+        56.0
+      ],
+      "bbox": [
+        19.61,
+        54.65,
+        22.31,
+        57.35
+      ],
+      "net": "Net-(J2-WIPER)",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "xy": [
+        24.92,
+        56.0
+      ],
+      "bbox": [
+        23.57,
+        54.65,
+        26.27,
+        57.35
+      ],
+      "net": "Net-(J2-HIGH)",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "R6",
+      "pin": "1",
+      "xy": [
+        32.35,
+        54.5
+      ],
+      "bbox": [
+        31.7,
+        53.625,
+        33.0,
+        55.375
+      ],
+      "net": "Net-(J2-WIPER)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "xy": [
+        35.45,
+        54.5
+      ],
+      "bbox": [
+        34.8,
+        53.625,
+        36.1,
+        55.375
+      ],
+      "net": "Net-(C2-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R110",
+      "pin": "1",
+      "xy": [
+        28.95,
+        69.0
+      ],
+      "bbox": [
+        28.3,
+        68.125,
+        29.6,
+        69.875
+      ],
+      "net": "Net-(JP3-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R110",
+      "pin": "2",
+      "xy": [
+        32.05,
+        69.0
+      ],
+      "bbox": [
+        31.4,
+        68.125,
+        32.7,
+        69.875
+      ],
+      "net": "Net-(Q3-E)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R116",
+      "pin": "1",
+      "xy": [
+        74.3,
+        72.55
+      ],
+      "bbox": [
+        73.425,
+        71.9,
+        75.175,
+        73.2
+      ],
+      "net": "Net-(Q2-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R116",
+      "pin": "2",
+      "xy": [
+        74.3,
+        69.45
+      ],
+      "bbox": [
+        73.425,
+        68.8,
+        75.175,
+        70.1
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R16",
+      "pin": "1",
+      "xy": [
+        92.45,
+        51.0
+      ],
+      "bbox": [
+        91.8,
+        50.125,
+        93.1,
+        51.875
+      ],
+      "net": "Net-(JP2-Pad6)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R16",
+      "pin": "2",
+      "xy": [
+        95.55,
+        51.0
+      ],
+      "bbox": [
+        94.9,
+        50.125,
+        96.2,
+        51.875
+      ],
+      "net": "Net-(JP2-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R15",
+      "pin": "1",
+      "xy": [
+        92.45,
+        46.0
+      ],
+      "bbox": [
+        91.8,
+        45.125,
+        93.1,
+        46.875
+      ],
+      "net": "Net-(JP2-Pad4)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R15",
+      "pin": "2",
+      "xy": [
+        95.55,
+        46.0
+      ],
+      "bbox": [
+        94.9,
+        45.125,
+        96.2,
+        46.875
+      ],
+      "net": "Net-(JP2-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J110",
+      "pin": "1",
+      "xy": [
+        6.0,
+        18.0
+      ],
+      "bbox": [
+        5.15,
+        17.025,
+        6.85,
+        18.975
+      ],
+      "net": "Net-(J110-VBUS)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J110",
+      "pin": "2",
+      "xy": [
+        8.5,
+        18.0
+      ],
+      "bbox": [
+        7.65,
+        17.025,
+        9.35,
+        18.975
+      ],
+      "net": "Net-(J110-D-)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J110",
+      "pin": "3",
+      "xy": [
+        11.0,
+        18.0
+      ],
+      "bbox": [
+        10.15,
+        17.025,
+        11.85,
+        18.975
+      ],
+      "net": "Net-(J107-CAT_D+_IN)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J110",
+      "pin": "4",
+      "xy": [
+        13.5,
+        18.0
+      ],
+      "bbox": [
+        12.65,
+        17.025,
+        14.35,
+        18.975
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J110",
+      "pin": "5",
+      "xy": [
+        16.0,
+        18.0
+      ],
+      "bbox": [
+        15.15,
+        17.025,
+        16.85,
+        18.975
+      ],
+      "net": "Net-(J110-SHIELD)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "R144",
+      "pin": "1",
+      "xy": [
+        10.5,
+        71.05
+      ],
+      "bbox": [
+        9.625,
+        70.4,
+        11.375,
+        71.7
+      ],
+      "net": "Net-(JP4-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R144",
+      "pin": "2",
+      "xy": [
+        10.5,
+        67.95
+      ],
+      "bbox": [
+        9.625,
+        67.3,
+        11.375,
+        68.6
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "H2",
+      "pin": "",
+      "xy": [
+        95.0,
+        5.0
+      ],
+      "bbox": [
+        93.4,
+        3.4,
+        96.6,
+        6.6
+      ],
+      "net": "",
+      "size": [
+        3.2,
+        3.2
+      ],
+      "drill": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "ref": "C4",
+      "pin": "1",
+      "xy": [
+        11.5,
+        57.5625
+      ],
+      "bbox": [
+        10.6,
+        56.9,
+        12.4,
+        58.225
+      ],
+      "net": "Net-(J102-MIC)",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C4",
+      "pin": "2",
+      "xy": [
+        11.5,
+        54.4375
+      ],
+      "bbox": [
+        10.6,
+        53.775,
+        12.4,
+        55.1
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "H3",
+      "pin": "",
+      "xy": [
+        5.0,
+        75.0
+      ],
+      "bbox": [
+        3.4,
+        73.4,
+        6.6,
+        76.6
+      ],
+      "net": "",
+      "size": [
+        3.2,
+        3.2
+      ],
+      "drill": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "xy": [
+        44.5,
+        45.55
+      ],
+      "bbox": [
+        43.625,
+        44.9,
+        45.375,
+        46.2
+      ],
+      "net": "Net-(J2-HIGH)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "xy": [
+        44.5,
+        42.45
+      ],
+      "bbox": [
+        43.625,
+        41.8,
+        45.375,
+        43.1
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "Q1",
+      "pin": "1",
+      "xy": [
+        43.0,
+        65.0
+      ],
+      "bbox": [
+        42.0,
+        64.0,
+        44.0,
+        66.0
+      ],
+      "net": "Net-(J107-DRIVE)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q1",
+      "pin": "2",
+      "xy": [
+        45.54,
+        65.0
+      ],
+      "bbox": [
+        44.54,
+        64.0,
+        46.54,
+        66.0
+      ],
+      "net": "Net-(Q1-B)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q1",
+      "pin": "3",
+      "xy": [
+        48.08,
+        65.0
+      ],
+      "bbox": [
+        47.08,
+        64.0,
+        49.08,
+        66.0
+      ],
+      "net": "+5V_PC",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP4",
+      "pin": "1",
+      "xy": [
+        4.0,
+        65.5
+      ],
+      "bbox": [
+        3.15,
+        64.65,
+        4.85,
+        66.35
+      ],
+      "net": "Net-(J102-MIC)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP4",
+      "pin": "2",
+      "xy": [
+        6.54,
+        65.5
+      ],
+      "bbox": [
+        5.69,
+        64.65,
+        7.39,
+        66.35
+      ],
+      "net": "Net-(JP4-Pad2)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q2",
+      "pin": "1",
+      "xy": [
+        69.0,
+        75.0
+      ],
+      "bbox": [
+        68.0,
+        74.0,
+        70.0,
+        76.0
+      ],
+      "net": "Net-(J104-PTT#)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q2",
+      "pin": "2",
+      "xy": [
+        69.0,
+        72.46
+      ],
+      "bbox": [
+        68.0,
+        71.46,
+        70.0,
+        73.46
+      ],
+      "net": "Net-(Q2-B)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "Q2",
+      "pin": "3",
+      "xy": [
+        69.0,
+        69.92
+      ],
+      "bbox": [
+        68.0,
+        68.92,
+        70.0,
+        70.92
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "R119",
+      "pin": "1",
+      "xy": [
+        37.45,
+        69.0
+      ],
+      "bbox": [
+        36.8,
+        68.125,
+        38.1,
+        69.875
+      ],
+      "net": "Net-(Q3-C)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R119",
+      "pin": "2",
+      "xy": [
+        40.55,
+        69.0
+      ],
+      "bbox": [
+        39.9,
+        68.125,
+        41.2,
+        69.875
+      ],
+      "net": "Net-(Q1-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "RV1",
+      "pin": "1",
+      "xy": [
+        40.5,
+        34.0
+      ],
+      "bbox": [
+        39.72,
+        33.22,
+        41.28,
+        34.78
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "RV1",
+      "pin": "2",
+      "xy": [
+        43.0,
+        39.0
+      ],
+      "bbox": [
+        42.22,
+        38.22,
+        43.78,
+        39.78
+      ],
+      "net": "/TX_DRIVE",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "RV1",
+      "pin": "3",
+      "xy": [
+        45.5,
+        34.0
+      ],
+      "bbox": [
+        44.72,
+        33.22,
+        46.28,
+        34.78
+      ],
+      "net": "/TX_MONO",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "1",
+      "xy": [
+        22.0,
+        6.0
+      ],
+      "bbox": [
+        21.15,
+        5.025,
+        22.85,
+        6.975
+      ],
+      "net": "Net-(J107-CAT_D+_IN)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "2",
+      "xy": [
+        24.5,
+        6.0
+      ],
+      "bbox": [
+        23.65,
+        5.025,
+        25.35,
+        6.975
+      ],
+      "net": "Net-(J107-CAT_D+_OUT)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "3",
+      "xy": [
+        27.0,
+        6.0
+      ],
+      "bbox": [
+        26.15,
+        5.025,
+        27.85,
+        6.975
+      ],
+      "net": "unconnected-(J107-SPARE-Pad3)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "4",
+      "xy": [
+        29.5,
+        6.0
+      ],
+      "bbox": [
+        28.65,
+        5.025,
+        30.35,
+        6.975
+      ],
+      "net": "Net-(J107-DRIVE)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "5",
+      "xy": [
+        32.0,
+        6.0
+      ],
+      "bbox": [
+        31.15,
+        5.025,
+        32.85,
+        6.975
+      ],
+      "net": "unconnected-(J107-SPARE-Pad5)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J107",
+      "pin": "6",
+      "xy": [
+        34.5,
+        6.0
+      ],
+      "bbox": [
+        33.65,
+        5.025,
+        35.35,
+        6.975
+      ],
+      "net": "Net-(J107-FEED)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J102",
+      "pin": "1",
+      "xy": [
+        5.0,
+        58.0
+      ],
+      "bbox": [
+        4.0,
+        57.15,
+        6.0,
+        58.85
+      ],
+      "net": "Net-(J102-MIC)",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J102",
+      "pin": "2",
+      "xy": [
+        5.0,
+        55.5
+      ],
+      "bbox": [
+        4.0,
+        54.65,
+        6.0,
+        56.35
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J104",
+      "pin": "1",
+      "xy": [
+        72.0,
+        6.0
+      ],
+      "bbox": [
+        71.15,
+        5.025,
+        72.85,
+        6.975
+      ],
+      "net": "Net-(J104-MIC)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J104",
+      "pin": "2",
+      "xy": [
+        74.5,
+        6.0
+      ],
+      "bbox": [
+        73.65,
+        5.025,
+        75.35,
+        6.975
+      ],
+      "net": "Net-(J104-PTT#)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J104",
+      "pin": "3",
+      "xy": [
+        77.0,
+        6.0
+      ],
+      "bbox": [
+        76.15,
+        5.025,
+        77.85,
+        6.975
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J101",
+      "pin": "1",
+      "xy": [
+        6.0,
+        47.0
+      ],
+      "bbox": [
+        5.025,
+        46.15,
+        6.975,
+        47.85
+      ],
+      "net": "Net-(J101-L)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J101",
+      "pin": "2",
+      "xy": [
+        6.0,
+        44.5
+      ],
+      "bbox": [
+        5.025,
+        43.65,
+        6.975,
+        45.35
+      ],
+      "net": "Net-(J101-R)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J101",
+      "pin": "3",
+      "xy": [
+        6.0,
+        42.0
+      ],
+      "bbox": [
+        5.025,
+        41.15,
+        6.975,
+        42.85
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "R113",
+      "pin": "1",
+      "xy": [
+        40.5,
+        7.05
+      ],
+      "bbox": [
+        39.625,
+        6.4,
+        41.375,
+        7.7
+      ],
+      "net": "+5V_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R113",
+      "pin": "2",
+      "xy": [
+        40.5,
+        3.95
+      ],
+      "bbox": [
+        39.625,
+        3.3,
+        41.375,
+        4.6
+      ],
+      "net": "Net-(J106-GRN_A)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C3",
+      "pin": "1",
+      "xy": [
+        74.4375,
+        13.5
+      ],
+      "bbox": [
+        73.775,
+        12.6,
+        75.1,
+        14.4
+      ],
+      "net": "Net-(J104-MIC)",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C3",
+      "pin": "2",
+      "xy": [
+        77.5625,
+        13.5
+      ],
+      "bbox": [
+        76.9,
+        12.6,
+        78.225,
+        14.4
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "RV2",
+      "pin": "1",
+      "xy": [
+        40.5,
+        49.0
+      ],
+      "bbox": [
+        39.72,
+        48.22,
+        41.28,
+        49.78
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "RV2",
+      "pin": "2",
+      "xy": [
+        43.0,
+        54.0
+      ],
+      "bbox": [
+        42.22,
+        53.22,
+        43.78,
+        54.78
+      ],
+      "net": "Net-(J2-WIPER)",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "RV2",
+      "pin": "3",
+      "xy": [
+        45.5,
+        49.0
+      ],
+      "bbox": [
+        44.72,
+        48.22,
+        46.28,
+        49.78
+      ],
+      "net": "Net-(J2-HIGH)",
+      "size": [
+        1.56,
+        1.56
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "R112",
+      "pin": "1",
+      "xy": [
+        48.5,
+        72.05
+      ],
+      "bbox": [
+        47.625,
+        71.4,
+        49.375,
+        72.7
+      ],
+      "net": "Net-(J107-FEED)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R112",
+      "pin": "2",
+      "xy": [
+        48.5,
+        68.95
+      ],
+      "bbox": [
+        47.625,
+        68.3,
+        49.375,
+        69.6
+      ],
+      "net": "Net-(U1-A)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C111",
+      "pin": "1",
+      "xy": [
+        37.5,
+        60.5625
+      ],
+      "bbox": [
+        36.6,
+        59.9,
+        38.4,
+        61.225
+      ],
+      "net": "Net-(Q3-B)",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C111",
+      "pin": "2",
+      "xy": [
+        37.5,
+        57.4375
+      ],
+      "bbox": [
+        36.6,
+        56.775,
+        38.4,
+        58.1
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.325,
+        1.8
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J111",
+      "pin": "1",
+      "xy": [
+        30.0,
+        18.0
+      ],
+      "bbox": [
+        29.15,
+        17.025,
+        30.85,
+        18.975
+      ],
+      "net": "Net-(J110-VBUS)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J111",
+      "pin": "2",
+      "xy": [
+        32.5,
+        18.0
+      ],
+      "bbox": [
+        31.65,
+        17.025,
+        33.35,
+        18.975
+      ],
+      "net": "Net-(J110-D-)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J111",
+      "pin": "3",
+      "xy": [
+        35.0,
+        18.0
+      ],
+      "bbox": [
+        34.15,
+        17.025,
+        35.85,
+        18.975
+      ],
+      "net": "Net-(J107-CAT_D+_OUT)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J111",
+      "pin": "4",
+      "xy": [
+        37.5,
+        18.0
+      ],
+      "bbox": [
+        36.65,
+        17.025,
+        38.35,
+        18.975
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J111",
+      "pin": "5",
+      "xy": [
+        40.0,
+        18.0
+      ],
+      "bbox": [
+        39.15,
+        17.025,
+        40.85,
+        18.975
+      ],
+      "net": "Net-(J110-SHIELD)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "xy": [
+        81.45,
+        46.0
+      ],
+      "bbox": [
+        80.8,
+        45.125,
+        82.1,
+        46.875
+      ],
+      "net": "Net-(JP1-Pad4)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "xy": [
+        84.55,
+        46.0
+      ],
+      "bbox": [
+        83.9,
+        45.125,
+        85.2,
+        46.875
+      ],
+      "net": "Net-(C103-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "1",
+      "xy": [
+        83.0,
+        34.0
+      ],
+      "bbox": [
+        82.15,
+        33.15,
+        83.85,
+        34.85
+      ],
+      "net": "Net-(J105-SPK_+)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "2",
+      "xy": [
+        85.54,
+        34.0
+      ],
+      "bbox": [
+        84.69,
+        33.15,
+        86.39,
+        34.85
+      ],
+      "net": "Net-(C103-Pad1)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "3",
+      "xy": [
+        83.0,
+        36.54
+      ],
+      "bbox": [
+        82.15,
+        35.69,
+        83.85,
+        37.39
+      ],
+      "net": "Net-(J105-SPK_+)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "4",
+      "xy": [
+        85.54,
+        36.54
+      ],
+      "bbox": [
+        84.69,
+        35.69,
+        86.39,
+        37.39
+      ],
+      "net": "Net-(JP1-Pad4)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "5",
+      "xy": [
+        83.0,
+        39.08
+      ],
+      "bbox": [
+        82.15,
+        38.23,
+        83.85,
+        39.93
+      ],
+      "net": "Net-(J105-SPK_+)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "pin": "6",
+      "xy": [
+        85.54,
+        39.08
+      ],
+      "bbox": [
+        84.69,
+        38.23,
+        86.39,
+        39.93
+      ],
+      "net": "Net-(JP1-Pad6)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J103",
+      "pin": "1",
+      "xy": [
+        27.0,
+        75.0
+      ],
+      "bbox": [
+        26.15,
+        74.025,
+        27.85,
+        75.975
+      ],
+      "net": "+5V_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J103",
+      "pin": "2",
+      "xy": [
+        29.5,
+        75.0
+      ],
+      "bbox": [
+        28.65,
+        74.025,
+        30.35,
+        75.975
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J103",
+      "pin": "3",
+      "xy": [
+        32.0,
+        75.0
+      ],
+      "bbox": [
+        31.15,
+        74.025,
+        32.85,
+        75.975
+      ],
+      "net": "Net-(J103-DTR#)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "J103",
+      "pin": "4",
+      "xy": [
+        34.5,
+        75.0
+      ],
+      "bbox": [
+        33.65,
+        74.025,
+        35.35,
+        75.975
+      ],
+      "net": "Net-(J103-RTS#)",
+      "size": [
+        1.7,
+        1.95
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "xy": [
+        41.0,
+        28.55
+      ],
+      "bbox": [
+        40.125,
+        27.9,
+        41.875,
+        29.2
+      ],
+      "net": "Net-(C101-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "xy": [
+        41.0,
+        25.45
+      ],
+      "bbox": [
+        40.125,
+        24.8,
+        41.875,
+        26.1
+      ],
+      "net": "/TX_MONO",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "xy": [
+        38.95,
+        43.0
+      ],
+      "bbox": [
+        38.3,
+        42.125,
+        39.6,
+        43.875
+      ],
+      "net": "Net-(C102-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "xy": [
+        42.05,
+        43.0
+      ],
+      "bbox": [
+        41.4,
+        42.125,
+        42.7,
+        43.875
+      ],
+      "net": "/TX_MONO",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J105",
+      "pin": "1",
+      "xy": [
+        92.5,
+        18.0
+      ],
+      "bbox": [
+        91.65,
+        17.0,
+        93.35,
+        19.0
+      ],
+      "net": "Net-(J105-SPK_+)",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J105",
+      "pin": "2",
+      "xy": [
+        95.0,
+        18.0
+      ],
+      "bbox": [
+        94.15,
+        17.0,
+        95.85,
+        19.0
+      ],
+      "net": "Net-(J105-SPK_-)",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J112",
+      "pin": "1",
+      "xy": [
+        83.0,
+        70.0
+      ],
+      "bbox": [
+        82.15,
+        69.0,
+        83.85,
+        71.0
+      ],
+      "net": "BAT_RADIO",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "J112",
+      "pin": "2",
+      "xy": [
+        85.5,
+        70.0
+      ],
+      "bbox": [
+        84.65,
+        69.0,
+        86.35,
+        71.0
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.7,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "R120",
+      "pin": "1",
+      "xy": [
+        41.0,
+        57.45
+      ],
+      "bbox": [
+        40.125,
+        56.8,
+        41.875,
+        58.1
+      ],
+      "net": "Net-(JP3-Pad2)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R120",
+      "pin": "2",
+      "xy": [
+        41.0,
+        60.55
+      ],
+      "bbox": [
+        40.125,
+        59.9,
+        41.875,
+        61.2
+      ],
+      "net": "Net-(Q3-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "1",
+      "xy": [
+        51.19,
+        70.0
+      ],
+      "bbox": [
+        50.39,
+        69.2,
+        51.99,
+        70.8
+      ],
+      "net": "Net-(U1-A)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "xy": [
+        51.19,
+        72.54
+      ],
+      "bbox": [
+        50.39,
+        71.74,
+        51.99,
+        73.34
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "xy": [
+        51.19,
+        75.08
+      ],
+      "bbox": [
+        50.39,
+        74.28,
+        51.99,
+        75.88
+      ],
+      "net": "unconnected-(U1-NC-Pad3)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "xy": [
+        58.81,
+        75.08
+      ],
+      "bbox": [
+        58.01,
+        74.28,
+        59.61,
+        75.88
+      ],
+      "net": "Net-(U1-E)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "xy": [
+        58.81,
+        72.54
+      ],
+      "bbox": [
+        58.01,
+        71.74,
+        59.61,
+        73.34
+      ],
+      "net": "BAT_RADIO",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "U1",
+      "pin": "6",
+      "xy": [
+        58.81,
+        70.0
+      ],
+      "bbox": [
+        58.01,
+        69.2,
+        59.61,
+        70.8
+      ],
+      "net": "unconnected-(U1-B-Pad6)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "xy": [
+        6.0,
+        34.0
+      ],
+      "bbox": [
+        4.65,
+        32.65,
+        7.35,
+        35.35
+      ],
+      "net": "GND_PC",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "xy": [
+        6.0,
+        30.04
+      ],
+      "bbox": [
+        4.65,
+        28.69,
+        7.35,
+        31.39
+      ],
+      "net": "/TX_DRIVE",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "xy": [
+        6.0,
+        26.08
+      ],
+      "bbox": [
+        4.65,
+        24.73,
+        7.35,
+        27.43
+      ],
+      "net": "/TX_MONO",
+      "size": [
+        2.7,
+        2.7
+      ],
+      "drill": [
+        1.7,
+        1.7
+      ]
+    },
+    {
+      "ref": "T2",
+      "pin": "1",
+      "xy": [
+        63.35,
+        48.19
+      ],
+      "bbox": [
+        62.35,
+        47.19,
+        64.35,
+        49.19
+      ],
+      "net": "Net-(C103-Pad2)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T2",
+      "pin": "4",
+      "xy": [
+        63.35,
+        55.81
+      ],
+      "bbox": [
+        62.35,
+        54.81,
+        64.35,
+        56.81
+      ],
+      "net": "Net-(JP2-Pad2)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T2",
+      "pin": "5",
+      "xy": [
+        50.65,
+        55.81
+      ],
+      "bbox": [
+        49.65,
+        54.81,
+        51.65,
+        56.81
+      ],
+      "net": "Net-(J2-HIGH)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T2",
+      "pin": "8",
+      "xy": [
+        50.65,
+        48.19
+      ],
+      "bbox": [
+        49.65,
+        47.19,
+        51.65,
+        49.19
+      ],
+      "net": "GND_PC",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "C1",
+      "pin": "1",
+      "xy": [
+        80.0,
+        22.0
+      ],
+      "bbox": [
+        79.2,
+        21.2,
+        80.8,
+        22.8
+      ],
+      "net": "Net-(C1-Pad1)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "C1",
+      "pin": "2",
+      "xy": [
+        83.5,
+        22.0
+      ],
+      "bbox": [
+        82.7,
+        21.2,
+        84.3,
+        22.8
+      ],
+      "net": "Net-(J104-MIC)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "R114",
+      "pin": "1",
+      "xy": [
+        43.0,
+        12.05
+      ],
+      "bbox": [
+        42.125,
+        11.4,
+        43.875,
+        12.7
+      ],
+      "net": "Net-(J107-FEED)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R114",
+      "pin": "2",
+      "xy": [
+        43.0,
+        8.95
+      ],
+      "bbox": [
+        42.125,
+        8.3,
+        43.875,
+        9.6
+      ],
+      "net": "Net-(J106-RED_A)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "T1",
+      "pin": "1",
+      "xy": [
+        50.65,
+        33.81
+      ],
+      "bbox": [
+        49.65,
+        32.81,
+        51.65,
+        34.81
+      ],
+      "net": "/TX_DRIVE",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T1",
+      "pin": "4",
+      "xy": [
+        50.65,
+        26.19
+      ],
+      "bbox": [
+        49.65,
+        25.19,
+        51.65,
+        27.19
+      ],
+      "net": "GND_PC",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T1",
+      "pin": "5",
+      "xy": [
+        63.35,
+        26.19
+      ],
+      "bbox": [
+        62.35,
+        25.19,
+        64.35,
+        27.19
+      ],
+      "net": "Net-(R101-Pad1)",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "T1",
+      "pin": "8",
+      "xy": [
+        63.35,
+        33.81
+      ],
+      "bbox": [
+        62.35,
+        32.81,
+        64.35,
+        34.81
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "H4",
+      "pin": "",
+      "xy": [
+        95.0,
+        75.0
+      ],
+      "bbox": [
+        93.4,
+        73.4,
+        96.6,
+        76.6
+      ],
+      "net": "",
+      "size": [
+        3.2,
+        3.2
+      ],
+      "drill": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "xy": [
+        68.45,
+        26.0
+      ],
+      "bbox": [
+        67.8,
+        25.125,
+        69.1,
+        26.875
+      ],
+      "net": "Net-(R101-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "xy": [
+        71.55,
+        26.0
+      ],
+      "bbox": [
+        70.9,
+        25.125,
+        72.2,
+        26.875
+      ],
+      "net": "Net-(C1-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C2",
+      "pin": "1",
+      "xy": [
+        15.0,
+        70.0
+      ],
+      "bbox": [
+        14.2,
+        69.2,
+        15.8,
+        70.8
+      ],
+      "net": "Net-(C2-Pad1)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "C2",
+      "pin": "2",
+      "xy": [
+        18.5,
+        70.0
+      ],
+      "bbox": [
+        17.7,
+        69.2,
+        19.3,
+        70.8
+      ],
+      "net": "Net-(J102-MIC)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "1",
+      "xy": [
+        94.0,
+        34.0
+      ],
+      "bbox": [
+        93.15,
+        33.15,
+        94.85,
+        34.85
+      ],
+      "net": "Net-(J105-SPK_-)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "2",
+      "xy": [
+        96.54,
+        34.0
+      ],
+      "bbox": [
+        95.69,
+        33.15,
+        97.39,
+        34.85
+      ],
+      "net": "Net-(JP2-Pad2)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "3",
+      "xy": [
+        94.0,
+        36.54
+      ],
+      "bbox": [
+        93.15,
+        35.69,
+        94.85,
+        37.39
+      ],
+      "net": "Net-(J105-SPK_-)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "4",
+      "xy": [
+        96.54,
+        36.54
+      ],
+      "bbox": [
+        95.69,
+        35.69,
+        97.39,
+        37.39
+      ],
+      "net": "Net-(JP2-Pad4)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "5",
+      "xy": [
+        94.0,
+        39.08
+      ],
+      "bbox": [
+        93.15,
+        38.23,
+        94.85,
+        39.93
+      ],
+      "net": "Net-(J105-SPK_-)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "pin": "6",
+      "xy": [
+        96.54,
+        39.08
+      ],
+      "bbox": [
+        95.69,
+        38.23,
+        97.39,
+        39.93
+      ],
+      "net": "Net-(JP2-Pad6)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "R101",
+      "pin": "1",
+      "xy": [
+        70.0,
+        20.05
+      ],
+      "bbox": [
+        69.125,
+        19.4,
+        70.875,
+        20.7
+      ],
+      "net": "Net-(R101-Pad1)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R101",
+      "pin": "2",
+      "xy": [
+        70.0,
+        16.95
+      ],
+      "bbox": [
+        69.125,
+        16.3,
+        70.875,
+        17.6
+      ],
+      "net": "GND_RADIO",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "C102",
+      "pin": "1",
+      "xy": [
+        15.5,
+        41.0
+      ],
+      "bbox": [
+        14.3,
+        39.8,
+        16.7,
+        42.2
+      ],
+      "net": "Net-(J101-R)",
+      "size": [
+        2.4,
+        2.4
+      ],
+      "drill": [
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "ref": "C102",
+      "pin": "2",
+      "xy": [
+        35.5,
+        41.0
+      ],
+      "bbox": [
+        34.3,
+        39.8,
+        36.7,
+        42.2
+      ],
+      "net": "Net-(C102-Pad2)",
+      "size": [
+        2.4,
+        2.4
+      ],
+      "drill": [
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "ref": "C101",
+      "pin": "1",
+      "xy": [
+        15.5,
+        29.0
+      ],
+      "bbox": [
+        14.3,
+        27.8,
+        16.7,
+        30.2
+      ],
+      "net": "Net-(J101-L)",
+      "size": [
+        2.4,
+        2.4
+      ],
+      "drill": [
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "ref": "C101",
+      "pin": "2",
+      "xy": [
+        35.5,
+        29.0
+      ],
+      "bbox": [
+        34.3,
+        27.8,
+        36.7,
+        30.2
+      ],
+      "net": "Net-(C101-Pad2)",
+      "size": [
+        2.4,
+        2.4
+      ],
+      "drill": [
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "ref": "C103",
+      "pin": "1",
+      "xy": [
+        72.5,
+        44.0
+      ],
+      "bbox": [
+        71.7,
+        43.2,
+        73.3,
+        44.8
+      ],
+      "net": "Net-(C103-Pad1)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "C103",
+      "pin": "2",
+      "xy": [
+        76.0,
+        44.0
+      ],
+      "bbox": [
+        75.2,
+        43.2,
+        76.8,
+        44.8
+      ],
+      "net": "Net-(C103-Pad2)",
+      "size": [
+        1.6,
+        1.6
+      ],
+      "drill": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "ref": "R115",
+      "pin": "1",
+      "xy": [
+        60.95,
+        78.0
+      ],
+      "bbox": [
+        60.3,
+        77.125,
+        61.6,
+        78.875
+      ],
+      "net": "Net-(U1-E)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R115",
+      "pin": "2",
+      "xy": [
+        64.05,
+        78.0
+      ],
+      "bbox": [
+        63.4,
+        77.125,
+        64.7,
+        78.875
+      ],
+      "net": "Net-(Q2-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R111",
+      "pin": "1",
+      "xy": [
+        30.5,
+        60.55
+      ],
+      "bbox": [
+        29.625,
+        59.9,
+        31.375,
+        61.2
+      ],
+      "net": "Net-(Q3-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R111",
+      "pin": "2",
+      "xy": [
+        30.5,
+        57.45
+      ],
+      "bbox": [
+        29.625,
+        56.8,
+        31.375,
+        58.1
+      ],
+      "net": "GND_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R118",
+      "pin": "1",
+      "xy": [
+        44.5,
+        57.45
+      ],
+      "bbox": [
+        43.625,
+        56.8,
+        45.375,
+        58.1
+      ],
+      "net": "+5V_PC",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "R118",
+      "pin": "2",
+      "xy": [
+        44.5,
+        60.55
+      ],
+      "bbox": [
+        43.625,
+        59.9,
+        45.375,
+        61.2
+      ],
+      "net": "Net-(Q1-B)",
+      "size": [
+        1.3,
+        1.75
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "JP3",
+      "pin": "1",
+      "xy": [
+        41.25,
+        78.0
+      ],
+      "bbox": [
+        40.4,
+        77.15,
+        42.1,
+        78.85
+      ],
+      "net": "Net-(J103-DTR#)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP3",
+      "pin": "2",
+      "xy": [
+        43.79,
+        78.0
+      ],
+      "bbox": [
+        42.94,
+        77.15,
+        44.64,
+        78.85
+      ],
+      "net": "Net-(JP3-Pad2)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "JP3",
+      "pin": "3",
+      "xy": [
+        46.33,
+        78.0
+      ],
+      "bbox": [
+        45.48,
+        77.15,
+        47.18,
+        78.85
+      ],
+      "net": "Net-(J103-RTS#)",
+      "size": [
+        1.7,
+        1.7
+      ],
+      "drill": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "courtyard_collisions": [],
+  "reference_envelopes": [
+    {
+      "ref": "J106",
+      "envelope": [
+        46.125,
+        5.025,
+        52.925,
+        15.975
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "R114",
+          "gap_mm": 1.97,
+          "overlap": false
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 3.15,
+          "overlap": false
+        },
+        {
+          "ref": "R113",
+          "gap_mm": 4.47,
+          "overlap": false
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 4.5,
+          "overlap": false
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 8.65,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J2",
+      "envelope": [
+        15.05,
+        50.3,
+        26.87,
+        61.7
+      ],
+      "method": "VH N-type reference11.82mm width x conservative11.4mm depth union; not exact physical model",
+      "nearest": [
+        {
+          "ref": "C4",
+          "gap_mm": 2.375,
+          "overlap": false
+        },
+        {
+          "ref": "R111",
+          "gap_mm": 2.475,
+          "overlap": false
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 3.525,
+          "overlap": false
+        },
+        {
+          "ref": "R6",
+          "gap_mm": 4.555,
+          "overlap": false
+        },
+        {
+          "ref": "Q3",
+          "gap_mm": 4.6051,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J110",
+      "envelope": [
+        3.025,
+        15.125,
+        18.975,
+        21.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "J1",
+          "gap_mm": 1.68,
+          "overlap": false
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55,
+          "overlap": false
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 5.2002,
+          "overlap": false
+        },
+        {
+          "ref": "H1",
+          "gap_mm": 6.65,
+          "overlap": false
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 8.05,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J107",
+      "envelope": [
+        19.025,
+        3.125,
+        37.475,
+        9.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "R113",
+          "gap_mm": 1.87,
+          "overlap": false
+        },
+        {
+          "ref": "R114",
+          "gap_mm": 4.37,
+          "overlap": false
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 5.2,
+          "overlap": false
+        },
+        {
+          "ref": "J110",
+          "gap_mm": 5.2002,
+          "overlap": false
+        },
+        {
+          "ref": "J106",
+          "gap_mm": 8.65,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J102",
+      "envelope": [
+        2.125,
+        52.525,
+        8.925,
+        60.975
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "C4",
+          "gap_mm": 1.4,
+          "overlap": false
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 2.55,
+          "overlap": false
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 2.73,
+          "overlap": false
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 5.2312,
+          "overlap": false
+        },
+        {
+          "ref": "J2",
+          "gap_mm": 5.6,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J104",
+      "envelope": [
+        69.025,
+        3.125,
+        79.975,
+        9.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "C3",
+          "gap_mm": 2.4,
+          "overlap": false
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 6.1,
+          "overlap": false
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 7.3,
+          "overlap": false
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 10.8422,
+          "overlap": false
+        },
+        {
+          "ref": "J105",
+          "gap_mm": 10.8739,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J101",
+      "envelope": [
+        3.125,
+        39.025,
+        9.925,
+        49.975
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "J102",
+          "gap_mm": 2.55,
+          "overlap": false
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 2.55,
+          "overlap": false
+        },
+        {
+          "ref": "C4",
+          "gap_mm": 3.5427,
+          "overlap": false
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 3.55,
+          "overlap": false
+        },
+        {
+          "ref": "J2",
+          "gap_mm": 4.9396,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J111",
+      "envelope": [
+        27.025,
+        15.125,
+        42.975,
+        21.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "R114",
+          "gap_mm": 2.15,
+          "overlap": false
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55,
+          "overlap": false
+        },
+        {
+          "ref": "R1",
+          "gap_mm": 2.6,
+          "overlap": false
+        },
+        {
+          "ref": "J106",
+          "gap_mm": 3.15,
+          "overlap": false
+        },
+        {
+          "ref": "T1",
+          "gap_mm": 4.5,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J103",
+      "envelope": [
+        24.025,
+        72.125,
+        37.475,
+        78.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "R110",
+          "gap_mm": 1.97,
+          "overlap": false
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 1.97,
+          "overlap": false
+        },
+        {
+          "ref": "JP3",
+          "gap_mm": 1.98,
+          "overlap": false
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 2.5,
+          "overlap": false
+        },
+        {
+          "ref": "Q3",
+          "gap_mm": 4.35,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J105",
+      "envelope": [
+        89.525,
+        15.125,
+        97.975,
+        21.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "C1",
+          "gap_mm": 3.0,
+          "overlap": false
+        },
+        {
+          "ref": "H2",
+          "gap_mm": 6.65,
+          "overlap": false
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 10.28,
+          "overlap": false
+        },
+        {
+          "ref": "JP1",
+          "gap_mm": 10.5086,
+          "overlap": false
+        },
+        {
+          "ref": "J104",
+          "gap_mm": 10.8739,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J112",
+      "envelope": [
+        80.025,
+        67.125,
+        88.475,
+        73.925
+      ],
+      "method": "XH header courtyard as reference mated plan reserve; not grip clearance",
+      "nearest": [
+        {
+          "ref": "H4",
+          "gap_mm": 3.05,
+          "overlap": false
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 4.57,
+          "overlap": false
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 8.25,
+          "overlap": false
+        },
+        {
+          "ref": "T2",
+          "gap_mm": 14.6154,
+          "overlap": false
+        },
+        {
+          "ref": "C110",
+          "gap_mm": 14.92,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    },
+    {
+      "ref": "J1",
+      "envelope": [
+        0.2999999999999998,
+        24.13,
+        11.7,
+        35.95
+      ],
+      "method": "VH N-type reference11.82mm width x conservative11.4mm depth union; not exact physical model",
+      "nearest": [
+        {
+          "ref": "C101",
+          "gap_mm": 1.775,
+          "overlap": false
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 1.851,
+          "overlap": false
+        },
+        {
+          "ref": "J110",
+          "gap_mm": 2.205,
+          "overlap": false
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 3.075,
+          "overlap": false
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 15.4828,
+          "overlap": false
+        }
+      ],
+      "purchased_fit_verified": false
+    }
+  ],
+  "reference_text_courtyard_overlap_candidates": [
+    {
+      "reference": "C111",
+      "obscured_by": "R120"
+    },
+    {
+      "reference": "Q1",
+      "obscured_by": "Q3"
+    },
+    {
+      "reference": "R110",
+      "obscured_by": "Q3"
+    },
+    {
+      "reference": "R111",
+      "obscured_by": "R117"
+    },
+    {
+      "reference": "R117",
+      "obscured_by": "C111"
+    },
+    {
+      "reference": "R120",
+      "obscured_by": "R118"
+    },
+    {
+      "reference": "RV1",
+      "obscured_by": "C102"
+    }
+  ],
+  "straight_line_pad_distances": [
+    {
+      "a": "C110.1",
+      "b": "U1.5",
+      "a_net": "BAT_RADIO",
+      "b_net": "BAT_RADIO",
+      "distance_mm": 2.2275
+    },
+    {
+      "a": "C110.2",
+      "b": "Q2.3",
+      "a_net": "GND_RADIO",
+      "b_net": "GND_RADIO",
+      "distance_mm": 5.5014
+    },
+    {
+      "a": "C111.1",
+      "b": "Q3.2",
+      "a_net": "Net-(Q3-B)",
+      "b_net": "Net-(Q3-B)",
+      "distance_mm": 4.8511
+    },
+    {
+      "a": "R111.1",
+      "b": "Q3.2",
+      "a_net": "Net-(Q3-B)",
+      "b_net": "Net-(Q3-B)",
+      "distance_mm": 6.7234
+    },
+    {
+      "a": "R117.2",
+      "b": "Q3.2",
+      "a_net": "Net-(Q3-B)",
+      "b_net": "Net-(Q3-B)",
+      "distance_mm": 4.7089
+    },
+    {
+      "a": "R120.2",
+      "b": "Q3.2",
+      "a_net": "Net-(Q3-B)",
+      "b_net": "Net-(Q3-B)",
+      "distance_mm": 7.0437
+    },
+    {
+      "a": "R118.2",
+      "b": "Q1.2",
+      "a_net": "Net-(Q1-B)",
+      "b_net": "Net-(Q1-B)",
+      "distance_mm": 4.5699
+    },
+    {
+      "a": "R119.2",
+      "b": "Q1.2",
+      "a_net": "Net-(Q1-B)",
+      "b_net": "Net-(Q1-B)",
+      "distance_mm": 6.3953
+    },
+    {
+      "a": "J103.3",
+      "b": "JP3.1",
+      "a_net": "Net-(J103-DTR#)",
+      "b_net": "Net-(J103-DTR#)",
+      "distance_mm": 9.7243
+    },
+    {
+      "a": "J103.4",
+      "b": "JP3.3",
+      "a_net": "Net-(J103-RTS#)",
+      "b_net": "Net-(J103-RTS#)",
+      "distance_mm": 12.2045
+    },
+    {
+      "a": "JP3.2",
+      "b": "R110.1",
+      "a_net": "Net-(JP3-Pad2)",
+      "b_net": "Net-(JP3-Pad2)",
+      "distance_mm": 17.3559
+    },
+    {
+      "a": "J104.1",
+      "b": "C3.1",
+      "a_net": "Net-(J104-MIC)",
+      "b_net": "Net-(J104-MIC)",
+      "distance_mm": 7.8862
+    },
+    {
+      "a": "J102.1",
+      "b": "C4.1",
+      "a_net": "Net-(J102-MIC)",
+      "b_net": "Net-(J102-MIC)",
+      "distance_mm": 6.5147
+    },
+    {
+      "a": "J110.3",
+      "b": "J107.1",
+      "a_net": "Net-(J107-CAT_D+_IN)",
+      "b_net": "Net-(J107-CAT_D+_IN)",
+      "distance_mm": 16.2788
+    },
+    {
+      "a": "J111.3",
+      "b": "J107.2",
+      "a_net": "Net-(J107-CAT_D+_OUT)",
+      "b_net": "Net-(J107-CAT_D+_OUT)",
+      "distance_mm": 15.9452
+    },
+    {
+      "a": "J110.2",
+      "b": "J111.2",
+      "a_net": "Net-(J110-D-)",
+      "b_net": "Net-(J110-D-)",
+      "distance_mm": 24.0
+    }
+  ],
+  "routing_lower_bounds": {},
+  "zones": [
+    {
+      "name": "GND_PC front",
+      "bbox": [
+        0.75,
+        0.75,
+        53.5,
+        79.25
+      ],
+      "rule_area": false,
+      "tracks_blocked": true,
+      "pads_blocked": true,
+      "vias_blocked": true,
+      "pours_blocked": false
+    },
+    {
+      "name": "GND_RADIO front",
+      "bbox": [
+        56.5,
+        0.75,
+        99.25,
+        79.25
+      ],
+      "rule_area": false,
+      "tracks_blocked": true,
+      "pads_blocked": true,
+      "vias_blocked": true,
+      "pours_blocked": false
+    },
+    {
+      "name": "H2 screw/standoff copper keepout",
+      "bbox": [
+        91.0,
+        1.0,
+        99.0,
+        9.0
+      ],
+      "rule_area": true,
+      "tracks_blocked": true,
+      "pads_blocked": false,
+      "vias_blocked": true,
+      "pours_blocked": true
+    },
+    {
+      "name": "H3 screw/standoff copper keepout",
+      "bbox": [
+        1.0,
+        71.0,
+        9.0,
+        79.0
+      ],
+      "rule_area": true,
+      "tracks_blocked": true,
+      "pads_blocked": false,
+      "vias_blocked": true,
+      "pours_blocked": true
+    },
+    {
+      "name": "H1 screw/standoff copper keepout",
+      "bbox": [
+        1.0,
+        1.0,
+        9.0,
+        9.0
+      ],
+      "rule_area": true,
+      "tracks_blocked": true,
+      "pads_blocked": false,
+      "vias_blocked": true,
+      "pours_blocked": true
+    },
+    {
+      "name": "PC-radio copper separation; no safety isolation claim",
+      "bbox": [
+        53.5,
+        0.0,
+        56.5,
+        80.0
+      ],
+      "rule_area": true,
+      "tracks_blocked": true,
+      "pads_blocked": true,
+      "vias_blocked": true,
+      "pours_blocked": true
+    },
+    {
+      "name": "H4 screw/standoff copper keepout",
+      "bbox": [
+        91.0,
+        71.0,
+        99.0,
+        79.0
+      ],
+      "rule_area": true,
+      "tracks_blocked": true,
+      "pads_blocked": false,
+      "vias_blocked": true,
+      "pours_blocked": true
+    },
+    {
+      "name": "GND_PC back",
+      "bbox": [
+        0.75,
+        0.75,
+        53.5,
+        79.25
+      ],
+      "rule_area": false,
+      "tracks_blocked": true,
+      "pads_blocked": true,
+      "vias_blocked": true,
+      "pours_blocked": false
+    },
+    {
+      "name": "GND_RADIO back",
+      "bbox": [
+        56.5,
+        0.75,
+        99.25,
+        79.25
+      ],
+      "rule_area": false,
+      "tracks_blocked": true,
+      "pads_blocked": true,
+      "vias_blocked": true,
+      "pours_blocked": false
+    }
+  ],
+  "silk_board_text": [
+    {
+      "text": "+5",
+      "xy": [
+        6.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D-",
+      "xy": [
+        8.5,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        9.6,
+        55.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "M",
+      "xy": [
+        9.6,
+        58.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "OPEN",
+      "xy": [
+        10.0,
+        65.4
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "CAT HUB IN",
+      "xy": [
+        11.0,
+        11.6
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D+",
+      "xy": [
+        11.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        11.5,
+        42.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "R",
+      "xy": [
+        11.5,
+        44.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "L",
+      "xy": [
+        11.5,
+        47.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "H",
+      "xy": [
+        12.1,
+        26.08
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "W",
+      "xy": [
+        12.1,
+        30.04
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        12.1,
+        34.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        13.5,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "SH",
+      "xy": [
+        16.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        17.0,
+        63.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "W",
+      "xy": [
+        20.96,
+        63.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "1",
+      "xy": [
+        22.0,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "2",
+      "xy": [
+        24.5,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "H",
+      "xy": [
+        24.92,
+        63.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "UART",
+      "xy": [
+        25.5,
+        69.6
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "3",
+      "xy": [
+        27.0,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "+5",
+      "xy": [
+        27.0,
+        71.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "4",
+      "xy": [
+        29.5,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        29.5,
+        71.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "+5",
+      "xy": [
+        30.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "5",
+      "xy": [
+        32.0,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D",
+      "xy": [
+        32.0,
+        71.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D-",
+      "xy": [
+        32.5,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "C",
+      "xy": [
+        33.5,
+        67.8
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "6",
+      "xy": [
+        34.5,
+        11.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "R",
+      "xy": [
+        34.5,
+        71.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D+",
+      "xy": [
+        35.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "B",
+      "xy": [
+        35.54,
+        67.8
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        37.5,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "E",
+      "xy": [
+        38.83,
+        67.3
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "SH",
+      "xy": [
+        40.0,
+        23.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "D",
+      "xy": [
+        41.25,
+        75.4
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "C",
+      "xy": [
+        43.0,
+        67.8
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "2",
+      "xy": [
+        43.79,
+        75.4
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "B",
+      "xy": [
+        45.54,
+        67.8
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "R",
+      "xy": [
+        46.33,
+        75.4
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "E",
+      "xy": [
+        48.83,
+        67.3
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "M",
+      "xy": [
+        72.0,
+        11.3
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "E",
+      "xy": [
+        72.2,
+        69.92
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "B",
+      "xy": [
+        72.2,
+        72.46
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "C",
+      "xy": [
+        72.2,
+        75.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "P",
+      "xy": [
+        74.5,
+        11.3
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        77.0,
+        11.3
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "3.2-4.2V ONLY",
+      "xy": [
+        84.0,
+        77.7
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "BOTH SAME RANGE",
+      "xy": [
+        89.0,
+        43.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "DEFAULT: NOR",
+      "xy": [
+        89.0,
+        54.4
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "SEN",
+      "xy": [
+        89.75,
+        34.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "NOR",
+      "xy": [
+        89.75,
+        36.54
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "STR",
+      "xy": [
+        89.75,
+        39.08
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "TX POT",
+      "xy": [
+        1.2,
+        30.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "PLAYBACK",
+      "xy": [
+        1.2,
+        44.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "MIC",
+      "xy": [
+        1.2,
+        57.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "MIC LOAD",
+      "xy": [
+        1.2,
+        67.1
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "CAT OUT",
+      "xy": [
+        44.6,
+        18.2
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RD",
+      "xy": [
+        44.75,
+        8.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "GR",
+      "xy": [
+        44.75,
+        10.5
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "G",
+      "xy": [
+        44.75,
+        13.0
+      ],
+      "height_mm": 0.8,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RX POT",
+      "xy": [
+        20.0,
+        48.2
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "CAT / PTT / OFF",
+      "xy": [
+        29.0,
+        1.3
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "PC",
+      "xy": [
+        51.0,
+        2.0
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RADIO MIC/PTT",
+      "xy": [
+        75.0,
+        1.3
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "+",
+      "xy": [
+        83.0,
+        75.4
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "1S BATTERY",
+      "xy": [
+        84.0,
+        65.1
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RX+",
+      "xy": [
+        84.27,
+        29.0
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "-",
+      "xy": [
+        85.5,
+        75.4
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "+",
+      "xy": [
+        92.5,
+        23.3
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RX AUDIO",
+      "xy": [
+        93.0,
+        12.0
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "-",
+      "xy": [
+        95.0,
+        23.3
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RX-",
+      "xy": [
+        95.27,
+        29.0
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "LEDs",
+      "xy": [
+        54.6,
+        10.5
+      ],
+      "height_mm": 0.9,
+      "thickness_mm": 0.12
+    },
+    {
+      "text": "RADIO",
+      "xy": [
+        62.5,
+        4.0
+      ],
+      "height_mm": 1.0,
+      "thickness_mm": 0.15
+    },
+    {
+      "text": "VU3HZW DIGI INTERFACE",
+      "xy": [
+        82.0,
+        59.7
+      ],
+      "height_mm": 1.0,
+      "thickness_mm": 0.15
+    },
+    {
+      "text": "Designed by VU3HZW v1.0",
+      "xy": [
+        82.0,
+        62.4
+      ],
+      "height_mm": 1.0,
+      "thickness_mm": 0.15
+    }
+  ],
+  "dwgs_user_text": [
+    "J104  Radio MIC/PTT",
+    "J105  Floating RX audio",
+    "JP1 / JP2  RX ranges",
+    "J112  Battery: 1+ / 2-",
+    "JP3  DTR / RTS select",
+    "JP4  MIC load (open)",
+    "100 x 80 mm | 2-layer FR-4, 1.6 mm | REFINED PLACEMENT - UNROUTED",
+    "J1  TX panel pot",
+    "J2  RX panel pot",
+    "J101  Sound playback",
+    "J102  Sound microphone",
+    "J103  USB-UART",
+    "J106  Panel LEDs",
+    "J107  Mode selector",
+    "J110  CAT hub in",
+    "J111  CAT panel out",
+    "FRONT / PANEL HARNESS",
+    "REAR / USB HUB"
+  ],
+  "fab_graphic_body_envelopes": {
+    "R9": [
+      81.35,
+      50.15,
+      84.65,
+      51.85
+    ],
+    "R117": [
+      33.15,
+      57.35,
+      34.85,
+      60.65
+    ],
+    "Q3": [
+      33.01,
+      62.47,
+      38.07,
+      66.80362
+    ],
+    "C110": [
+      60.95,
+      71.69,
+      64.25,
+      73.39
+    ],
+    "J106": [
+      46.6,
+      5.5,
+      52.45,
+      15.5
+    ],
+    "J2": [
+      15.0,
+      52.25,
+      26.92,
+      60.85
+    ],
+    "R6": [
+      32.25,
+      53.65,
+      35.55,
+      55.35
+    ],
+    "R110": [
+      28.85,
+      68.15,
+      32.15,
+      69.85
+    ],
+    "R116": [
+      73.45,
+      69.35,
+      75.15,
+      72.65
+    ],
+    "R16": [
+      92.35,
+      50.15,
+      95.65,
+      51.85
+    ],
+    "R15": [
+      92.35,
+      45.15,
+      95.65,
+      46.85
+    ],
+    "J110": [
+      3.5,
+      15.6,
+      18.5,
+      21.45
+    ],
+    "R144": [
+      9.65,
+      67.85,
+      11.35,
+      71.15
+    ],
+    "C4": [
+      10.65,
+      54.35,
+      12.35,
+      57.65
+    ],
+    "R5": [
+      43.65,
+      42.35,
+      45.35,
+      45.65
+    ],
+    "Q1": [
+      43.01,
+      62.47,
+      48.07,
+      66.80362
+    ],
+    "JP4": [
+      2.68,
+      64.18,
+      7.86,
+      66.82
+    ],
+    "Q2": [
+      66.47,
+      69.93,
+      70.80362,
+      74.99
+    ],
+    "R119": [
+      37.35,
+      68.15,
+      40.65,
+      69.85
+    ],
+    "RV1": [
+      39.75,
+      32.65,
+      46.25,
+      39.75
+    ],
+    "J107": [
+      19.5,
+      3.6,
+      37.0,
+      9.45
+    ],
+    "J102": [
+      2.6,
+      53.0,
+      8.45,
+      60.5
+    ],
+    "J104": [
+      69.5,
+      3.6,
+      79.5,
+      9.45
+    ],
+    "J101": [
+      3.6,
+      39.5,
+      9.45,
+      49.5
+    ],
+    "R113": [
+      39.65,
+      3.85,
+      41.35,
+      7.15
+    ],
+    "C3": [
+      74.35,
+      12.65,
+      77.65,
+      14.35
+    ],
+    "RV2": [
+      39.75,
+      47.65,
+      46.25,
+      54.75
+    ],
+    "R112": [
+      47.65,
+      68.85,
+      49.35,
+      72.15
+    ],
+    "C111": [
+      36.65,
+      57.35,
+      38.35,
+      60.65
+    ],
+    "J111": [
+      27.5,
+      15.6,
+      42.5,
+      21.45
+    ],
+    "R4": [
+      81.35,
+      45.15,
+      84.65,
+      46.85
+    ],
+    "JP1": [
+      81.68,
+      32.68,
+      86.86,
+      40.4
+    ],
+    "J103": [
+      24.5,
+      72.6,
+      37.0,
+      78.45
+    ],
+    "R1": [
+      40.15,
+      25.35,
+      41.85,
+      28.65
+    ],
+    "R2": [
+      38.85,
+      42.15,
+      42.15,
+      43.85
+    ],
+    "J105": [
+      90.0,
+      15.6,
+      97.5,
+      21.45
+    ],
+    "J112": [
+      80.5,
+      67.6,
+      88.0,
+      73.45
+    ],
+    "R120": [
+      40.15,
+      57.35,
+      41.85,
+      60.65
+    ],
+    "U1": [
+      51.775,
+      68.68,
+      58.225,
+      76.4
+    ],
+    "J1": [
+      2.25,
+      24.08,
+      10.85,
+      36.0
+    ],
+    "T2": [
+      48.1,
+      43.1,
+      65.9,
+      60.9
+    ],
+    "C1": [
+      77.7,
+      17.95,
+      85.8,
+      26.05
+    ],
+    "R114": [
+      42.15,
+      8.85,
+      43.85,
+      12.15
+    ],
+    "T1": [
+      48.1,
+      21.1,
+      65.9,
+      38.9
+    ],
+    "R3": [
+      68.35,
+      25.15,
+      71.65,
+      26.85
+    ],
+    "C2": [
+      12.7,
+      65.95,
+      20.8,
+      74.05
+    ],
+    "JP2": [
+      92.68,
+      32.68,
+      97.86,
+      40.4
+    ],
+    "R101": [
+      69.15,
+      16.85,
+      70.85,
+      20.15
+    ],
+    "C102": [
+      14.45,
+      37.45,
+      36.55,
+      44.55
+    ],
+    "C101": [
+      14.45,
+      25.45,
+      36.55,
+      32.55
+    ],
+    "C103": [
+      70.2,
+      39.95,
+      78.3,
+      48.05
+    ],
+    "R115": [
+      60.85,
+      77.15,
+      64.15,
+      78.85
+    ],
+    "R111": [
+      29.65,
+      57.35,
+      31.35,
+      60.65
+    ],
+    "R118": [
+      43.65,
+      57.35,
+      45.35,
+      60.65
+    ],
+    "JP3": [
+      39.93,
+      76.68,
+      47.65,
+      79.32
+    ]
+  },
+  "reference_text_body_bbox_overlap_candidates": [],
+  "ground_domain_and_all_functional_pad_keepout_checks_pass": true,
+  "track_via_count": 427,
+  "copper_pours": 4,
+  "parity_pad_net_entries": 149,
+  "functional_parts": 55,
+  "nominal_minimum_pad_annular_allowance_mm": 0.28,
+  "minimum_PTH_drill_mm": 0.8
+}

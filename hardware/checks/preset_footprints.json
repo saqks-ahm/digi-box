@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "references": [
+    "RV1",
+    "RV2"
+  ],
+  "selected_supplier": "Quartz Components",
+  "selected_supplier_SKU": "CMP-QC0202",
+  "selected_value": "10k linear",
+  "supplier_brand": "GENERIC",
+  "supplier_manufacturer_MPN": null,
+  "assigned_footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+  "source_urls": {
+    "supplier_listing": "https://quartzcomponents.com/products/10k-ohm-preset-potentiometer",
+    "supplier_dimensions": "https://cdn.shopify.com/s/files/1/0300/6424/6919/files/Dimensions_of_the_Preset_Potentiometer_600x600.png?v=1615794599",
+    "manufacturer_authored_reference_mirror": "https://components101.com/sites/default/files/component_datasheet/Preset%20Potentiometer%20%28Trimpot%29.pdf",
+    "original_manufacturer_reference": "http://www.runtron.com/down/PDF%20Datasheet/Carbon%20Film%20Potentiometer/RM065%20RM063.pdf"
+  },
+  "source_files": {
+    "Runtron_RM065_RM063.pdf": "9ef480c67f986005603c5c761f3a3fca94706a629367c9b6effe7283beceefe3",
+    "Quartz_CMP-QC0202_dimensions.png": "650d0865f64b42f122b5acb392c8d0a360fbcbc3cf24d96253eb12d6371b339f"
+  },
+  "evidence_method": "Supplier product/dimension/pinout images visually read; supplier-linked Runtron-authored PDF page 1 visually read as RM-065 mechanical reference; installed footprint checked in native KiCad 10.0.8",
+  "supplier_drawing_body_width_mm": 6.4,
+  "reference_drawing_hole_pattern_mm": {
+    "end_terminal_span": 5,
+    "wiper_row_offset": 5,
+    "wiper_centered_between_ends": true,
+    "recommended_hole_diameter_min": 1.0,
+    "recommended_hole_diameter_max": 1.2
+  },
+  "reference_pin_functions": {
+    "1": "Track end / circuit LOW",
+    "2": "Wiper",
+    "3": "Track end / circuit HIGH"
+  },
+  "native_check": {
+    "native_parser": "KiCad pcbnew 10.0.8",
+    "footprint_loaded": true,
+    "pad_coordinates_mm": {
+      "1": [
+        0.0,
+        0.0
+      ],
+      "2": [
+        2.5,
+        5.0
+      ],
+      "3": [
+        5.0,
+        0.0
+      ]
+    },
+    "all_pads_plated_through_hole": true,
+    "drill_mm": 1.0,
+    "pad_size_mm": [
+      1.56,
+      1.56
+    ],
+    "end_terminal_spacing_mm": 5.0,
+    "wiper_row_offset_mm": 5.0,
+    "wiper_pin": "2",
+    "board_created": false
+  },
+  "footprint_file_sha256": "e13d027df5a5b03e2492a320a22854a38085ea87de40c4c6e3c65d72d85e4070",
+  "prior_schematic_sha256": "1a7261f071a972d9a7046d59aefc818e0cfa6bcba6ad70ff2dd0806c12abe939",
+  "schematic_sha256": "455e38fa5fd3dc7c238cc27cdd86d50b888b147dbf939d01d2dc63e259b1371e",
+  "changes": "Only RV1/RV2 Footprint and Footprint Status properties; all resistance values, pin functions and electrical connections unchanged",
+  "confidence": "High for the Runtron drawing and installed footprint geometry/wiper numbering; reference-level match to generic supplier SKU, not manufacturer-identified part qualification",
+  "physical_fit_qualified": false,
+  "clockwise_level_increase_qualified": false,
+  "limits": [
+    "Quartz lists GENERIC; Runtron is the mechanical reference, not established as the manufacturer of the supplied part",
+    "Supplier dimension artwork alone lacks a complete mounting-hole drawing; matching RM-065 reference is linked by supplier",
+    "Do not transfer reference Runtron electrical/life/tolerance ratings to the generic supplier item",
+    "Confirm the purchased preset hole pattern, wiper, endpoint mapping and CW increase before fabrication",
+    "RM-063 is a different 5 x 2.5 mm hole pattern and is not a drop-in substitute for this assigned 5 x 5 mm pattern"
+  ],
+  "assembly": "Fit one 10k pot per channel: onboard RV1/RV2 OR panel alternative via J1/J2 with corresponding onboard preset omitted",
+  "board_created": false,
+  "native_netlist_partitions_unchanged": true,
+  "native_component_values_unchanged": true,
+  "native_ERC_violations": 0,
+  "connected_terminals_checked": 132,
+  "text_margin_violations": 0,
+  "native_export_receipt": "hardware/checks/export_receipt.json"
+}

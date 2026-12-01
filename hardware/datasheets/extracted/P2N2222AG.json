@@ -1,0 +1,640 @@
+{
+  "base": {
+    "absolute_max": {
+      "IC_continuous": [
+        {
+          "condition": "TA=25\u00b0C unless otherwise noted",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 0.6,
+          "min": null,
+          "notes": "Absolute maximum; not a guaranteed Digi Box PTT current rating.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PD_ambient": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 0.625,
+          "min": null,
+          "notes": "Derate 5.0mW/\u00b0C above25\u00b0C; package/thermal limitations apply",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "PD_case": [
+        {
+          "condition": "TC=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 1.5,
+          "min": null,
+          "notes": "Derate12mW/\u00b0C above25\u00b0C",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": "Operating junction temperature stress rating",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCBO": [
+        {
+          "condition": "TA=25\u00b0C unless otherwise noted",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 75,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VCEO": [
+        {
+          "condition": "TA=25\u00b0C unless otherwise noted; stress rating, not operating guarantee",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 40,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VEBO": [
+        {
+          "condition": "TA=25\u00b0C unless otherwise noted",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "MAXIMUM RATINGS"
+          },
+          "max": 6,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [],
+    "description": "NPN discrete transistor; P2N2222AG is the Pb-free TO-92 ordering option.",
+    "esd": null,
+    "family": "P2N2222A NPN silicon amplifier transistor",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": null,
+      "code": "TO-92, CASE 29, STYLE 17",
+      "evidence": {
+        "confidence": "high",
+        "method": "prose",
+        "page": 1,
+        "section": "Package and pin assignment diagram"
+      },
+      "pin_count": 3,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Collector terminal of NPN transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor symbol and CASE29 STYLE17 package diagram"
+        },
+        "is_5v_tolerant": null,
+        "name": "COLLECTOR",
+        "notes": "onsemi P2N2222AG, CASE29 STYLE17. Discrete transistor terminal ERC classification; not a digital logic pin. Pinout is not universal for parts sold as 2N2222A or PN2222A.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Base terminal of NPN transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor symbol and CASE29 STYLE17 package diagram"
+        },
+        "is_5v_tolerant": null,
+        "name": "BASE",
+        "notes": "onsemi P2N2222AG, CASE29 STYLE17. Discrete transistor terminal ERC classification; not a digital logic pin. Pinout is not universal for parts sold as 2N2222A or PN2222A.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Emitter terminal of NPN transistor",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Transistor symbol and CASE29 STYLE17 package diagram"
+        },
+        "is_5v_tolerant": null,
+        "name": "EMITTER",
+        "notes": "onsemi P2N2222AG, CASE29 STYLE17. Discrete transistor terminal ERC classification; not a digital logic pin. Pinout is not universal for parts sold as 2N2222A or PN2222A.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "bjt_terminal",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {},
+    "thermal": {
+      "theta_ja": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "THERMAL CHARACTERISTICS"
+          },
+          "max": 200,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "THERMAL CHARACTERISTICS"
+          },
+          "max": 83.3,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "transistor"
+  ],
+  "extraction": {
+    "extracted_at": "2026-11-26T14:00:56Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": null,
+    "quality_score": 79,
+    "retention_note": "Final validated extraction retained; intermediate task/scout/plan files removed during project refactor."
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "transistor": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "2013-01",
+    "datasheet_revision": "Rev. 7; P2N2222A/D",
+    "family_ref": null,
+    "local_path": "hardware/datasheets/P2N2222A.pdf",
+    "manufacturer": "onsemi (ON Semiconductor)",
+    "mpn": "P2N2222AG",
+    "page_count": 8,
+    "sha256": "sha256:e67cb25a25529a21b464d2422c676b1c6194efd1069c8162425f4fdeda443618",
+    "source_url": "https://www.onsemi.com/download/data-sheet/pdf/p2n2222a-d.pdf"
+  },
+  "transistor": {
+    "body_diode_vf": null,
+    "ciss": null,
+    "coss": null,
+    "crss": null,
+    "ft": [
+      {
+        "condition": "IC=0.020A; VCE=20V; f=100MHz; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / SMALL-SIGNAL CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 300000000.0,
+        "notes": "fT defined by extrapolation of |hfe| to unity.",
+        "typ": null,
+        "unit": "Hz"
+      }
+    ],
+    "hfe": [
+      {
+        "condition": "IC=0.0001A; VCE=10V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 35,
+        "notes": "Active-region gain at the stated VCE; does not establish saturated-switch performance.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.001A; VCE=10V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 50,
+        "notes": "Active-region gain at the stated VCE; does not establish saturated-switch performance.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.01A; VCE=10V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 75,
+        "notes": "Active-region gain at the stated VCE; does not establish saturated-switch performance.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.01A; VCE=10V; TA=-55\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 35,
+        "notes": "Active-region gain at the stated VCE; does not establish saturated-switch performance.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.15A; VCE=10V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": 300,
+        "min": 100,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.15A; VCE=1V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 50,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": null
+      },
+      {
+        "condition": "IC=0.5A; VCE=10V; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 40,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": null
+      }
+    ],
+    "ic_max": [
+      {
+        "condition": "TA=25\u00b0C unless otherwise noted",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "MAXIMUM RATINGS"
+        },
+        "max": 0.6,
+        "min": null,
+        "notes": "Absolute maximum; not a guaranteed Digi Box PTT current rating.",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "id_max": null,
+    "package": {
+      "body_mm": null,
+      "code": "TO-92, CASE 29, STYLE 17",
+      "evidence": {
+        "confidence": "high",
+        "method": "prose",
+        "page": 1,
+        "section": "Package and pin assignment diagram"
+      },
+      "pin_count": 3,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_assignment": {
+      "base_pin": "2",
+      "collector_pin": "1",
+      "drain_pin": null,
+      "emitter_pin": "3",
+      "gate_pin": null,
+      "source_pin": null
+    },
+    "power_dissipation": [
+      {
+        "condition": "TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "MAXIMUM RATINGS"
+        },
+        "max": 0.625,
+        "min": null,
+        "notes": "Derate 5.0mW/\u00b0C above25\u00b0C; package/thermal limitations apply",
+        "typ": null,
+        "unit": "W"
+      },
+      {
+        "condition": "TC=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "MAXIMUM RATINGS"
+        },
+        "max": 1.5,
+        "min": null,
+        "notes": "Derate12mW/\u00b0C above25\u00b0C",
+        "typ": null,
+        "unit": "W"
+      }
+    ],
+    "qg": null,
+    "qgd": null,
+    "rds_on": null,
+    "thermal_resistance": {
+      "rtheta_ja": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "THERMAL CHARACTERISTICS"
+          },
+          "max": 200,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jc": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "THERMAL CHARACTERISTICS"
+          },
+          "max": 83.3,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jl": null
+    },
+    "tj_max": [
+      {
+        "condition": "Operating junction temperature stress rating",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "MAXIMUM RATINGS"
+        },
+        "max": 150,
+        "min": -55,
+        "notes": null,
+        "typ": null,
+        "unit": "\u00b0C"
+      }
+    ],
+    "transistor_type": "bjt_npn",
+    "vbe_sat": [
+      {
+        "condition": "IC=0.150A; IB=0.015A; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": 1.2,
+        "min": 0.6,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": "V"
+      },
+      {
+        "condition": "IC=0.500A; IB=0.050A; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": 2,
+        "min": null,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vcbo_max": [
+      {
+        "condition": "IC=0.000010A; IE=0; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / OFF CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 75,
+        "notes": null,
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vce_sat": [
+      {
+        "condition": "IC=0.150A; IB=0.015A; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": 0.3,
+        "min": null,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": "V"
+      },
+      {
+        "condition": "IC=0.500A; IB=0.050A; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / ON CHARACTERISTICS"
+        },
+        "max": 1,
+        "min": null,
+        "notes": "Pulse test: pulse width\u2264300\u00b5s, duty cycle\u22642.0%; TA=25\u00b0C unless otherwise noted.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vceo_max": [
+      {
+        "condition": "IC=0.010A; IB=0; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / OFF CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 40,
+        "notes": "Minimum breakdown test, not a recommended operating point.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vds_max": null,
+    "vebo_max": [
+      {
+        "condition": "IE=0.000010A; IC=0; TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "ELECTRICAL CHARACTERISTICS / OFF CHARACTERISTICS"
+        },
+        "max": null,
+        "min": 6,
+        "notes": null,
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vgs_max": null,
+    "vgs_th": null
+  }
+}

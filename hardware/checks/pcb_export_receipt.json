@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842",
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421"
+  },
+  "output": "hardware/digi_box_pcb_layout.pdf",
+  "output_sha256": "cd35b19699b24f631b38a75073e3ee908f2874cecd4042da0be9b47c2b13a9ee",
+  "pages": 2,
+  "paper_mm": [
+    297,
+    210
+  ],
+  "back_mirrored": true,
+  "native_CAD_modified": false
+}

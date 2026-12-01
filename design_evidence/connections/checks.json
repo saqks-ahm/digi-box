@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-01",
+  "scope": "Current PCB concept consistency; not physical/electrical/fabrication qualification",
+  "checks_total": 96,
+  "checks_passed": 96,
+  "checks_failed": 0,
+  "component_function_records": 55,
+  "PCB_positions_excluding_wire_links": 55,
+  "connector_count": 12,
+  "jumper_header_count": 4,
+  "nets": 47,
+  "pins_total": 149,
+  "intentional_NC_pins": 4,
+  "conditional_cases": 144,
+  "current_mA": {
+    "analysis": "hardware/checks/active_low_ptt.json",
+    "breakdown": "17_USB_SIDE_LOAD_CHECK.md"
+  },
+  "superseded_CAD_removed": true,
+  "tools_in_PATH": {
+    "ngspice": null,
+    "ltspice": null,
+    "xyce": null,
+    "kicad-cli": null
+  },
+  "electrical_qualification_passed": false,
+  "fabrication_released": false,
+  "checks": [
+    {
+      "name": "Unique component/function references",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "All pins assigned or explicitly no-connect",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "12mainPCBconnectorrecords",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Every header has contiguous project pin numbering",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "All named nets have at least two PCB terminals",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "FourpinUARTheader retained",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "UARTpowerandcommandsprojectorder",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3selectsDTRorRTSonecommand",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Selector6positionswithtwoisolatedspares",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "J106restored3pinsandcorrectLEDnets",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "BatteryinputfunctionalBATplusBATminus",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Panelresistors10koptical270",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "ActiveLOWvaluesmatchmanifest",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Radioresistorsretained",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "TwoPCtransistorsplusradioNPN",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "BC547BreferenceterminalsCBE",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "onsemiBC546/D p1; actual package/footprint remains unqualified"
+    },
+    {
+      "name": "P2N2222AGreferenceterminalsCBE",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "onsemiP2N2222A/D p1; cached manufacturer review; no generic part equivalence claim"
+    },
+    {
+      "name": "4N35correctdomainsandunusedbase",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "EverlightDPC0000045Rev7 p1 and retained circuit record"
+    },
+    {
+      "name": "RadioNPNcollectoronlytoPTToutput",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Radiobatterydecouplingacrosscell",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "TXfrontpotsharesallthreeonboardnodes",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "RXfrontpotsharesallthreeonboardnodes",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "SeparateL/Rcapsandmixingresistors",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "T1projectwindingassignment",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted project connection; manufacturer bottom-view footprint still requires physical mapping"
+    },
+    {
+      "name": "T2projectwindingassignment",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Retained RX record: floating radio winding1-4; PC winding5-8"
+    },
+    {
+      "name": "TXDCblockandRFreturnaftercapacitor",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "RXDCblockandRFreturnaftercapacitor",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "TXterminationacrosssecondary",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "RXterminationacrosssecondary",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Threebipolar10uFDCblocks",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R1 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R2 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R3 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R101 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R4 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R15 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R9 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R16 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R5 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R6 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R144 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_UART_SINK staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_REF_BOTTOM staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_LED staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_POWER_LED staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_PTT_LED staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_RADIO_BASE staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R_RADIO_BE staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C101 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C102 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C1 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C103 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C2 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C3 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C4 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C_RADIO staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "RV1 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "RV2 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Q_PC staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Q_RAD staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Q3 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R117 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R118 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R119 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "R120 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "C111 staysinsideonegrounddomain",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "FloatingSPKterminalsarenotPCBradiorground",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CATVBUSseparatefromUART5V",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CATDminusandgroundcontinuous",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CATshieldseparateoptionalcontinuity",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CATDplusroutedthroughselector",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP1 SENSITIVE selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP1 NORMAL selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP1 STRONG selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP2 SENSITIVE selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP2 NORMAL selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP2 STRONG selectedseriesresistance",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 DTR doesnotjoinUARToutputs",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 DTR reachesonlyselectedcommand",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 RTS doesnotjoinUARToutputs",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 RTS reachesonlyselectedcommand",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 NONE doesnotjoinUARToutputs",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP3 NONE reachesonlyselectedcommand",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Contactgraphagreeswithrequiredmodesforall144cases",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Actual consolidated connector endpoints and switch/jumper closures; ideal qualified analog switching only"
+    },
+    {
+      "name": "144conditionalmodeselectionpowercases",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CATorOFFneverenablehardwareLEDpath",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "GreenPOWERindependentofselectorandbattery",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "NoPTTassertionfromunselectedcommand",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "JP4normallyopenand2k2loadretained",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "CommonbaseinputandPNPhighside",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "ReferenceandopenOFFbias",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Opticalpositivefeedgatedandcathodegrounded",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "NormalDTRRTSnoinversionorhighdriverequired",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "Obsoletebypasslinksremoved",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "NoextraPCsideUSBsocketorchargeradded",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "Accepted design record and explicit logical connections"
+    },
+    {
+      "name": "OnlycurrentA4CADretained",
+      "status": "pass",
+      "confidence": "high for record consistency only",
+      "basis": "User-authorized obsolete CAD cleanup; current source/CAD checks remain separate"
+    }
+  ],
+  "RX_range_paths": [
+    {
+      "header": "JP1",
+      "range": "SENSITIVE",
+      "series_ohm": 0
+    },
+    {
+      "header": "JP1",
+      "range": "NORMAL",
+      "series_ohm": 1000.0
+    },
+    {
+      "header": "JP1",
+      "range": "STRONG",
+      "series_ohm": 4700.0
+    },
+    {
+      "header": "JP2",
+      "range": "SENSITIVE",
+      "series_ohm": 0
+    },
+    {
+      "header": "JP2",
+      "range": "NORMAL",
+      "series_ohm": 1000.0
+    },
+    {
+      "header": "JP2",
+      "range": "STRONG",
+      "series_ohm": 4700.0
+    }
+  ],
+  "truth_table_assumptions": [
+    "Correctphysicalswitchcontacts andvalidJP3shunt",
+    "NormalactiveLOWDTR/RTS,loadedHIGHidle/LOWasserted",
+    "AdequatePCNPN/PNP/4N35/radioNPNdrive",
+    "NoUSBstartup/suspend/transient/RFmodel",
+    "CATTXlatchandindependentradiocontrolsnotmodeled"
+  ]
+}

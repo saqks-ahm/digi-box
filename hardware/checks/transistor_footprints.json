@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "references": {
+    "Q1": {
+      "part": "BC547B",
+      "manufacturer_reference": "onsemi",
+      "package": "TO-92 Case 29 Style 17",
+      "manufacturer_drawing_pages": [
+        1,
+        6,
+        7
+      ]
+    },
+    "Q2": {
+      "part": "P2N2222AG",
+      "manufacturer_reference": "onsemi",
+      "package": "TO-92 Case 29 Style 17",
+      "manufacturer_drawing_pages": [
+        1,
+        6,
+        7
+      ]
+    }
+  },
+  "assigned_footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+  "source_urls": {
+    "Q1": "https://www.onsemi.com/pdf/datasheet/bc546-d.pdf",
+    "Q2": "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf"
+  },
+  "source_files": {
+    "BC547B_onsemi.pdf": "3c9cb390e5daadfaca42bf6fb73a30e2b7ee94f68ed70444f19bc029e4ce0eb7",
+    "P2N2222A.pdf": "e67cb25a25529a21b464d2422c676b1c6194efd1069c8162425f4fdeda443618"
+  },
+  "source_method": "Manufacturer PDFs page 1 pinout and Case 29 package drawing visually inspected; Style 17 mapping checked in package style table; native schematic C/B/E pin map and KiCad footprint pads cross-checked",
+  "manufacturer_pin_functions": {
+    "1": "collector",
+    "2": "base",
+    "3": "emitter"
+  },
+  "package_dimensions_mm": {
+    "body_width_A": [
+      4.45,
+      5.2
+    ],
+    "body_height_B": [
+      4.32,
+      5.33
+    ],
+    "body_depth_C": [
+      3.18,
+      4.19
+    ],
+    "straight_lead_adjacent_pitch_G": [
+      1.15,
+      1.39
+    ],
+    "straight_lead_outer_span_H": [
+      2.42,
+      2.66
+    ],
+    "formed_lead_adjacent_pitch_G": [
+      2.4,
+      2.8
+    ],
+    "maximum_lead_cross_section_D_J": [
+      0.54,
+      0.5
+    ]
+  },
+  "engineering_choices": {
+    "adjacent_pad_pitch_mm": 2.54,
+    "drill_mm": 1.0,
+    "pad_mm": [
+      2.0,
+      2.0
+    ],
+    "courtyard_extents_mm": [
+      -1.5,
+      -3.25,
+      6.6,
+      2.75
+    ],
+    "lead_forming": "Gently spread narrow straight leads away from the body to match 2.54 mm pitch; no pin crossings",
+    "flat_face_direction": "F.Fab and F.SilkS flat line toward footprint +Y; pads 1/2/3 increase along +X",
+    "holes_and_pads": "Engineering hand-solder/rework allowance, not a manufacturer-mandated land pattern"
+  },
+  "native_check": {
+    "native_parser": "KiCad pcbnew 10.0.8",
+    "footprint_loaded": true,
+    "pad_coordinates_mm": {
+      "1": [
+        0.0,
+        0.0
+      ],
+      "2": [
+        2.54,
+        0.0
+      ],
+      "3": [
+        5.08,
+        0.0
+      ]
+    },
+    "all_pads_plated_through_hole": true,
+    "drill_mm": 1.0,
+    "pad_size_mm": [
+      2.0,
+      2.0
+    ],
+    "adjacent_pin_pitch_mm": 2.54,
+    "end_terminal_span_mm": 5.08,
+    "pin_1_shape": "square",
+    "pin_map": {
+      "1": "collector",
+      "2": "base",
+      "3": "emitter"
+    },
+    "board_created": false
+  },
+  "base_footprint": {
+    "source_footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
+    "source_sha256": "108d7a3d7e23540a947c472fcdbb08bcd4cbfe8911fdfd82764d19dff58272de",
+    "changes": [
+      "1.0 mm finished holes",
+      "2.0 mm pads",
+      "Expanded 8.1 x 6.0 mm courtyard",
+      "Updated name/description",
+      "Silkscreen clipped around enlarged pads; flat-face direction retained"
+    ],
+    "body_fab_orientation_and_3D_model_retained": true
+  },
+  "footprint_file_sha256": "4a1c3cb26d8ea78446bb76a8dfd7f768ff4a983d6ca62193f262ad29181a3760",
+  "prior_schematic_sha256": "455e38fa5fd3dc7c238cc27cdd86d50b888b147dbf939d01d2dc63e259b1371e",
+  "schematic_sha256": "9738fc43dc963453a68933ad79f9f469d983957d0bd4aa2a02fd938d9c4b457a",
+  "changes": "Only Q1/Q2 Footprint and Footprint Status, plus Q2 Manufacturer property; component values, embedded symbols and all wires/pins unchanged",
+  "physical_fit_qualified": false,
+  "board_created": false,
+  "scope_limits": [
+    "Use the checked maker/package pinout; another 2N2222A-family or BC547 substitute is not automatically pin compatible",
+    "Actual package/lead forming, finished-hole tolerance and assembly orientation still require physical confirmation",
+    "Electrical performance and whole-PCB operation are not qualified by footprint assignment",
+    "Cached BC547B manufacturer PDF carries an obsolete watermark; used as package/pin reference, not a current sourcing or lifecycle approval"
+  ],
+  "native_netlist_partitions_unchanged": true,
+  "native_component_values_unchanged": true,
+  "native_pin_map": {
+    "Q1": {
+      "3": {
+        "net": "GND_PC",
+        "function": "E_3"
+      },
+      "1": {
+        "net": "Net-(J107-SINK)",
+        "function": "C_1"
+      },
+      "2": {
+        "net": "Net-(Q1-B)",
+        "function": "B_2"
+      }
+    },
+    "Q2": {
+      "3": {
+        "net": "GND_RADIO",
+        "function": "E_3"
+      },
+      "1": {
+        "net": "Net-(J104-PTT#)",
+        "function": "C_1"
+      },
+      "2": {
+        "net": "Net-(Q2-B)",
+        "function": "B_2"
+      }
+    }
+  },
+  "native_ERC_violations": 0,
+  "connected_terminals_checked": 132,
+  "text_margin_violations": 0,
+  "native_export_receipt": "hardware/checks/export_receipt.json"
+}

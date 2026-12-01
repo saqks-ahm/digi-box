@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "produced_for_run_id": "project_refactor",
+  "produced_at": "2026-12-01T06:19:35.668678+00:00",
+  "findings": [
+    {
+      "detector": "deep_review",
+      "category": "interface",
+      "severity": "info",
+      "confidence": "high",
+      "summary": "Specified transistor C/B/E and Everlight optocoupler pinouts match native terminals",
+      "evidence": {
+        "components": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "U1"
+        ],
+        "computation": {
+          "description": "Raw native pin/geometry or independent envelope check",
+          "script": "hardware/tools/check_components.py",
+          "result": "All4specified semiconductor pinout maps match; all55positions and33passive/pot values are covered."
+        },
+        "datasheet": [
+          {
+            "mpn": "4N35",
+            "page": 1,
+            "quote": "1. Anode"
+          },
+          {
+            "mpn": "P2N2222AG",
+            "page": 1,
+            "quote": "COLLECTOR"
+          }
+        ]
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "U1"
+      ],
+      "finding_id": "deep_review:146f9471c36c"
+    },
+    {
+      "detector": "deep_review",
+      "category": "interface",
+      "severity": "warning",
+      "confidence": "high",
+      "summary": "CAT D+-only panel path remains an unqualified USB channel",
+      "evidence": {
+        "components": [
+          "J107",
+          "J110",
+          "J111"
+        ],
+        "computation": {
+          "description": "Raw native pin/geometry or independent envelope check",
+          "script": "hardware/tools/check_pcb_routing.py",
+          "result": "D+switches through external panel contacts; D-continues directly. Three PCBdata nets are0.30mm front-only without vias. No90ohm or full-harness USBqualification."
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "J107",
+        "J110",
+        "J111"
+      ],
+      "finding_id": "deep_review:52fafed94da8"
+    },
+    {
+      "detector": "deep_review",
+      "category": "interface",
+      "severity": "warning",
+      "confidence": "high",
+      "summary": "Minimum USB-rail optical drive is not a guaranteed manufacturer saturation test condition",
+      "evidence": {
+        "components": [
+          "R112",
+          "Q1",
+          "U1"
+        ],
+        "computation": {
+          "description": "Raw native pin/geometry or independent envelope check",
+          "script": "hardware/tools/check_components.py",
+          "result": "(4.35-0.2-1.5)/(270*1.01)=9.718mA using assumed drops; Everlight test condition is10mA. Actual transfer/temperature/load remain to qualify."
+        },
+        "datasheet": [
+          {
+            "mpn": "4N35",
+            "page": 4,
+            "quote": "Current"
+          }
+        ]
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "R112",
+        "Q1",
+        "U1"
+      ],
+      "finding_id": "deep_review:b13a63c13630"
+    },
+    {
+      "detector": "deep_review",
+      "category": "interface",
+      "severity": "info",
+      "confidence": "high",
+      "summary": "Optocoupler LED resistor zero-junction-drop power bound is below selected nominal rating",
+      "evidence": {
+        "components": [
+          "R112"
+        ],
+        "computation": {
+          "description": "Raw native pin/geometry or independent envelope check",
+          "script": "hardware/tools/check_components.py",
+          "result": "5.25^2/(270*0.99)=0.1031W versus the selected0.25W nominal rating; real thermal derating is separate."
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "R112"
+      ],
+      "finding_id": "deep_review:d7d00d6365b8"
+    },
+    {
+      "detector": "deep_review",
+      "category": "interface",
+      "severity": "warning",
+      "confidence": "high",
+      "summary": "A real UART startup or suspend LOW remains a hardware transmit command",
+      "evidence": {
+        "components": [
+          "JP3",
+          "R110",
+          "Q3"
+        ],
+        "computation": {
+          "description": "Raw native pin/geometry or independent envelope check",
+          "script": "hardware/tools/check_active_low_ptt.py",
+          "result": "144genericDCcases and4transients meet their declared model criteria; an actual asserted LOWis intentionally TX, so module startup must be qualified."
+        }
+      },
+      "evidence_checked": "partial",
+      "components": [
+        "JP3",
+        "R110",
+        "Q3"
+      ],
+      "finding_id": "deep_review:fec8dffcc38d"
+    }
+  ],
+  "quarantined": []
+}

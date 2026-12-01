@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "radio_supply_V": [
+    12,
+    13.5
+  ],
+  "radio_schematic": "https://www.hfsignals.com/wp-content/uploads/2019/02/ubitx_v5.pdf",
+  "firmware_url": "https://raw.githubusercontent.com/afarhan/ubitx_v5/master/ubitx_v5.1_code.ino",
+  "firmware_facts": {
+    "PTT_pin": "A3",
+    "input_mode": "INPUT_PULLUP",
+    "assertion": "LOW",
+    "TX_RX_GPIO": "D7 HIGH on TX",
+    "CAT_tx_latches": true,
+    "scope": "Stock reference firmware; actual installed firmware not identified or executed"
+  },
+  "raduino_PTT_model": {
+    "rail_V": 5,
+    "pullup_ohm_range": [
+      20000,
+      50000
+    ],
+    "source": "https://docs.arduino.cc/resources/datasheets/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf"
+  },
+  "radio_audio_extraction": {
+    "MIC_bias_R60_ohm": 4700,
+    "TX_filter_R66_ohm": 220,
+    "TX_filter_C64_F": 4.7e-05,
+    "MIC_coupling_C60_F": 1e-06,
+    "MIC_Q6": "2N3904",
+    "MIC_base_R62_ohm": 10000,
+    "MIC_base_R61_ohm": 2200,
+    "MIC_base_C61_F": 1e-09,
+    "MIC_collector_R65_ohm": 1000,
+    "MIC_emitter_R63_ohm": 47,
+    "MIC_emitter_R64_ohm": 1000,
+    "MIC_emitter_C62_F": 4.7e-05,
+    "modulator_coupling_C63_F": 1e-06,
+    "speaker_C74_F": 4.7e-05,
+    "LM386_supply_R71_ohm": 100,
+    "LM386_supply_C71_F": 4.7e-05,
+    "LM386_gain": "20 with gain pins open",
+    "LM386_output_Zobel_R76_ohm": 4.7,
+    "LM386_output_Zobel_C75_F": 1e-07,
+    "RX_mute_R78_ohm": 100000,
+    "RX_mute_C79_F": 1e-06,
+    "RX_volume_series_R70_ohm": 1000,
+    "RX_volume_input_C78_F": 1e-09,
+    "status": "Manual visual extraction from supplied manufacturer schematic; exact part models unavailable"
+  },
+  "transformer_equivalent": {
+    "part": "Bourns LM-NP-1001-B1L",
+    "magnetizing_inductance_H": 2.8,
+    "winding_DCR_each_ohm": 66,
+    "leakage_H": 0.014,
+    "shunt_loss_ohm": 9000,
+    "ratio": 1,
+    "source": "https://www.bourns.com/data/global/pdfs/LMNPLP.pdf",
+    "limits": "Mixture of minimum and typical manufacturer data; linear small-signal approximation, not a validated nonlinear manufacturer model"
+  },
+  "temporary_source_downloads": [
+    {
+      "file": "ubitx_v5.1_code.ino",
+      "url": "https://raw.githubusercontent.com/afarhan/ubitx_v5/master/ubitx_v5.1_code.ino",
+      "sha256": "8676cbe9a3cc0249de08a6904341d4627076c028994979b8baf1f9b511e419c9"
+    },
+    {
+      "file": "ubitx_cat.ino",
+      "url": "https://raw.githubusercontent.com/afarhan/ubitx_v5/master/ubitx_cat.ino",
+      "sha256": "1ba8f6c752c5edb98ca5d7a34fb112e65717b50b414fb6c2e655f5ea9ba89b5e"
+    },
+    {
+      "file": "LM386.pdf",
+      "url": "https://www.ti.com/lit/ds/symlink/lm386.pdf",
+      "sha256": "69fc35afb00c6e254b15916dc245702562e4d13ac4c17d7210321e97a7e606d9"
+    },
+    {
+      "file": "ATmega328P.pdf",
+      "url": "https://docs.arduino.cc/resources/datasheets/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf",
+      "sha256": "ab284b40243732b419bee9592607db15b6160101855800b3d629bc666b7c3e7b"
+    }
+  ]
+}

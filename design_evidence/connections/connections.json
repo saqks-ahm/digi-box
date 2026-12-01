@@ -1,0 +1,1835 @@
+{
+  "project": "VU3HZW Digi Interface v1.0",
+  "date": "2026-12-01",
+  "scope": "Agreed v1.0 requirements comparison baseline; native hardware/digi_box.kicad_sch is authoritative",
+  "CAD_paused": false,
+  "physical_hardware_qualified": false,
+  "reference_note": "Functional aliases map to conventional numeric references in hardware/checks/annotation_map.json. Harness terminal numbers are project conventions pending physical mapping.",
+  "parts": [
+    {
+      "reference": "J1",
+      "kind": "connector",
+      "value": "3 contacts",
+      "pins": {
+        "1": "GND_PC",
+        "2": "TX_DRIVE",
+        "3": "TX_MONO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "TX front-panel pot alternative",
+      "family": "VH-style3.96mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical"
+    },
+    {
+      "reference": "J2",
+      "kind": "connector",
+      "value": "3 contacts",
+      "pins": {
+        "1": "GND_PC",
+        "2": "RX_WIPER",
+        "3": "RX_SECONDARY"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "RX front-panel pot alternative",
+      "family": "VH-style3.96mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical"
+    },
+    {
+      "reference": "J101",
+      "kind": "connector",
+      "value": "3 contacts",
+      "pins": {
+        "1": "TX_L_IN",
+        "2": "TX_R_IN",
+        "3": "GND_PC"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Sound-card playback L/R/return",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J102",
+      "kind": "connector",
+      "value": "2 contacts",
+      "pins": {
+        "1": "MIC_PC",
+        "2": "GND_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Sound-card microphone input/return",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J103",
+      "kind": "connector",
+      "value": "UART TTL",
+      "pins": {
+        "1": "+5V_PC",
+        "2": "GND_PC",
+        "3": "DTR_N",
+        "4": "RTS_N"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Harness order +5V,GND,DTR#,RTS#; normal active-LOW 3.3V/5V TTL control; no FT_PROG inversion; remap each module header",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "MPN": "",
+      "manufacturer": "",
+      "datasheet": ""
+    },
+    {
+      "reference": "J104",
+      "kind": "connector",
+      "value": "3 contacts",
+      "pins": {
+        "1": "RADIO_MIC",
+        "2": "PTT_OUT",
+        "3": "GND_RADIO"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Radio MIC/PTT/return",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J105",
+      "kind": "connector",
+      "value": "2 contacts",
+      "pins": {
+        "1": "RADIO_SPK_P",
+        "2": "RADIO_SPK_N"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Floating radio speaker pair",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J106",
+      "kind": "connector",
+      "value": "PANEL LEDs",
+      "pins": {
+        "1": "GND_PC",
+        "2": "POWER_LED_A",
+        "3": "PTT_LED_A"
+      },
+      "block": "LEDS",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "External LEDs: pin1 common cathodes GND_PC; pin2 green anode; pin3 red anode. Rewire old common-anode harness.",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "MPN": "",
+      "manufacturer": "",
+      "datasheet": ""
+    },
+    {
+      "reference": "J107",
+      "kind": "connector",
+      "value": "CAT / PTT / OFF",
+      "pins": {
+        "1": "CAT_DPLUS_IN",
+        "2": "CAT_DPLUS_OUT",
+        "3": null,
+        "4": "PTT_DRV_COL",
+        "5": null,
+        "6": "HW_LED_FEED"
+      },
+      "block": "SELECTOR",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "CAT/PTT/OFF: CAT closes1-2; PTT closes4-6 high-side optical/red feed;3/5 NC; actual switch body mapping required",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "intentional_unconnected": {
+        "3": "Isolated spare pad, empty cable cavity",
+        "5": "Isolated spare pad, empty cable cavity"
+      },
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "MPN": "",
+      "manufacturer": "",
+      "datasheet": ""
+    },
+    {
+      "reference": "J110",
+      "kind": "connector",
+      "value": "5 contacts",
+      "pins": {
+        "1": "CAT_VBUS",
+        "2": "CAT_DMINUS",
+        "3": "CAT_DPLUS_IN",
+        "4": "GND_PC",
+        "5": "CAT_SHIELD"
+      },
+      "block": "CAT",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "CAT IN from internal hub",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "optional_pins": [
+        "5"
+      ],
+      "shield_policy": "Optional separate shield continuity; no automatic bond to GND_PC or GND_RADIO; leave cavity empty if unavailable",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J111",
+      "kind": "connector",
+      "value": "5 contacts",
+      "pins": {
+        "1": "CAT_VBUS",
+        "2": "CAT_DMINUS",
+        "3": "CAT_DPLUS_OUT",
+        "4": "GND_PC",
+        "5": "CAT_SHIELD"
+      },
+      "block": "CAT",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "CAT OUT to rear panel USB-A female",
+      "family": "XH-style2.50mm",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "optional_pins": [
+        "5"
+      ],
+      "shield_policy": "Optional separate shield continuity; no automatic bond to GND_PC or GND_RADIO; leave cavity empty if unavailable",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
+    },
+    {
+      "reference": "J112",
+      "kind": "connector",
+      "value": "2 contacts",
+      "pins": {
+        "1": "BAT_RADIO",
+        "2": "GND_RADIO"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "role": "Independent protected1S battery",
+      "family": "JST XH / dimensionally matching XH-style",
+      "mounting": "Male straight through-hole with matching detachable female plug",
+      "physical_mating_qualified": false,
+      "pin_assignment_basis": "Project BAT+/BAT- functional convention, not identification of actual pack cavity polarity",
+      "pitch_mm": 2.5,
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "MPN": "B2B-XH-A",
+      "manufacturer": "JST",
+      "datasheet": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "mating_housing": "XHP-2",
+      "physical_polarity_verified": false,
+      "harness_requirement": "Fit a matching two-pin XH female-contact housing if supplied battery plug differs. Verify complete cable polarity by measurement before connecting. Preserve pack protection and strain relief. No claim of factory-plug compatibility.",
+      "footprint_evidence": "hardware/checks/battery_connector_footprint.json"
+    },
+    {
+      "reference": "R1",
+      "kind": "resistor",
+      "value": "1000 ohm",
+      "pins": {
+        "1": "TX_L_AC",
+        "2": "TX_MONO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 1000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Left-channel mixing",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-071KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R2",
+      "kind": "resistor",
+      "value": "1000 ohm",
+      "pins": {
+        "1": "TX_R_AC",
+        "2": "TX_MONO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 1000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Right-channel mixing",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-071KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R3",
+      "kind": "resistor",
+      "value": "100 ohm",
+      "pins": {
+        "1": "TX_ISO_RAW",
+        "2": "TX_MIC_AC"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 100.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "TX series RF isolation",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07100RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R101",
+      "kind": "resistor",
+      "value": "680 ohm",
+      "pins": {
+        "1": "TX_ISO_RAW",
+        "2": "GND_RADIO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 680.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "TX transformer secondary termination",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07680RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R4",
+      "kind": "resistor",
+      "value": "1000 ohm",
+      "pins": {
+        "1": "RX_NORMAL_P",
+        "2": "RX_PAD_P"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 1000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "NORMAL positive-lead pad",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-071KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R15",
+      "kind": "resistor",
+      "value": "1000 ohm",
+      "pins": {
+        "1": "RX_NORMAL_N",
+        "2": "RX_PAD_N"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 1000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "NORMAL negative-lead pad",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-071KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R9",
+      "kind": "resistor",
+      "value": "4700 ohm",
+      "pins": {
+        "1": "RX_STRONG_P",
+        "2": "RX_PAD_P"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 4700.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "STRONG positive-lead pad",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-074K7L",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R16",
+      "kind": "resistor",
+      "value": "4700 ohm",
+      "pins": {
+        "1": "RX_STRONG_N",
+        "2": "RX_PAD_N"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 4700.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "STRONG negative-lead pad",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-074K7L",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R5",
+      "kind": "resistor",
+      "value": "680 ohm",
+      "pins": {
+        "1": "RX_SECONDARY",
+        "2": "GND_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 680.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "RX transformer secondary termination",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07680RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R6",
+      "kind": "resistor",
+      "value": "100 ohm",
+      "pins": {
+        "1": "RX_WIPER",
+        "2": "RX_MIC_AC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 100.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "RX output series RF isolation",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07100RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R144",
+      "kind": "resistor",
+      "value": "2200 ohm",
+      "pins": {
+        "1": "RX_BIAS_LOAD",
+        "2": "GND_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 2200.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Optional sound-card MIC bias/detection load, enabled only by JP4",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-072K2L",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R_UART_SINK",
+      "kind": "resistor",
+      "value": "470R",
+      "pins": {
+        "1": "PTT_CMD_N",
+        "2": "PC_SENSE_E"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 470.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "UART sink-current limit at Q3 emitter; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07470RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07470RL"
+    },
+    {
+      "reference": "R_REF_BOTTOM",
+      "kind": "resistor",
+      "value": "1k8",
+      "pins": {
+        "1": "PC_REF",
+        "2": "GND_PC"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 1800.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "PC reference divider bottom; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-071K8L",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071K8L"
+    },
+    {
+      "reference": "R_LED",
+      "kind": "resistor",
+      "value": "270R",
+      "pins": {
+        "1": "HW_LED_FEED",
+        "2": "OPTO_A"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 270.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "4N35 LED current limit; supplied by mode-gated high-side driver; 1206 0.25W 1%",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-07270RL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL"
+    },
+    {
+      "reference": "R_POWER_LED",
+      "kind": "resistor",
+      "value": "10k",
+      "pins": {
+        "1": "+5V_PC",
+        "2": "POWER_LED_A"
+      },
+      "block": "LEDS",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 10000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Subtle green POWER LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-0710KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL"
+    },
+    {
+      "reference": "R_PTT_LED",
+      "kind": "resistor",
+      "value": "10k",
+      "pins": {
+        "1": "HW_LED_FEED",
+        "2": "PTT_LED_A"
+      },
+      "block": "LEDS",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 10000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Subtle red PTT LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-0710KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL"
+    },
+    {
+      "reference": "R_RADIO_BASE",
+      "kind": "resistor",
+      "value": "2200 ohm",
+      "pins": {
+        "1": "OPTO_E",
+        "2": "RADIO_BASE"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 2200.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Radio NPN base current limit",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-072K2L",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "R_RADIO_BE",
+      "kind": "resistor",
+      "value": "10000 ohm",
+      "pins": {
+        "1": "RADIO_BASE",
+        "2": "GND_RADIO"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "ohm": 10000.0,
+      "power_W": 0.25,
+      "tolerance_percent_max": 1,
+      "construction": "1206 SMD thick-film",
+      "role": "Radio NPN base-emitter pull-down",
+      "manufacturer": "YAGEO",
+      "MPN": "RC1206FR-0710KL",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json"
+    },
+    {
+      "reference": "C101",
+      "kind": "capacitor",
+      "value": "2.2e-06 F",
+      "pins": {
+        "1": "TX_L_IN",
+        "2": "TX_L_AC"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 2.2e-06,
+      "construction": "Non-polar polyester film; through-hole",
+      "voltage_rating_V_min": 400,
+      "rating_note": "User-confirmed RoboComp RC-3216 2.2uF400V5% non-polar polyester film THT. Supplier pitch20mm/body22x7x12mm; assigned project-local footprint with2.4mm round pads/1.2mm holes and24x9mm courtyard. Holes/courtyard are engineering allowances; lead diameter, tolerance and actual fit unverified. Supersedes Robu item.",
+      "supplier": "RoboComp",
+      "supplier_url": "https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/",
+      "selected_voltage_rating_V": 400,
+      "selection_date": "2026-11-30",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "physical_fit_qualified": false,
+      "lead_pitch_mm": 20,
+      "dimensions_verified": false,
+      "supplier_item": "RC-3216",
+      "footprint_evidence": "hardware/checks/film_capacitor_footprints.json",
+      "body_size_LWH_mm": [
+        22,
+        7,
+        12
+      ],
+      "tolerance_percent": 5,
+      "supplier_dimensions_confirmed": true
+    },
+    {
+      "reference": "C102",
+      "kind": "capacitor",
+      "value": "2.2e-06 F",
+      "pins": {
+        "1": "TX_R_IN",
+        "2": "TX_R_AC"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 2.2e-06,
+      "construction": "Non-polar polyester film; through-hole",
+      "voltage_rating_V_min": 400,
+      "rating_note": "User-confirmed RoboComp RC-3216 2.2uF400V5% non-polar polyester film THT. Supplier pitch20mm/body22x7x12mm; assigned project-local footprint with2.4mm round pads/1.2mm holes and24x9mm courtyard. Holes/courtyard are engineering allowances; lead diameter, tolerance and actual fit unverified. Supersedes Robu item.",
+      "supplier": "RoboComp",
+      "supplier_url": "https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/",
+      "selected_voltage_rating_V": 400,
+      "selection_date": "2026-11-30",
+      "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+      "physical_fit_qualified": false,
+      "lead_pitch_mm": 20,
+      "dimensions_verified": false,
+      "supplier_item": "RC-3216",
+      "footprint_evidence": "hardware/checks/film_capacitor_footprints.json",
+      "body_size_LWH_mm": [
+        22,
+        7,
+        12
+      ],
+      "tolerance_percent": 5,
+      "supplier_dimensions_confirmed": true
+    },
+    {
+      "reference": "C1",
+      "kind": "capacitor",
+      "value": "1e-05 F",
+      "pins": {
+        "1": "TX_MIC_AC",
+        "2": "RADIO_MIC"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-05,
+      "construction": "Bipolar/non-polar electrolytic; through-hole",
+      "voltage_rating_V_min": 25,
+      "rating_note": "Selected minimum rating",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "manufacturer": "Nichicon",
+      "MPN": "UES1H100MPM",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 20,
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/bipolar_capacitor_footprints.json"
+    },
+    {
+      "reference": "C103",
+      "kind": "capacitor",
+      "value": "1e-05 F",
+      "pins": {
+        "1": "RX_PAD_P",
+        "2": "RX_TPRI_P"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-05,
+      "construction": "Bipolar/non-polar electrolytic; through-hole",
+      "voltage_rating_V_min": 25,
+      "rating_note": "Selected minimum rating",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "manufacturer": "Nichicon",
+      "MPN": "UES1H100MPM",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 20,
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/bipolar_capacitor_footprints.json"
+    },
+    {
+      "reference": "C2",
+      "kind": "capacitor",
+      "value": "1e-05 F",
+      "pins": {
+        "1": "RX_MIC_AC",
+        "2": "MIC_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-05,
+      "construction": "Bipolar/non-polar electrolytic; through-hole",
+      "voltage_rating_V_min": 25,
+      "rating_note": "Selected minimum rating",
+      "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+      "manufacturer": "Nichicon",
+      "MPN": "UES1H100MPM",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 20,
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/bipolar_capacitor_footprints.json"
+    },
+    {
+      "reference": "C3",
+      "kind": "capacitor",
+      "value": "1e-09 F",
+      "pins": {
+        "1": "RADIO_MIC",
+        "2": "GND_RADIO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-09,
+      "construction": "1206 SMD C0G/NP0 ceramic, non-polar",
+      "voltage_rating_V_min": 50,
+      "rating_note": "Selected minimum rating",
+      "manufacturer": "YAGEO",
+      "MPN": "CC1206JRNPO9BN102",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 5
+    },
+    {
+      "reference": "C4",
+      "kind": "capacitor",
+      "value": "1e-09 F",
+      "pins": {
+        "1": "MIC_PC",
+        "2": "GND_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-09,
+      "construction": "1206 SMD C0G/NP0 ceramic, non-polar",
+      "voltage_rating_V_min": 50,
+      "rating_note": "Selected minimum rating",
+      "manufacturer": "YAGEO",
+      "MPN": "CC1206JRNPO9BN102",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 5
+    },
+    {
+      "reference": "C_RADIO",
+      "kind": "capacitor",
+      "value": "1e-07 F",
+      "pins": {
+        "1": "BAT_RADIO",
+        "2": "GND_RADIO"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "capacitance_F": 1e-07,
+      "construction": "1206 SMD X7R ceramic, non-polar",
+      "voltage_rating_V_min": 16,
+      "rating_note": "Selected minimum rating",
+      "manufacturer": "YAGEO",
+      "MPN": "CC1206KRX7R9BB104",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "physical_fit_qualified": false,
+      "footprint_evidence": "hardware/checks/smd_passive_selection.json",
+      "voltage_rating_V": 50,
+      "tolerance_percent": 10
+    },
+    {
+      "reference": "RV1",
+      "kind": "potentiometer",
+      "value": "10k linear",
+      "pins": {
+        "1": "GND_PC",
+        "2": "TX_DRIVE",
+        "3": "TX_MONO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "Default onboard preset; omit if panel pot via J1 is used",
+      "ohm": 10000,
+      "pin_basis": "Functional LOW/WIPER/HIGH numbering; actual body pins/clockwise sense pending",
+      "selected_supplier_SKU": "Quartz CMP-QC0202",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "physical_fit_qualified": false,
+      "clockwise_sense_qualified": false
+    },
+    {
+      "reference": "RV2",
+      "kind": "potentiometer",
+      "value": "10k linear",
+      "pins": {
+        "1": "GND_PC",
+        "2": "RX_WIPER",
+        "3": "RX_SECONDARY"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "Default onboard preset; omit if panel pot via J2 is used",
+      "ohm": 10000,
+      "pin_basis": "Functional LOW/WIPER/HIGH numbering; actual body pins/clockwise sense pending",
+      "selected_supplier_SKU": "Quartz CMP-QC0202",
+      "footprint": "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical",
+      "physical_fit_qualified": false,
+      "clockwise_sense_qualified": false
+    },
+    {
+      "reference": "T1",
+      "kind": "transformer",
+      "value": "Bourns LM-NP-1001-B1L,1:1",
+      "pins": {
+        "1": "TX_DRIVE",
+        "4": "GND_PC",
+        "5": "TX_ISO_RAW",
+        "8": "GND_RADIO"
+      },
+      "block": "TX",
+      "location": "PCB",
+      "assembly": "fit",
+      "mpn": "LM-NP-1001-B1L",
+      "windings": [
+        [
+          "1",
+          "4"
+        ],
+        [
+          "5",
+          "8"
+        ]
+      ],
+      "pin_basis": "Accepted project numbering; manufacturer bottom-view drawing must be matched to final footprint",
+      "source": "https://www.bourns.com/pdfs/LMNPLP.pdf",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "manufacturer": "Bourns",
+      "physical_fit_qualified": false
+    },
+    {
+      "reference": "T2",
+      "kind": "transformer",
+      "value": "Bourns LM-NP-1001-B1L,1:1",
+      "pins": {
+        "1": "RX_TPRI_P",
+        "4": "RX_PAD_N",
+        "5": "RX_SECONDARY",
+        "8": "GND_PC"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "fit",
+      "mpn": "LM-NP-1001-B1L",
+      "windings": [
+        [
+          "1",
+          "4"
+        ],
+        [
+          "5",
+          "8"
+        ]
+      ],
+      "pin_basis": "Radio floating input uses1-4; PC output uses5-8; final footprint mapping pending",
+      "source": "https://www.bourns.com/pdfs/LMNPLP.pdf",
+      "footprint": "DigiBox:Transformer_Bourns_LM-NP-1001-B1L",
+      "manufacturer": "Bourns",
+      "physical_fit_qualified": false
+    },
+    {
+      "reference": "Q_PC",
+      "kind": "transistor",
+      "value": "BC557B",
+      "pins": {
+        "1": "PTT_DRV_COL",
+        "2": "PC_PNP_BASE",
+        "3": "+5V_PC"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "mpn": "BC557B",
+      "pin_functions": {
+        "1": "C",
+        "2": "B",
+        "3": "E"
+      },
+      "pin_basis": "onsemi BC557B reference only; actual purchased maker must match",
+      "source": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf",
+      "manufacturer": "onsemi",
+      "MPN": "BC557B",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf",
+      "role": "Active-LOW PTT high-side optical/red driver; driven by common-base BC547B Q3; no UART inversion required",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "physical_fit_qualified": false
+    },
+    {
+      "reference": "U_OPTO",
+      "kind": "optocoupler",
+      "value": "4N35 (Everlight)",
+      "pins": {
+        "1": "OPTO_A",
+        "2": "GND_PC",
+        "3": null,
+        "4": "OPTO_E",
+        "5": "BAT_RADIO",
+        "6": null
+      },
+      "block": "PTT_ISOLATION",
+      "location": "PCB",
+      "assembly": "fit",
+      "mpn": "4N35",
+      "pin_functions": {
+        "1": "A",
+        "2": "K",
+        "3": "NC",
+        "4": "E",
+        "5": "C",
+        "6": "B"
+      },
+      "intentional_unconnected": {
+        "3": "Manufacturer NC",
+        "6": "Accessible detector base intentionally left open"
+      },
+      "source": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf",
+      "footprint": "Package_DIP:DIP-6_W7.62mm",
+      "manufacturer": "Everlight",
+      "manufacturer_package_checked": true,
+      "physical_fit_qualified": false,
+      "MPN": "4N35",
+      "datasheet": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf",
+      "role": "; ; "
+    },
+    {
+      "reference": "Q_RAD",
+      "kind": "transistor",
+      "value": "2N2222A family; reference onsemiP2N2222AG NPN",
+      "pins": {
+        "1": "PTT_OUT",
+        "2": "RADIO_BASE",
+        "3": "GND_RADIO"
+      },
+      "block": "RADIO",
+      "location": "PCB",
+      "assembly": "fit",
+      "mpn": "P2N2222AG",
+      "pin_functions": {
+        "1": "C",
+        "2": "B",
+        "3": "E"
+      },
+      "pin_basis": "Exact onsemi reference; generic2N2222A/PN2222A lead orders must be checked",
+      "source": "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf",
+      "mounting": "C-B-E-labelled socket provision; physical socket/footprint pending",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "manufacturer": "onsemi",
+      "physical_fit_qualified": false
+    },
+    {
+      "reference": "JP1",
+      "kind": "jumper",
+      "value": "2x3 pins,2.54mm",
+      "pins": {
+        "1": "RADIO_SPK_P",
+        "2": "RX_PAD_P",
+        "3": "RADIO_SPK_P",
+        "4": "RX_NORMAL_P",
+        "5": "RADIO_SPK_P",
+        "6": "RX_STRONG_P"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "One shunt;3-4 NORMAL default",
+      "pin_basis": "Explicit logical board wiring assigned in this consolidation, retaining accepted range pairs; physical footprint pending",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
+    },
+    {
+      "reference": "JP2",
+      "kind": "jumper",
+      "value": "2x3 pins,2.54mm",
+      "pins": {
+        "1": "RADIO_SPK_N",
+        "2": "RX_PAD_N",
+        "3": "RADIO_SPK_N",
+        "4": "RX_NORMAL_N",
+        "5": "RADIO_SPK_N",
+        "6": "RX_STRONG_N"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "One shunt;3-4 NORMAL default; match JP1",
+      "pin_basis": "Explicit logical board wiring assigned in this consolidation, retaining accepted range pairs; physical footprint pending",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
+    },
+    {
+      "reference": "JP3",
+      "kind": "jumper",
+      "value": "DTR 1-2 / RTS 2-3",
+      "pins": {
+        "1": "DTR_N",
+        "2": "PTT_CMD_N",
+        "3": "RTS_N"
+      },
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "One shunt;1-2 DTR default,2-3 RTS; never both",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "MPN": "",
+      "manufacturer": "",
+      "datasheet": "",
+      "role": "; ; "
+    },
+    {
+      "reference": "JP4",
+      "kind": "jumper",
+      "value": "1x2 pins,2.54mm",
+      "pins": {
+        "1": "MIC_PC",
+        "2": "RX_BIAS_LOAD"
+      },
+      "block": "RX",
+      "location": "PCB",
+      "assembly": "Normally OPEN; close only for a module requiring2.2k bias/detection load",
+      "pin_basis": "Explicit logical implementation of retained optional branch; resistor side is pin2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+    },
+    {
+      "reference": "Q3",
+      "kind": "transistor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "PC_SENSE_COL",
+        "2": "PC_REF",
+        "3": "PC_SENSE_E"
+      },
+      "value": "BC547B",
+      "MPN": "BC547B",
+      "manufacturer": "onsemi",
+      "footprint": "DigiBox:TO-92_Inline_Wide_HandSolder",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/bc546-d.pdf",
+      "role": "Common-base active-LOW TTL input; emitter to selected DTR/RTS through R110; base referenced by R117/R111; idle HIGH keeps Q3 off",
+      "pin_functions": {
+        "1": "C",
+        "2": "B",
+        "3": "E"
+      }
+    },
+    {
+      "reference": "R117",
+      "kind": "resistor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "+5V_PC",
+        "2": "PC_REF"
+      },
+      "value": "2k7",
+      "MPN": "RC1206FR-072K7L",
+      "manufacturer": "YAGEO",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K7L",
+      "role": "PC reference divider top; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "ohm": 2700.0
+    },
+    {
+      "reference": "R118",
+      "kind": "resistor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "+5V_PC",
+        "2": "PC_PNP_BASE"
+      },
+      "value": "10k",
+      "MPN": "RC1206FR-0710KL",
+      "manufacturer": "YAGEO",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL",
+      "role": "BC557B base-emitter OFF bias; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "ohm": 10000.0
+    },
+    {
+      "reference": "R119",
+      "kind": "resistor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "PC_SENSE_COL",
+        "2": "PC_PNP_BASE"
+      },
+      "value": "4k7",
+      "MPN": "RC1206FR-074K7L",
+      "manufacturer": "YAGEO",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L",
+      "role": "BC557B base drive current limit; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "ohm": 4700.0
+    },
+    {
+      "reference": "R120",
+      "kind": "resistor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "PTT_CMD_N",
+        "2": "PC_REF"
+      },
+      "value": "100k",
+      "MPN": "RC1206FR-07100KL",
+      "manufacturer": "YAGEO",
+      "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100KL",
+      "role": "Open-command OFF bias to PC_REF; no direct 5V pull-up on UART; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked",
+      "ohm": 100000.0
+    },
+    {
+      "reference": "C111",
+      "kind": "capacitor",
+      "block": "PTT_PC",
+      "location": "PCB",
+      "assembly": "fit",
+      "pins": {
+        "1": "PC_REF",
+        "2": "GND_PC"
+      },
+      "value": "100n",
+      "MPN": "CC1206KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104",
+      "role": "PC reference decoupling; 100nF X7R 50V 10%; 1206 SMD hand-solder",
+      "capacitance_F": 1e-07,
+      "construction": "1206 SMD X7R",
+      "voltage_rating_V_min": 50
+    }
+  ],
+  "external_boundaries": [
+    {
+      "reference": "LED_POWER",
+      "value": "Plain5mm two-lead diffused green panel LED",
+      "pins": {
+        "A": "POWER_LED_A",
+        "K": "GND_PC"
+      },
+      "source_connector": "J106",
+      "MPN_selected": false
+    },
+    {
+      "reference": "LED_PTT",
+      "value": "Plain two-lead diffused red panel LED",
+      "pins": {
+        "A": "PTT_LED_A",
+        "K": "GND_PC"
+      },
+      "source_connector": "J106",
+      "MPN_selected": false
+    },
+    {
+      "reference": "PANEL_TX_POT",
+      "value": "10k linear,QuartzCMP-QC0753 alternative",
+      "pins": {
+        "LOW": "GND_PC",
+        "WIPER": "TX_DRIVE",
+        "HIGH": "TX_MONO"
+      },
+      "source_connector": "J1",
+      "assembly": "Use only with RV1 omitted"
+    },
+    {
+      "reference": "PANEL_RX_POT",
+      "value": "10k linear,QuartzCMP-QC0753 alternative",
+      "pins": {
+        "LOW": "GND_PC",
+        "WIPER": "RX_WIPER",
+        "HIGH": "RX_SECONDARY"
+      },
+      "source_connector": "J2",
+      "assembly": "Use only with RV2 omitted"
+    },
+    {
+      "reference": "SW1",
+      "value": "RobocrazeTIFEC0369 six-terminal DPDT; user-confirmedON-ON-OFF",
+      "functional_terminals": {
+        "A_COM": "CAT_DPLUS_IN",
+        "A_CAT": "CAT_DPLUS_OUT",
+        "A_PTT": null,
+        "B_COM": "PTT_DRV_COL",
+        "B_CAT": null,
+        "B_PTT": "HW_LED_FEED"
+      },
+      "physical_terminal_map": null,
+      "source_connector": "J107"
+    },
+    {
+      "reference": "BATTERY",
+      "value": "Protected prewired1S18650,3.7V nominal,3.2-4.2V target",
+      "pins": {
+        "+": "BAT_RADIO",
+        "-": "GND_RADIO"
+      },
+      "source_connector": "J112",
+      "charging": "Unplug both leads from PCB; external compatible1S charger only",
+      "actual_pack_and_connector_qualified": false
+    },
+    {
+      "reference": "PTT_UART",
+      "value": "External normal active-LOW 3.3V/5V TTL UART module; FT232RL reference",
+      "source_connector": "J103",
+      "role": "J103 +5V/GND/DTR#/RTS#; JP3 selects one line. No inversion or high-drive programming required by PCB. Exposed pins and loaded/startup levels must be qualified.",
+      "qualified": false
+    },
+    {
+      "reference": "USB_HUB",
+      "value": "External USB2.0 hub with proposed USB-C upstream",
+      "role": "Separate soundcard,PTT_UART,CAT branches; exact hub input/power handling unqualified"
+    },
+    {
+      "reference": "SOUND_CARD",
+      "value": "External ground-referenced USB soundcard",
+      "source_connectors": [
+        "J101",
+        "J102"
+      ],
+      "exact_module_checks_deferred": true
+    },
+    {
+      "reference": "CAT_RADUINO",
+      "value": "Existing radio/Raduino USB connection",
+      "source_connectors": [
+        "J110",
+        "J111"
+      ],
+      "role": "HubCATUSB-A male cable -> J110 -> D+selector -> J111 -> rearUSB-Afemale -> normalradioUSBcable",
+      "internal_radio_modifications": false
+    }
+  ],
+  "nets": {
+    "GND_PC": {
+      "domain": "PC",
+      "members": [
+        "J1.1",
+        "J2.1",
+        "J101.3",
+        "J102.2",
+        "J103.2",
+        "J106.1",
+        "J110.4",
+        "J111.4",
+        "R5.2",
+        "R144.2",
+        "R_REF_BOTTOM.2",
+        "C4.2",
+        "RV1.1",
+        "RV2.1",
+        "T1.4",
+        "T2.8",
+        "U_OPTO.2",
+        "C111.2"
+      ]
+    },
+    "TX_DRIVE": {
+      "domain": "PC",
+      "members": [
+        "J1.2",
+        "RV1.2",
+        "T1.1"
+      ]
+    },
+    "TX_MONO": {
+      "domain": "PC",
+      "members": [
+        "J1.3",
+        "R1.2",
+        "R2.2",
+        "RV1.3"
+      ]
+    },
+    "RX_WIPER": {
+      "domain": "PC",
+      "members": [
+        "J2.2",
+        "R6.1",
+        "RV2.2"
+      ]
+    },
+    "RX_SECONDARY": {
+      "domain": "PC",
+      "members": [
+        "J2.3",
+        "R5.1",
+        "RV2.3",
+        "T2.5"
+      ]
+    },
+    "TX_L_IN": {
+      "domain": "PC",
+      "members": [
+        "J101.1",
+        "C101.1"
+      ]
+    },
+    "TX_R_IN": {
+      "domain": "PC",
+      "members": [
+        "J101.2",
+        "C102.1"
+      ]
+    },
+    "MIC_PC": {
+      "domain": "PC",
+      "members": [
+        "J102.1",
+        "C2.2",
+        "C4.1",
+        "JP4.1"
+      ]
+    },
+    "+5V_PC": {
+      "domain": "PC",
+      "members": [
+        "J103.1",
+        "R_POWER_LED.1",
+        "Q_PC.3",
+        "R117.1",
+        "R118.1"
+      ]
+    },
+    "DTR_N": {
+      "domain": "PC",
+      "members": [
+        "J103.3",
+        "JP3.1"
+      ]
+    },
+    "RTS_N": {
+      "domain": "PC",
+      "members": [
+        "J103.4",
+        "JP3.3"
+      ]
+    },
+    "RADIO_MIC": {
+      "domain": "RADIO",
+      "members": [
+        "J104.1",
+        "C1.2",
+        "C3.1"
+      ]
+    },
+    "PTT_OUT": {
+      "domain": "RADIO",
+      "members": [
+        "J104.2",
+        "Q_RAD.1"
+      ]
+    },
+    "GND_RADIO": {
+      "domain": "RADIO",
+      "members": [
+        "J104.3",
+        "J112.2",
+        "R101.2",
+        "R_RADIO_BE.2",
+        "C3.2",
+        "C_RADIO.2",
+        "T1.8",
+        "Q_RAD.3"
+      ]
+    },
+    "RADIO_SPK_P": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "J105.1",
+        "JP1.1",
+        "JP1.3",
+        "JP1.5"
+      ]
+    },
+    "RADIO_SPK_N": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "J105.2",
+        "JP2.1",
+        "JP2.3",
+        "JP2.5"
+      ]
+    },
+    "POWER_LED_A": {
+      "domain": "PC",
+      "members": [
+        "J106.2",
+        "R_POWER_LED.2"
+      ]
+    },
+    "PTT_LED_A": {
+      "domain": "PC",
+      "members": [
+        "J106.3",
+        "R_PTT_LED.2"
+      ]
+    },
+    "CAT_DPLUS_IN": {
+      "domain": "PC",
+      "members": [
+        "J107.1",
+        "J110.3"
+      ]
+    },
+    "CAT_DPLUS_OUT": {
+      "domain": "PC",
+      "members": [
+        "J107.2",
+        "J111.3"
+      ]
+    },
+    "PTT_DRV_COL": {
+      "domain": "PC",
+      "members": [
+        "J107.4",
+        "Q_PC.1"
+      ]
+    },
+    "HW_LED_FEED": {
+      "domain": "PC",
+      "members": [
+        "J107.6",
+        "R_LED.1",
+        "R_PTT_LED.1"
+      ]
+    },
+    "CAT_VBUS": {
+      "domain": "PC",
+      "members": [
+        "J110.1",
+        "J111.1"
+      ]
+    },
+    "CAT_DMINUS": {
+      "domain": "PC",
+      "members": [
+        "J110.2",
+        "J111.2"
+      ]
+    },
+    "CAT_SHIELD": {
+      "domain": "PC",
+      "members": [
+        "J110.5",
+        "J111.5"
+      ]
+    },
+    "BAT_RADIO": {
+      "domain": "RADIO",
+      "members": [
+        "J112.1",
+        "C_RADIO.1",
+        "U_OPTO.5"
+      ]
+    },
+    "TX_L_AC": {
+      "domain": "PC",
+      "members": [
+        "R1.1",
+        "C101.2"
+      ]
+    },
+    "TX_R_AC": {
+      "domain": "PC",
+      "members": [
+        "R2.1",
+        "C102.2"
+      ]
+    },
+    "TX_ISO_RAW": {
+      "domain": "RADIO",
+      "members": [
+        "R3.1",
+        "R101.1",
+        "T1.5"
+      ]
+    },
+    "TX_MIC_AC": {
+      "domain": "RADIO",
+      "members": [
+        "R3.2",
+        "C1.1"
+      ]
+    },
+    "RX_NORMAL_P": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R4.1",
+        "JP1.4"
+      ]
+    },
+    "RX_PAD_P": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R4.2",
+        "R9.2",
+        "C103.1",
+        "JP1.2"
+      ]
+    },
+    "RX_NORMAL_N": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R15.1",
+        "JP2.4"
+      ]
+    },
+    "RX_PAD_N": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R15.2",
+        "R16.2",
+        "T2.4",
+        "JP2.2"
+      ]
+    },
+    "RX_STRONG_P": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R9.1",
+        "JP1.6"
+      ]
+    },
+    "RX_STRONG_N": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "R16.1",
+        "JP2.6"
+      ]
+    },
+    "RX_MIC_AC": {
+      "domain": "PC",
+      "members": [
+        "R6.2",
+        "C2.1"
+      ]
+    },
+    "RX_BIAS_LOAD": {
+      "domain": "PC",
+      "members": [
+        "R144.1",
+        "JP4.2"
+      ]
+    },
+    "PTT_CMD_N": {
+      "domain": "PC",
+      "members": [
+        "R_UART_SINK.1",
+        "JP3.2",
+        "R120.1"
+      ]
+    },
+    "PC_SENSE_E": {
+      "domain": "PC",
+      "members": [
+        "R_UART_SINK.2",
+        "Q3.3"
+      ]
+    },
+    "PC_REF": {
+      "domain": "PC",
+      "members": [
+        "R_REF_BOTTOM.1",
+        "Q3.2",
+        "R117.2",
+        "R120.2",
+        "C111.1"
+      ]
+    },
+    "OPTO_A": {
+      "domain": "PC",
+      "members": [
+        "R_LED.2",
+        "U_OPTO.1"
+      ]
+    },
+    "OPTO_E": {
+      "domain": "RADIO",
+      "members": [
+        "R_RADIO_BASE.1",
+        "U_OPTO.4"
+      ]
+    },
+    "RADIO_BASE": {
+      "domain": "RADIO",
+      "members": [
+        "R_RADIO_BASE.2",
+        "R_RADIO_BE.1",
+        "Q_RAD.2"
+      ]
+    },
+    "RX_TPRI_P": {
+      "domain": "RX_FLOATING",
+      "members": [
+        "C103.2",
+        "T2.1"
+      ]
+    },
+    "PC_PNP_BASE": {
+      "domain": "PC",
+      "members": [
+        "Q_PC.2",
+        "R118.2",
+        "R119.2"
+      ]
+    },
+    "PC_SENSE_COL": {
+      "domain": "PC",
+      "members": [
+        "Q3.1",
+        "R119.1"
+      ]
+    }
+  },
+  "default_setup": {
+    "JP1": "3-4",
+    "JP2": "3-4",
+    "JP3": "1-2",
+    "JP4": "OPEN",
+    "RV1": "FIT,onboard",
+    "RV2": "FIT,onboard"
+  },
+  "selector_closures": {
+    "CAT": [
+      [
+        "J107.1",
+        "J107.2"
+      ]
+    ],
+    "PTT": [
+      [
+        "J107.4",
+        "J107.6"
+      ]
+    ],
+    "OFF": []
+  },
+  "selector_order": [
+    "CAT",
+    "PTT",
+    "OFF"
+  ],
+  "assembly_rules": [
+    "Exactly one TX pot:RV1 or panelpotviaJ1",
+    "Exactly one RX pot:RV2 or panelpotviaJ2",
+    "Exactly one shunt on each JP1/JP2;selectsame range",
+    "Exactly one JP3shunt;never tieDTRandRTS",
+    "JP4normallyopen",
+    "J107.3/.5isolated pads,emptycavities",
+    "NoPC/radio grounds joined onPCB;directCATisaconductiveexternalexception",
+    "CAT_VBUS neverparalleled with+5V_PC",
+    "Batterypositive neverdirectlytoPTT_OUT",
+    "Batteryunpluggedforcharging",
+    "No Q1 bypass or JP5/JP6 links in this revision",
+    "Normal active-LOW UART: no DTR/RTS inversion. Qualify LOW<=0.6V/HIGH>=2.2V and startup before radio connection.",
+    "J106 common cathodes:1GND,2greenA,3redA; rewire any former common-anode harness."
+  ],
+  "new_logical_assignments": [
+    "J112.1BAT+/.2BAT- projectconvention,physicalpackpolarityunverified",
+    "JP1/JP2completeinternalpinconnectionsforretainedrangefunctions",
+    "JP4.1MIC_PC/.2R144loadbranch",
+    "Internal net names and functional component/wire-link aliases"
+  ],
+  "excluded_from_main_PCB": [
+    "USB hub circuitry",
+    "USB-UART IC and USB connector",
+    "USBsoundcard circuitry",
+    "Raduino/CATUSBbridge",
+    "PanelLEDs andslide switch bodies",
+    "Front-panelpots whenonboardpresetsused",
+    "Batterycellandcharger"
+  ],
+  "retired": [
+    "J108",
+    "J109",
+    "regulatedradio5Vinput",
+    "MCP100",
+    "DCR010505P",
+    "HCTlogic",
+    "FSUSB42",
+    "ExtraPCpermission/LEDtransistors",
+    "CATLED",
+    "GreenidleLED",
+    "Additionalmode switches",
+    "Onboardcharger",
+    "JP5 / LK_OPTO_GND",
+    "JP6 / LK_OPTO_CMD",
+    "Direct UART optical-drive bypass experiment",
+    "Inverted single-BC547B PC driver"
+  ],
+  "counts": {
+    "connector": 12,
+    "resistor": 22,
+    "capacitor": 9,
+    "potentiometer": 2,
+    "transformer": 2,
+    "transistor": 3,
+    "optocoupler": 1,
+    "jumper": 4
+  },
+  "FT232RL_configuration": {
+    "Invert_DTR": false,
+    "Invert_RTS": false,
+    "High_Current_IOs_required": false,
+    "idle": "HIGH",
+    "asserted": "LOW",
+    "programmed_or_readback_verified": false,
+    "Pull_down_IO_USB_suspend_required": false,
+    "note": "Restore default polarity if module previously inverted. A forced LOW in reset/suspend/COM-open is a transmit command, not guaranteed OFF."
+  },
+  "active_low_input": {
+    "date": "2026-12-01",
+    "supply_range_V": [
+      4.35,
+      5.25
+    ],
+    "LOW_ON_max_V": 0.6,
+    "HIGH_OFF_min_V": 2.2,
+    "supported_nominal_UART_VCCIO_V": [
+      3.3,
+      5
+    ],
+    "intermediate_band": "undefined",
+    "disconnected_command": "OFF via R120 to PC_REF",
+    "thresholds_status": "design acceptance bands; generic-model sensitivity and conservative loading calculation; hardware not qualified",
+    "reference_nominal_V": 2.0,
+    "Q3": "BC547B common-base input",
+    "Q1": "BC557B PNP high-side optical/red driver",
+    "radio_output_unchanged": true,
+    "UART_assertion_at_startup_can_key": true
+  }
+}

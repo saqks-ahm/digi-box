@@ -1,0 +1,3009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>\\wsl.localhost\Ubuntu\home\devmode\projects\digi-box\hardware\digi_box.kicad_sch</source>
+    <date>2026-12-01T08:05:23</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>VU3HZW Digi Interface v1.0 - MAIN PCB</title>
+        <company>VU3HZW</company>
+        <rev>v1.0</rev>
+        <date>2026-12-01</date>
+        <source>digi_box.kicad_sch</source>
+        <comment number="1" value="Single sheet / IEC / fully wired signal paths"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C1</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C1" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C1"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>794dcd30-0ac5-56dd-a988-eeb997ca43bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C2</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C2" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C2"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08b33536-b425-5b24-adfb-669bad07b86c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1n C0G</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102</datasheet>
+      <fields>
+        <field name="MPN">CC1206JRNPO9BN102</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1e-09 F</field>
+        <field name="BOM Comments">1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">C3</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C3" description=""/>
+      <property name="MPN" value="CC1206JRNPO9BN102"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1e-09 F"/>
+      <property name="BOM Comments" value="1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="C3"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d155c2b-5e61-50e0-8c62-01e1d1d6912b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1n C0G</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102</datasheet>
+      <fields>
+        <field name="MPN">CC1206JRNPO9BN102</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1e-09 F</field>
+        <field name="BOM Comments">1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">C4</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/CC1206JRNPO9BN102</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C4" description=""/>
+      <property name="MPN" value="CC1206JRNPO9BN102"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1e-09 F"/>
+      <property name="BOM Comments" value="1nF C0G/NP0 ceramic, non-polar; 1206 SMD; 50V; +/-5%; RF bypass; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="C4"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7888c001-86c5-5476-b636-749ef6338f83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C101">
+      <value>2u2 film</value>
+      <footprint>DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2.2e-06 F</field>
+        <field name="BOM Comments">User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity2 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection.</field>
+        <field name="Design Record Alias">C101</field>
+        <field name="Footprint Status">Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified</field>
+        <field name="Voltage Rating">400 V</field>
+        <field name="Supplier URL">https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/</field>
+        <field name="Supplier">RoboComp</field>
+        <field name="Tolerance">5%</field>
+        <field name="Supplier PN">RC-3216</field>
+        <field name="Footprint">DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C101" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2.2e-06 F"/>
+      <property name="BOM Comments" value="User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity2 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."/>
+      <property name="Design Record Alias" value="C101"/>
+      <property name="Footprint Status" value="Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified"/>
+      <property name="Voltage Rating" value="400 V"/>
+      <property name="Supplier URL" value="https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/"/>
+      <property name="Supplier" value="RoboComp"/>
+      <property name="Tolerance" value="5%"/>
+      <property name="Supplier PN" value="RC-3216"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbd7d3a0-1fca-5eb4-a434-d7c102e6e1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>2u2 film</value>
+      <footprint>DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2.2e-06 F</field>
+        <field name="BOM Comments">User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity2 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection.</field>
+        <field name="Design Record Alias">C102</field>
+        <field name="Footprint Status">Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified</field>
+        <field name="Voltage Rating">400 V</field>
+        <field name="Supplier URL">https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/</field>
+        <field name="Supplier">RoboComp</field>
+        <field name="Tolerance">5%</field>
+        <field name="Supplier PN">RC-3216</field>
+        <field name="Footprint">DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C102" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2.2e-06 F"/>
+      <property name="BOM Comments" value="User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity2 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."/>
+      <property name="Design Record Alias" value="C102"/>
+      <property name="Footprint Status" value="Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified"/>
+      <property name="Voltage Rating" value="400 V"/>
+      <property name="Supplier URL" value="https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/"/>
+      <property name="Supplier" value="RoboComp"/>
+      <property name="Tolerance" value="5%"/>
+      <property name="Supplier PN" value="RC-3216"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b6c63ef-9dd2-5e21-a8f6-ce94efa487ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C103</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C103" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C103"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>effe2123-6df8-5cca-800c-2b19d0c62347</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C110">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104</datasheet>
+      <fields>
+        <field name="MPN">CC1206KRX7R9BB104</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1e-07 F</field>
+        <field name="BOM Comments">100nF X7R ceramic, non-polar; 1206 SMD; 50V; +/-10%; battery decoupling; minimum16V requirement retained; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">C_RADIO</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C110" description=""/>
+      <property name="MPN" value="CC1206KRX7R9BB104"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1e-07 F"/>
+      <property name="BOM Comments" value="100nF X7R ceramic, non-polar; 1206 SMD; 50V; +/-10%; battery decoupling; minimum16V requirement retained; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="C_RADIO"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9e151de-a182-512b-8144-318afd1240ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C111">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104</datasheet>
+      <fields>
+        <field name="MPN">CC1206KRX7R9BB104</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1e-07 F</field>
+        <field name="BOM Comments">PC reference decoupling; 100nF X7R 50V 10%; 1206 SMD hand-solder</field>
+        <field name="Design Record Alias">C111</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/CC1206KRX7R9BB104</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="C111" description=""/>
+      <property name="MPN" value="CC1206KRX7R9BB104"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1e-07 F"/>
+      <property name="BOM Comments" value="PC reference decoupling; 100nF X7R 50V 10%; 1206 SMD hand-solder"/>
+      <property name="Design Record Alias" value="C111"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9b52fbf-b20b-423c-a71e-0851e47beb92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>TX PANEL / VH3</value>
+      <footprint>Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">TX front-panel pot alternative; ; </field>
+        <field name="Design Record Alias">J1</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="TX front-panel pot alternative; ; "/>
+      <property name="Design Record Alias" value="J1"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44cd048c-3354-52d1-a7d6-1ce5bd38c5c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>RX PANEL / VH3</value>
+      <footprint>Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">RX front-panel pot alternative; ; </field>
+        <field name="Design Record Alias">J2</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J2" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="RX front-panel pot alternative; ; "/>
+      <property name="Design Record Alias" value="J2"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>442b2ef4-28a7-5afd-b81a-91061bb6c4f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>PLAYBACK</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">Sound-card playback L/R/return; ; </field>
+        <field name="Design Record Alias">J101</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J101" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="Sound-card playback L/R/return; ; "/>
+      <property name="Design Record Alias" value="J101"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98c8ff0b-e4e6-5b38-af65-2e7d29b62073</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>RECORD MIC</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Sound-card microphone input/return; ; </field>
+        <field name="Design Record Alias">J102</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J102" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Sound-card microphone input/return; ; "/>
+      <property name="Design Record Alias" value="J102"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>640f70c0-f457-5e54-a946-0ed9fdff4657</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J103">
+      <value>UART TTL</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">4 contacts</field>
+        <field name="BOM Comments">Harness order +5V,GND,DTR#,RTS#; normal active-LOW 3.3V/5V TTL control; no FT_PROG inversion; remap each module header</field>
+        <field name="Design Record Alias">J103</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J103" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="4 contacts"/>
+      <property name="BOM Comments" value="Harness order +5V,GND,DTR#,RTS#; normal active-LOW 3.3V/5V TTL control; no FT_PROG inversion; remap each module header"/>
+      <property name="Design Record Alias" value="J103"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b4ee8a4-b23d-5295-81c3-c47996f8f568</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J104">
+      <value>RADIO</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">Radio MIC/PTT/return; ; </field>
+        <field name="Design Record Alias">J104</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J104" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="Radio MIC/PTT/return; ; "/>
+      <property name="Design Record Alias" value="J104"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6333a969-cf8b-50f9-9426-351a60a40009</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J105">
+      <value>SPEAKER</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Floating radio speaker pair; ; </field>
+        <field name="Design Record Alias">J105</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J105" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Floating radio speaker pair; ; "/>
+      <property name="Design Record Alias" value="J105"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c3cec25-df0e-50a9-9134-05b70609da94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J106">
+      <value>PANEL LEDs</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">External LEDs: pin1 common cathodes GND_PC; pin2 green anode; pin3 red anode. Rewire old common-anode harness.</field>
+        <field name="Design Record Alias">J106</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J106" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="External LEDs: pin1 common cathodes GND_PC; pin2 green anode; pin3 red anode. Rewire old common-anode harness."/>
+      <property name="Design Record Alias" value="J106"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c635ddec-3bb4-52af-b18a-449bfa69ae2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J107">
+      <value>CAT / PTT / OFF</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">6 contacts</field>
+        <field name="BOM Comments">CAT/PTT/OFF: CAT closes1-2; PTT closes4-6 high-side optical/red feed;3/5 NC; actual switch body mapping required</field>
+        <field name="Design Record Alias">J107</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J107" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="6 contacts"/>
+      <property name="BOM Comments" value="CAT/PTT/OFF: CAT closes1-2; PTT closes4-6 high-side optical/red feed;3/5 NC; actual switch body mapping required"/>
+      <property name="Design Record Alias" value="J107"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>afe6b7f0-49c2-58ef-b0cf-77176e9e3d83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J110">
+      <value>HUB IN / XH5</value>
+      <footprint>Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">5 contacts</field>
+        <field name="BOM Comments">CAT IN from internal hub; ; </field>
+        <field name="Design Record Alias">J110</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J110" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="5 contacts"/>
+      <property name="BOM Comments" value="CAT IN from internal hub; ; "/>
+      <property name="Design Record Alias" value="J110"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54be6a9e-1ae6-51c7-8518-10d8e97c5b01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J111">
+      <value>PANEL OUT / XH5</value>
+      <footprint>Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">5 contacts</field>
+        <field name="BOM Comments">CAT OUT to rear panel USB-A female; ; </field>
+        <field name="Design Record Alias">J111</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J111" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="5 contacts"/>
+      <property name="BOM Comments" value="CAT OUT to rear panel USB-A female; ; "/>
+      <property name="Design Record Alias" value="J111"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a26170de-8a16-576e-b010-e1587de6da0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J112">
+      <value>1S BATTERY</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <fields>
+        <field name="MPN">B2B-XH-A</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Two-pin XH-style2.50mm vertical THT battery input; JST B2B-XH-A reference geometry, compatible parts must match. Pin1 BAT_RADIO/BAT+, pin2 GND_RADIO/BAT-. Roboman ETE0665 prewired1S1200mAh BMS pack selected; factory plug type/polarity unverified. Fit matching XHP-2 female-contact housing if required; measure final plug polarity before connection. Battery powers radio-side PTT only, design range3.2-4.2V. Unplug both leads for external compatible1S charging; no onboard charger.</field>
+        <field name="Design Record Alias">J112</field>
+        <field name="Footprint Status">Assigned JST XH2.50mm reference; supplied pack plug/polarity and physical fit pending</field>
+        <field name="Mating Connector">XHP-2 housing with suitable female contacts or matched pre-crimped XH2.50mm pigtail</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="J112" description=""/>
+      <property name="MPN" value="B2B-XH-A"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Two-pin XH-style2.50mm vertical THT battery input; JST B2B-XH-A reference geometry, compatible parts must match. Pin1 BAT_RADIO/BAT+, pin2 GND_RADIO/BAT-. Roboman ETE0665 prewired1S1200mAh BMS pack selected; factory plug type/polarity unverified. Fit matching XHP-2 female-contact housing if required; measure final plug polarity before connection. Battery powers radio-side PTT only, design range3.2-4.2V. Unplug both leads for external compatible1S charging; no onboard charger."/>
+      <property name="Design Record Alias" value="J112"/>
+      <property name="Footprint Status" value="Assigned JST XH2.50mm reference; supplied pack plug/polarity and physical fit pending"/>
+      <property name="Mating Connector" value="XHP-2 housing with suitable female contacts or matched pre-crimped XH2.50mm pigtail"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd3a8748-8221-5496-a4f1-5d0e9c94d4fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>RX +</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2x3 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP1</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="JP1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2x3 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP1"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eee5c3a8-e40e-5241-af50-503d06923a24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>RX -</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2x3 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP2</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="JP2" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2x3 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP2"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3218fbb1-60fd-573c-98b3-365adf0ba7b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP3">
+      <value>DTR 1-2 / RTS 2-3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1x3 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP3</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="JP3" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1x3 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP3"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bf92c80-367d-565b-b54e-be82dd8f1062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP4">
+      <value>OPEN</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1x2 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP4</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="JP4" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1x2 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP4"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a71c73a-5603-5e65-a3a9-9dfce032fff1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>BC557B</value>
+      <footprint>DigiBox:TO-92_Inline_Wide_HandSolder</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf</datasheet>
+      <fields>
+        <field name="MPN">BC557B</field>
+        <field name="Manufacturer">onsemi</field>
+        <field name="Specification">BC557B PNP, C1 B2 E3</field>
+        <field name="BOM Comments">Active-LOW PTT high-side optical/red driver; driven by common-base BC547B Q3; no UART inversion required</field>
+        <field name="Design Record Alias">Q_PC</field>
+        <field name="Footprint Status">TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending</field>
+        <field name="Footprint">DigiBox:TO-92_Inline_Wide_HandSolder</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="Q1" description=""/>
+      <property name="MPN" value="BC557B"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="Specification" value="BC557B PNP, C1 B2 E3"/>
+      <property name="BOM Comments" value="Active-LOW PTT high-side optical/red driver; driven by common-base BC547B Q3; no UART inversion required"/>
+      <property name="Design Record Alias" value="Q_PC"/>
+      <property name="Footprint Status" value="TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4217f30-4054-56e1-aea7-e5849448f533</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>P2N2222AG</value>
+      <footprint>DigiBox:TO-92_Inline_Wide_HandSolder</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf</datasheet>
+      <fields>
+        <field name="MPN">P2N2222AG</field>
+        <field name="Manufacturer">onsemi</field>
+        <field name="Specification">2N2222A family; reference onsemiP2N2222AG NPN</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">Q_RAD</field>
+        <field name="Footprint Status">TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending</field>
+        <field name="Footprint">DigiBox:TO-92_Inline_Wide_HandSolder</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="Q2" description=""/>
+      <property name="MPN" value="P2N2222AG"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="Specification" value="2N2222A family; reference onsemiP2N2222AG NPN"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="Q_RAD"/>
+      <property name="Footprint Status" value="TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4c99328-10ed-532a-ab9b-1a3270eba7fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>BC547B</value>
+      <footprint>DigiBox:TO-92_Inline_Wide_HandSolder</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/bc546-d.pdf</datasheet>
+      <fields>
+        <field name="MPN">BC547B</field>
+        <field name="Manufacturer">onsemi</field>
+        <field name="Specification">BC547B NPN</field>
+        <field name="BOM Comments">Common-base active-LOW TTL input; emitter to selected DTR/RTS through R110; base referenced by R117/R111; idle HIGH keeps Q3 off</field>
+        <field name="Design Record Alias">Q3</field>
+        <field name="Footprint Status">TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending</field>
+        <field name="Footprint">DigiBox:TO-92_Inline_Wide_HandSolder</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/bc546-d.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="Q3" description=""/>
+      <property name="MPN" value="BC547B"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="Specification" value="BC547B NPN"/>
+      <property name="BOM Comments" value="Common-base active-LOW TTL input; emitter to selected DTR/RTS through R110; base referenced by R117/R111; idle HIGH keeps Q3 off"/>
+      <property name="Design Record Alias" value="Q3"/>
+      <property name="Footprint Status" value="TO-92 wide hand-solder; onsemi C1 B2 E3 checked; actual part fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89e4f3e1-7f08-4826-b654-f8e76cfb09ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-071KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">Left-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R1</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R1" description=""/>
+      <property name="MPN" value="RC1206FR-071KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="Left-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R1"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>258c09c1-07ef-568b-bc3f-28cc09c333d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-071KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">Right-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R2</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R2" description=""/>
+      <property name="MPN" value="RC1206FR-071KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="Right-channel mixing; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R2"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41eab741-276a-5450-9916-89091a1a4a1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07100RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">100 ohm</field>
+        <field name="BOM Comments">TX series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R3</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R3" description=""/>
+      <property name="MPN" value="RC1206FR-07100RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="100 ohm"/>
+      <property name="BOM Comments" value="TX series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R3"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f467eccc-dd11-54d1-b8fd-3531d53a87b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-071KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">NORMAL positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R4</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R4" description=""/>
+      <property name="MPN" value="RC1206FR-071KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="NORMAL positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R4"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e838ec0b-5e6a-5f29-998f-5d655af52c6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>680R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07680RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">680 ohm</field>
+        <field name="BOM Comments">RX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R5</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R5" description=""/>
+      <property name="MPN" value="RC1206FR-07680RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="680 ohm"/>
+      <property name="BOM Comments" value="RX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R5"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9966e785-7785-5452-acfa-d1794efe5760</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07100RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">100 ohm</field>
+        <field name="BOM Comments">RX output series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R6</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R6" description=""/>
+      <property name="MPN" value="RC1206FR-07100RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="100 ohm"/>
+      <property name="BOM Comments" value="RX output series RF isolation; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R6"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b091958f-c503-56ed-96f9-01f8e10e10cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-074K7L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">4700 ohm</field>
+        <field name="BOM Comments">STRONG positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R9</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R9" description=""/>
+      <property name="MPN" value="RC1206FR-074K7L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="4700 ohm"/>
+      <property name="BOM Comments" value="STRONG positive-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R9"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2dba425f-89d4-56e5-b463-61a4a507b21f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-071KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">NORMAL negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R15</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R15" description=""/>
+      <property name="MPN" value="RC1206FR-071KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="NORMAL negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R15"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cda537e-b08f-521c-b9a6-9edcb99909d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-074K7L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">4700 ohm</field>
+        <field name="BOM Comments">STRONG negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R16</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R16" description=""/>
+      <property name="MPN" value="RC1206FR-074K7L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="4700 ohm"/>
+      <property name="BOM Comments" value="STRONG negative-lead pad; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R16"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>222cd68b-3637-5543-b562-2fd772a307b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>680R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07680RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">680 ohm</field>
+        <field name="BOM Comments">TX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R101</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07680RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R101" description=""/>
+      <property name="MPN" value="RC1206FR-07680RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="680 ohm"/>
+      <property name="BOM Comments" value="TX transformer secondary termination; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R101"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bde02d6-2a6e-5f55-a86e-de42e8d6c6a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R110">
+      <value>470R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07470RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07470RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">470 ohm</field>
+        <field name="BOM Comments">UART sink-current limit at Q3 emitter; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R_UART_SINK</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07470RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R110" description=""/>
+      <property name="MPN" value="RC1206FR-07470RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="470 ohm"/>
+      <property name="BOM Comments" value="UART sink-current limit at Q3 emitter; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R_UART_SINK"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60e9d2f9-1b86-51de-8b55-667a6b90ca1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R111">
+      <value>1k8</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071K8L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-071K8L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">1800 ohm</field>
+        <field name="BOM Comments">PC reference divider bottom; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R_REF_BOTTOM</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-071K8L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R111" description=""/>
+      <property name="MPN" value="RC1206FR-071K8L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="1800 ohm"/>
+      <property name="BOM Comments" value="PC reference divider bottom; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R_REF_BOTTOM"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7cc3da58-53e8-5ae2-adaf-29d4e349b757</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R112">
+      <value>270R</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07270RL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">270 ohm</field>
+        <field name="BOM Comments">4N35 LED current limit; supplied by mode-gated high-side driver; 1206 0.25W 1%</field>
+        <field name="Design Record Alias">R_LED</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07270RL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R112" description=""/>
+      <property name="MPN" value="RC1206FR-07270RL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="270 ohm"/>
+      <property name="BOM Comments" value="4N35 LED current limit; supplied by mode-gated high-side driver; 1206 0.25W 1%"/>
+      <property name="Design Record Alias" value="R_LED"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e2baa8a-8762-5a27-939b-5ca37b67b6a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R113">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">10000 ohm</field>
+        <field name="BOM Comments">Subtle green POWER LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R_POWER_LED</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R113" description=""/>
+      <property name="MPN" value="RC1206FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="10000 ohm"/>
+      <property name="BOM Comments" value="Subtle green POWER LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R_POWER_LED"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae4a4a6c-6984-56bc-b10c-d0f892462914</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R114">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">10000 ohm</field>
+        <field name="BOM Comments">Subtle red PTT LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R_PTT_LED</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R114" description=""/>
+      <property name="MPN" value="RC1206FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="10000 ohm"/>
+      <property name="BOM Comments" value="Subtle red PTT LED current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R_PTT_LED"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8e44d96-370a-5e6a-b339-0b51b23da42e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R115">
+      <value>2k2</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-072K2L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">2200 ohm</field>
+        <field name="BOM Comments">Radio NPN base current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R_RADIO_BASE</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R115" description=""/>
+      <property name="MPN" value="RC1206FR-072K2L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="2200 ohm"/>
+      <property name="BOM Comments" value="Radio NPN base current limit; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R_RADIO_BASE"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0355b32f-63c1-5558-b7ed-c57ed4c033c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R116">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">10000 ohm</field>
+        <field name="BOM Comments">Radio NPN base-emitter pull-down; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R_RADIO_BE</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R116" description=""/>
+      <property name="MPN" value="RC1206FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="10000 ohm"/>
+      <property name="BOM Comments" value="Radio NPN base-emitter pull-down; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R_RADIO_BE"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbda4d5a-7199-5cc4-9b3e-64aeaffac2da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R117">
+      <value>2k7</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K7L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-072K7L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">2700 ohm</field>
+        <field name="BOM Comments">PC reference divider top; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R117</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K7L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R117" description=""/>
+      <property name="MPN" value="RC1206FR-072K7L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="2700 ohm"/>
+      <property name="BOM Comments" value="PC reference divider top; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R117"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70befea0-6eba-47dc-9434-f5268a44c5aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R118">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-0710KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">10000 ohm</field>
+        <field name="BOM Comments">BC557B base-emitter OFF bias; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R118</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0710KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R118" description=""/>
+      <property name="MPN" value="RC1206FR-0710KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="10000 ohm"/>
+      <property name="BOM Comments" value="BC557B base-emitter OFF bias; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R118"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c93b5ae9-0e65-4890-90f3-b690da5f07c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R119">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-074K7L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">4700 ohm</field>
+        <field name="BOM Comments">BC557B base drive current limit; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R119</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R119" description=""/>
+      <property name="MPN" value="RC1206FR-074K7L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="4700 ohm"/>
+      <property name="BOM Comments" value="BC557B base drive current limit; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R119"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e87316be-35de-40b0-8f34-c3193b95b8b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R120">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100KL</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-07100KL</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">100000 ohm</field>
+        <field name="BOM Comments">Open-command OFF bias to PC_REF; no direct 5V pull-up on UART; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked</field>
+        <field name="Design Record Alias">R120</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100KL</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R120" description=""/>
+      <property name="MPN" value="RC1206FR-07100KL"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="100000 ohm"/>
+      <property name="BOM Comments" value="Open-command OFF bias to PC_REF; no direct 5V pull-up on UART; 1206 SMD; 0.25W; 1%; enlarged hand-solder pads; reference MPN, purchase stock not checked"/>
+      <property name="Design Record Alias" value="R120"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bfa967c-2503-49f2-aa90-8a6bd0f5ee2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R144">
+      <value>2k2</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</footprint>
+      <datasheet>https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L</datasheet>
+      <fields>
+        <field name="MPN">RC1206FR-072K2L</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Specification">2200 ohm</field>
+        <field name="BOM Comments">Optional sound-card MIC bias/detection load, enabled only by JP4; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads</field>
+        <field name="Design Record Alias">R144</field>
+        <field name="Footprint Status">Manufacturer package checked; 1206 hand-solder pads; physical assembly pending</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder</field>
+        <field name="Datasheet">https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072K2L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="R144" description=""/>
+      <property name="MPN" value="RC1206FR-072K2L"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Specification" value="2200 ohm"/>
+      <property name="BOM Comments" value="Optional sound-card MIC bias/detection load, enabled only by JP4; 1206 SMD thick-film; power_W=0.25; tolerance_percent_max=1; Yageo RC reference; enlarged hand-solder pads"/>
+      <property name="Design Record Alias" value="R144"/>
+      <property name="Footprint Status" value="Manufacturer package checked; 1206 hand-solder pads; physical assembly pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24f299f6-0a5b-5605-be9a-74ca9021b168</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV1">
+      <value>10k linear</value>
+      <footprint>Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">10k linear</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">RV1</field>
+        <field name="Footprint Status">RM-065 reference geometry matches supplier drawing; physical fit and CW sense pending</field>
+        <field name="Footprint">Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="RV1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="10k linear"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="RV1"/>
+      <property name="Footprint Status" value="RM-065 reference geometry matches supplier drawing; physical fit and CW sense pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be1e6778-c417-5885-9e07-b9d51c6bb2db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV2">
+      <value>10k linear</value>
+      <footprint>Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">10k linear</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">RV2</field>
+        <field name="Footprint Status">RM-065 reference geometry matches supplier drawing; physical fit and CW sense pending</field>
+        <field name="Footprint">Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="RV2" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="10k linear"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="RV2"/>
+      <property name="Footprint Status" value="RM-065 reference geometry matches supplier drawing; physical fit and CW sense pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2049b8a8-cc2c-5468-92a9-ec2d4a2e4d86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T1">
+      <value>1:1 LM-NP-1001</value>
+      <footprint>DigiBox:Transformer_Bourns_LM-NP-1001-B1L</footprint>
+      <datasheet>https://www.bourns.com/pdfs/LMNPLP.pdf</datasheet>
+      <fields>
+        <field name="MPN">LM-NP-1001-B1L</field>
+        <field name="Manufacturer">Bourns</field>
+        <field name="Specification">Bourns LM-NP-1001-B1L,1:1</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">T1</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:Transformer_Bourns_LM-NP-1001-B1L</field>
+        <field name="Datasheet">https://www.bourns.com/pdfs/LMNPLP.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="T1" description=""/>
+      <property name="MPN" value="LM-NP-1001-B1L"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="Specification" value="Bourns LM-NP-1001-B1L,1:1"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="T1"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>006767bb-351a-5cf8-9862-a750e25ca77c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T2">
+      <value>1:1 LM-NP-1001</value>
+      <footprint>DigiBox:Transformer_Bourns_LM-NP-1001-B1L</footprint>
+      <datasheet>https://www.bourns.com/pdfs/LMNPLP.pdf</datasheet>
+      <fields>
+        <field name="MPN">LM-NP-1001-B1L</field>
+        <field name="Manufacturer">Bourns</field>
+        <field name="Specification">Bourns LM-NP-1001-B1L,1:1</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">T2</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:Transformer_Bourns_LM-NP-1001-B1L</field>
+        <field name="Datasheet">https://www.bourns.com/pdfs/LMNPLP.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="T2" description=""/>
+      <property name="MPN" value="LM-NP-1001-B1L"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="Specification" value="Bourns LM-NP-1001-B1L,1:1"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="T2"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72e87592-3dca-51ef-b044-0583e2cc46aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>4N35 (Everlight)</value>
+      <footprint>Package_DIP:DIP-6_W7.62mm</footprint>
+      <datasheet>https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf</datasheet>
+      <fields>
+        <field name="MPN">4N35</field>
+        <field name="Manufacturer">Everlight</field>
+        <field name="Specification">Everlight4N35/EL4N35 DIP6</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">U_OPTO</field>
+        <field name="Footprint Status">Standard DIP-6 checked against Everlight drawing; physical fit pending</field>
+        <field name="Footprint">Package_DIP:DIP-6_W7.62mm</field>
+        <field name="Datasheet">https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBox" part="U1" description=""/>
+      <property name="MPN" value="4N35"/>
+      <property name="Manufacturer" value="Everlight"/>
+      <property name="Specification" value="Everlight4N35/EL4N35 DIP6"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="U_OPTO"/>
+      <property name="Footprint Status" value="Standard DIP-6 checked against Everlight drawing; physical fit pending"/>
+      <property name="Sheetname" value="digi_box"/>
+      <property name="Sheetfile" value="digi_box.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7cc9acd-a47f-53b1-a92b-ad7e600e54e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="DigiBox" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C101">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2 film</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C102">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2 film</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C103">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C110">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C111">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1n C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1n C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LOW_/_GND" type="passive"/>
+        <pin num="2" name="WIPER" type="passive"/>
+        <pin num="3" name="HIGH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J101">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L" type="passive"/>
+        <pin num="2" name="R" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J102">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MIC" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J103">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">4 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="USB_+5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="DTR#" type="passive"/>
+        <pin num="4" name="RTS#" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J104">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MIC" type="passive"/>
+        <pin num="2" name="PTT#" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J105">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SPK_+" type="passive"/>
+        <pin num="2" name="SPK_-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J106">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GRN_A" type="passive"/>
+        <pin num="3" name="RED_A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J107">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">6 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CAT_D+_IN" type="passive"/>
+        <pin num="2" name="CAT_D+_OUT" type="passive"/>
+        <pin num="3" name="SPARE" type="passive"/>
+        <pin num="4" name="DRIVE" type="passive"/>
+        <pin num="5" name="SPARE" type="passive"/>
+        <pin num="6" name="FEED" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J110">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">5 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="D-" type="passive"/>
+        <pin num="3" name="D+" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J111">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">5 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="D-" type="passive"/>
+        <pin num="3" name="D+" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J112">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT_+" type="passive"/>
+        <pin num="2" name="BAT_-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LOW_/_GND" type="passive"/>
+        <pin num="2" name="WIPER" type="passive"/>
+        <pin num="3" name="HIGH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="JP1">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">2x3 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="JP2">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">2x3 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="JP3">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">1x3 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="JP4">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">1x2 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC557B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">P2N2222AG</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="Q3">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC547B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R101">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">680R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R110">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">820R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R111">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R112">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">270R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R113">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R114">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R115">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2k2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R116">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R117">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R118">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R119">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R120">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R144">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2k2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R16">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">680R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="RV1">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">10k linear</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="RV2">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">10k linear</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="T1">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">LM-NP-1001-B1L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="T2">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">LM-NP-1001-B1L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBox" part="U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">4N35 (Everlight)</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+        <pin num="3" name="NC" type="no_connect"/>
+        <pin num="4" name="E" type="passive"/>
+        <pin num="5" name="C" type="passive"/>
+        <pin num="6" name="B" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="DigiBox">
+      <uri>${KIPRJMOD}/DigiBox.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+5V_PC" class="Default">
+      <node ref="J103" pin="1" pinfunction="USB_+5V_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="R113" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R117" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R118" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/TX_DRIVE" class="Default">
+      <node ref="J1" pin="2" pinfunction="WIPER_2" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/TX_MONO" class="Default">
+      <node ref="J1" pin="3" pinfunction="HIGH_3" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="4" name="BAT_RADIO" class="Default">
+      <node ref="C110" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J112" pin="1" pinfunction="BAT_+_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="C_5" pintype="passive"/>
+    </net>
+    <net code="5" name="GND_PC" class="Default">
+      <node ref="C111" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="LOW_/_GND_1" pintype="passive"/>
+      <node ref="J101" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J103" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J106" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J110" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J111" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="LOW_/_GND_1" pintype="passive"/>
+      <node ref="R111" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R144" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="T2" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="K_2" pintype="passive"/>
+    </net>
+    <net code="6" name="GND_RADIO" class="Default">
+      <node ref="C110" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J104" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J112" pin="2" pinfunction="BAT_-_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R116" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T1" pin="8" pinfunction="8_8" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(C1-Pad1)" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(C2-Pad1)" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(C101-Pad2)" class="Default">
+      <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(C102-Pad2)" class="Default">
+      <node ref="C102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(C103-Pad1)" class="Default">
+      <node ref="C103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(C103-Pad2)" class="Default">
+      <node ref="C103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(J2-HIGH)" class="Default">
+      <node ref="J2" pin="3" pinfunction="HIGH_3" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="T2" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(J2-WIPER)" class="Default">
+      <node ref="J2" pin="2" pinfunction="WIPER_2" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(J101-L)" class="Default">
+      <node ref="C101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="L_1" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(J101-R)" class="Default">
+      <node ref="C102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="R_2" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(J102-MIC)" class="Default">
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="MIC_1" pintype="passive"/>
+      <node ref="JP4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(J103-DTR#)" class="Default">
+      <node ref="J103" pin="3" pinfunction="DTR#_3" pintype="passive"/>
+      <node ref="JP3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(J103-RTS#)" class="Default">
+      <node ref="J103" pin="4" pinfunction="RTS#_4" pintype="passive"/>
+      <node ref="JP3" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(J104-MIC)" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J104" pin="1" pinfunction="MIC_1" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(J104-PTT#)" class="Default">
+      <node ref="J104" pin="2" pinfunction="PTT#_2" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(J105-SPK_+)" class="Default">
+      <node ref="J105" pin="1" pinfunction="SPK_+_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="JP1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(J105-SPK_-)" class="Default">
+      <node ref="J105" pin="2" pinfunction="SPK_-_2" pintype="passive"/>
+      <node ref="JP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="JP2" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(J106-GRN_A)" class="Default">
+      <node ref="J106" pin="2" pinfunction="GRN_A_2" pintype="passive"/>
+      <node ref="R113" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(J106-RED_A)" class="Default">
+      <node ref="J106" pin="3" pinfunction="RED_A_3" pintype="passive"/>
+      <node ref="R114" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(J107-CAT_D+_IN)" class="Default">
+      <node ref="J107" pin="1" pinfunction="CAT_D+_IN_1" pintype="passive"/>
+      <node ref="J110" pin="3" pinfunction="D+_3" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(J107-CAT_D+_OUT)" class="Default">
+      <node ref="J107" pin="2" pinfunction="CAT_D+_OUT_2" pintype="passive"/>
+      <node ref="J111" pin="3" pinfunction="D+_3" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(J107-DRIVE)" class="Default">
+      <node ref="J107" pin="4" pinfunction="DRIVE_4" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(J107-FEED)" class="Default">
+      <node ref="J107" pin="6" pinfunction="FEED_6" pintype="passive"/>
+      <node ref="R112" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R114" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(J110-D-)" class="Default">
+      <node ref="J110" pin="2" pinfunction="D-_2" pintype="passive"/>
+      <node ref="J111" pin="2" pinfunction="D-_2" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(J110-SHIELD)" class="Default">
+      <node ref="J110" pin="5" pinfunction="SHIELD_5" pintype="passive"/>
+      <node ref="J111" pin="5" pinfunction="SHIELD_5" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(J110-VBUS)" class="Default">
+      <node ref="J110" pin="1" pinfunction="VBUS_1" pintype="passive"/>
+      <node ref="J111" pin="1" pinfunction="VBUS_1" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(JP1-Pad4)" class="Default">
+      <node ref="JP1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(JP1-Pad6)" class="Default">
+      <node ref="JP1" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(JP2-Pad2)" class="Default">
+      <node ref="JP2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T2" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(JP2-Pad4)" class="Default">
+      <node ref="JP2" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(JP2-Pad6)" class="Default">
+      <node ref="JP2" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(JP3-Pad2)" class="Default">
+      <node ref="JP3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R110" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R120" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(JP4-Pad2)" class="Default">
+      <node ref="JP4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R144" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(Q1-B)" class="Default">
+      <node ref="Q1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R118" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R119" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(Q2-B)" class="Default">
+      <node ref="Q2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R115" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R116" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(Q3-B)" class="Default">
+      <node ref="C111" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R111" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R117" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R120" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(Q3-C)" class="Default">
+      <node ref="Q3" pin="1" pinfunction="C_1" pintype="passive"/>
+      <node ref="R119" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(Q3-E)" class="Default">
+      <node ref="Q3" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="R110" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="45" name="Net-(R101-Pad1)" class="Default">
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(U1-A)" class="Default">
+      <node ref="R112" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="47" name="Net-(U1-E)" class="Default">
+      <node ref="R115" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="E_4" pintype="passive"/>
+    </net>
+    <net code="48" name="unconnected-(J107-SPARE-Pad3)" class="Default">
+      <node ref="J107" pin="3" pinfunction="SPARE_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J107-SPARE-Pad5)" class="Default">
+      <node ref="J107" pin="5" pinfunction="SPARE_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-B-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="B_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-NC-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="NC_3" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

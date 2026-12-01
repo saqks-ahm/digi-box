@@ -1,0 +1,946 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "scope": "Twelve cable-header footprint assignments, including approved J112 follow-up; no PCB layout",
+  "source_of_truth": "hardware/digi_box.kicad_sch",
+  "prior_schematic_sha256": "3d1c2b962f56128b9c5c50c544f907d49a900f543b738a158dffcba77b702c86",
+  "schematic_sha256": "819e34a7460ceb675780cbfee440c8807833baaf808b7cb80e20ecc0c0cbdb1a",
+  "only_eleven_footprint_properties_changed": false,
+  "assignments": 12,
+  "retained_setup_headers": 4,
+  "pending_battery_headers": 0,
+  "entries": [
+    {
+      "reference": "J1",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "bc75179c26df0c37d3ab748364c0e1b3446197d7026c872e0e9a6fdcfe4814be",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "3.96",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "7.92",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J101",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "51ee7a7eec6d350fd2274c04610a51dbf02e76a65c6d1976a776495f8d9b7cb4",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J102",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "2232aec22ac928e45560907af562b7bda39d1c6c1e74e985e57397980daac67e",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J103",
+      "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "4589a858b38de8a948196f3bbfceca9d026829b55f2ac6f77335609be3dec2b0",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "7.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J104",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "51ee7a7eec6d350fd2274c04610a51dbf02e76a65c6d1976a776495f8d9b7cb4",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J105",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "2232aec22ac928e45560907af562b7bda39d1c6c1e74e985e57397980daac67e",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J106",
+      "footprint": "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "51ee7a7eec6d350fd2274c04610a51dbf02e76a65c6d1976a776495f8d9b7cb4",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J107",
+      "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "06f9be404f7b1fce50eeea45bf8b62a02c2f1cfc39a7a8715c22907d551a8272",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "7.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "5",
+          "position_mm": [
+            "10",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "6",
+          "position_mm": [
+            "12.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J110",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "35f49a10f33ebf35139894a51d071e26458bae7396c97802c6988f0e4a30feda",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "7.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "5",
+          "position_mm": [
+            "10",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J111",
+      "footprint": "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "35f49a10f33ebf35139894a51d071e26458bae7396c97802c6988f0e4a30feda",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "7.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "5",
+          "position_mm": [
+            "10",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.95"
+          ],
+          "drill_mm": "0.95",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "J112",
+      "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+      "action": "assigned in approved follow-up",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "2232aec22ac928e45560907af562b7bda39d1c6c1e74e985e57397980daac67e",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.5",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "2"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ],
+      "physical_polarity_verified": false,
+      "followup_evidence": "hardware/checks/battery_connector_footprint.json"
+    },
+    {
+      "reference": "J2",
+      "footprint": "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical",
+      "action": "assigned",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "bc75179c26df0c37d3ab748364c0e1b3446197d7026c872e0e9a6fdcfe4814be",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "3.96",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "7.92",
+            "0"
+          ],
+          "pad_size_mm": [
+            "2.7",
+            "2.7"
+          ],
+          "drill_mm": "1.7",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "JP1",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "action": "retained",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "1b527f8c7fdfa9dc5cbf8ad9308f7caf2c1e19617ab6a1aeb0ff0acfc2247777",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.54",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "0",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "2.54",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "5",
+          "position_mm": [
+            "0",
+            "5.08"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "6",
+          "position_mm": [
+            "2.54",
+            "5.08"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "JP2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "action": "retained",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "1b527f8c7fdfa9dc5cbf8ad9308f7caf2c1e19617ab6a1aeb0ff0acfc2247777",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "2.54",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "0",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "4",
+          "position_mm": [
+            "2.54",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "5",
+          "position_mm": [
+            "0",
+            "5.08"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "6",
+          "position_mm": [
+            "2.54",
+            "5.08"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "JP3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "action": "retained",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "6a7dba97d6e733fd9d5f12d2d57f2cde29e8393e15b08d8b3e41bf2b430d83ed",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "0",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "3",
+          "position_mm": [
+            "0",
+            "5.08"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    },
+    {
+      "reference": "JP4",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "action": "retained",
+      "physical_mating_qualified": false,
+      "footprint_file_sha256": "e5c0d699660a4479fa2414cc5be1835c6f52a38630dd85a2d18aab4dcd3ff8e5",
+      "pads": [
+        {
+          "number": "1",
+          "position_mm": [
+            "0",
+            "0"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        },
+        {
+          "number": "2",
+          "position_mm": [
+            "0",
+            "2.54"
+          ],
+          "pad_size_mm": [
+            "1.7",
+            "1.7"
+          ],
+          "drill_mm": "1",
+          "mounting": "thru_hole"
+        }
+      ]
+    }
+  ],
+  "confidence": "Raw-file verified against installed KiCad 10 footprint pad counts/types and numbering; reference families checked previously against JST drawings. Purchased connector mating, housing orientation, cable cavity order and finished hole tolerances remain to qualify.",
+  "manufacturer_references": [
+    "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+    "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+  ],
+  "native_netlist_partitions_unchanged": true,
+  "native_component_values_unchanged": true,
+  "native_footprint_changes": [
+    "J1",
+    "J101",
+    "J102",
+    "J103",
+    "J104",
+    "J105",
+    "J106",
+    "J107",
+    "J110",
+    "J111",
+    "J2",
+    "J112"
+  ],
+  "native_ERC_violations": 0,
+  "connected_terminals_checked": 132,
+  "text_margin_violations": 0,
+  "native_export_receipt": "hardware/checks/export_receipt.json",
+  "initial_assignment_snapshot": {
+    "assignments": 11,
+    "pending_battery_headers": 1,
+    "only_eleven_footprint_properties_changed": true,
+    "schematic_sha256": "bbc7483f992677ed29f13438067881f46098431a8dcf292e689b8a38fcb6e50e"
+  },
+  "followup_J112_evidence": "hardware/checks/battery_connector_footprint.json"
+}

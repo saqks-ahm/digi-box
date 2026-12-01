@@ -1,0 +1,95 @@
+Digi Box normal active-LOW PTT: generic-model sensitivity only
+* From native KiCad XML; source SHA256 c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421
+* n0 = +5V_PC
+* n1 = /TX_DRIVE
+* n2 = /TX_MONO
+* n3 = BAT_RADIO
+* 0 = GND_PC
+* n5 = GND_RADIO
+* n6 = Net-(C1-Pad1)
+* n7 = Net-(C2-Pad1)
+* n8 = Net-(C101-Pad2)
+* n9 = Net-(C102-Pad2)
+* n10 = Net-(C103-Pad1)
+* n11 = Net-(C103-Pad2)
+* n12 = Net-(J2-HIGH)
+* n13 = Net-(J2-WIPER)
+* n14 = Net-(J101-L)
+* n15 = Net-(J101-R)
+* n16 = Net-(J102-MIC)
+* n17 = Net-(J103-DTR#)
+* n18 = Net-(J103-RTS#)
+* n19 = Net-(J104-MIC)
+* n20 = Net-(J104-PTT#)
+* n21 = Net-(J105-SPK_+)
+* n22 = Net-(J105-SPK_-)
+* n23 = Net-(J106-GRN_A)
+* n24 = Net-(J106-RED_A)
+* n25 = Net-(J107-CAT_D+_IN)
+* n26 = Net-(J107-CAT_D+_OUT)
+* n27 = Net-(J107-DRIVE)
+* n28 = Net-(J107-FEED)
+* n29 = Net-(J110-D-)
+* n30 = Net-(J110-SHIELD)
+* n31 = Net-(J110-VBUS)
+* n32 = Net-(JP1-Pad4)
+* n33 = Net-(JP1-Pad6)
+* n34 = Net-(JP2-Pad2)
+* n35 = Net-(JP2-Pad4)
+* n36 = Net-(JP2-Pad6)
+* n37 = Net-(JP3-Pad2)
+* n38 = Net-(JP4-Pad2)
+* n39 = Net-(Q1-B)
+* n40 = Net-(Q2-B)
+* n41 = Net-(Q3-B)
+* n42 = Net-(Q3-C)
+* n43 = Net-(Q3-E)
+* n44 = Net-(R101-Pad1)
+* n45 = Net-(U1-A)
+* n46 = Net-(U1-E)
+* n47 = unconnected-(J107-SPARE-Pad3)
+* n48 = unconnected-(J107-SPARE-Pad5)
+* n49 = unconnected-(U1-B-Pad6)
+* n50 = unconnected-(U1-NC-Pad3)
+.param usb=5 logic=0 battery=3.7 ctr=0.1 rload=1k mode_r=1m rcommand=1m rbscale=1 rbescale=1 rrefscale=1 rdrivescale=1 bfpc=200 bfpnp=180
+.temp 25
+* Illustrative equation models, NOT manufacturer SPICE models or guaranteed limits.
+.model NPN_EST NPN(IS=1e-14 BF=100 BR=5 VAF=75)
+.model IR_EST D(IS=9e-13 N=2 RS=2)
+.model RED_EST D(IS=1e-19 N=2)
+.model GREEN_EST D(IS=1e-20 N=2)
+VUSB n0 0 {usb}
+VCMD cmd_source 0 {logic}
+Rcommand cmd_source n37 {rcommand}
+VREF n5 0 0
+VBAT n3 n5 {battery}
+R112 n28 n45 270
+R113 n0 n23 10000
+R114 n28 n24 10000
+R115 n46 n40 2200
+R116 n40 n5 10000
+R118 n0 n39 10000
+R120 n37 n41 100000
+C110 n3 n5 1e-07
+C111 n41 0 1e-07
+R110 n37 n43 {470.0*rbscale}
+R111 n41 0 {1800.0*rbescale}
+R117 n0 n41 {2700.0*rrefscale}
+R119 n42 n39 {4700.0*rdrivescale}
+.model PC_NPN NPN(IS=1e-14 BF={bfpc} BR=5 VAF=60 CJE=10p CJC=4p TF=1n TR=100n)
+.model PC_PNP PNP(IS=1e-14 BF={bfpnp} BR=5 VAF=60 CJE=10p CJC=4p TF=1n TR=100n)
+Q1 n27 n39 n0 PC_PNP
+Q3 n42 n41 n43 PC_NPN
+Q2 n20 n40 n5 NPN_EST
+Rmode n27 n28 {mode_r}
+Dopto n45 led_sense IR_EST
+VLED led_sense 0 0
+Dred n24 0 RED_EST
+Dgreen n23 0 GREEN_EST
+* CTR is a chosen sensitivity parameter, not a 4N35 rating at this voltage.
+* Simple compliance factor falls to zero at VCE=0; no storage/temperature model.
+Bphoto n3 n46 I={ctr*max(0,i(VLED))*max(0,min(1,v(n3,n46)/0.2))}
+Ropto_dark n3 n46 1e12
+VLOAD load_hi n5 5
+Rload load_hi n20 {rload}
+.end

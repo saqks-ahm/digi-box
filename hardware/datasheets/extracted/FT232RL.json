@@ -1,0 +1,592 @@
+{
+  "base": {
+    "absolute_max": {
+      "I_output": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.1"
+          },
+          "max": 0.024,
+          "min": null,
+          "notes": "Absolute stress limit; not a guaranteed working drive current.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PD": [
+        {
+          "condition": "VCC=5.25V",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.1"
+          },
+          "max": 0.5,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.1"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCC": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.1"
+          },
+          "max": 6,
+          "min": -0.5,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "description": "FT232RL SSOP-28 variant of the FT232R; do not use FT232RQ pin numbers.",
+    "family": "USB to asynchronous serial UART interface",
+    "package": {
+      "code": "SSOP-28",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 7,
+        "section": "Figure 3.1 SSOP package pinout"
+      },
+      "pin_count": 28
+    },
+    "pinout": [
+      {
+        "description": "UART transmit data",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "TXD",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VCCIO",
+        "type": "output"
+      },
+      {
+        "description": "Active-low data terminal ready; EEPROM signal inversion is configurable.",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "DTR#",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "VCCIO",
+        "type": "output"
+      },
+      {
+        "description": "Active-low request to send",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "RTS#",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "VCCIO",
+        "type": "output"
+      },
+      {
+        "description": "UART and CBUS I/O supply",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "VCCIO",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VCCIO",
+        "type": "power_in"
+      },
+      {
+        "description": "UART receive data",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "RXD",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VCCIO",
+        "type": "input"
+      },
+      {
+        "description": "Active-low ring indicator",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "RI#",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": "VCCIO",
+        "type": "input"
+      },
+      {
+        "description": "Ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "GND",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": null,
+        "type": "power_in"
+      },
+      {
+        "description": "No internal connection",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "NC",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": null,
+        "type": "not_connected"
+      },
+      {
+        "description": "Active-low data set ready",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "DSR#",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "VCCIO",
+        "type": "input"
+      },
+      {
+        "description": "Active-low data carrier detect",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "DCD#",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": "VCCIO",
+        "type": "input"
+      },
+      {
+        "description": "Active-low clear to send; input, not PTT command output",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CTS#",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": "VCCIO",
+        "type": "input"
+      },
+      {
+        "description": "Configurable CBUS; description explicitly output only; default SLEEP#",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CBUS4",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "VCCIO",
+        "type": "output"
+      },
+      {
+        "description": "Configurable CBUS; default TXDEN",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CBUS2",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "VCCIO",
+        "type": "bidirectional"
+      },
+      {
+        "description": "Configurable CBUS; default PWREN#; datasheet calls for 10k pull-up in this use",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CBUS3",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": "VCCIO",
+        "type": "bidirectional"
+      },
+      {
+        "description": "USB D+",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 7,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "USBDP",
+        "numbers": [
+          "15"
+        ],
+        "power_domain": null,
+        "type": "bidirectional"
+      },
+      {
+        "description": "USB D-",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 7,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "USBDM",
+        "numbers": [
+          "16"
+        ],
+        "power_domain": null,
+        "type": "bidirectional"
+      },
+      {
+        "description": "Internal regulator output; up to 50mA for external logic; decouple per datasheet",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "3V3OUT",
+        "numbers": [
+          "17"
+        ],
+        "power_domain": null,
+        "type": "power_out"
+      },
+      {
+        "description": "Ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "GND",
+        "numbers": [
+          "18"
+        ],
+        "power_domain": null,
+        "type": "power_in"
+      },
+      {
+        "description": "Active-low reset",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "RESET#",
+        "numbers": [
+          "19"
+        ],
+        "power_domain": null,
+        "type": "input"
+      },
+      {
+        "description": "Device supply",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "VCC",
+        "numbers": [
+          "20"
+        ],
+        "power_domain": "VCC",
+        "type": "power_in"
+      },
+      {
+        "description": "Ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "GND",
+        "numbers": [
+          "21"
+        ],
+        "power_domain": null,
+        "type": "power_in"
+      },
+      {
+        "description": "Configurable CBUS; default RXLED#",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CBUS1",
+        "numbers": [
+          "22"
+        ],
+        "power_domain": "VCCIO",
+        "type": "bidirectional"
+      },
+      {
+        "description": "Configurable CBUS; default TXLED#",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "CBUS0",
+        "numbers": [
+          "23"
+        ],
+        "power_domain": "VCCIO",
+        "type": "bidirectional"
+      },
+      {
+        "description": "No internal connection",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "NC",
+        "numbers": [
+          "24"
+        ],
+        "power_domain": null,
+        "type": "not_connected"
+      },
+      {
+        "description": "Analog ground",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "AGND",
+        "numbers": [
+          "25"
+        ],
+        "power_domain": null,
+        "type": "power_in"
+      },
+      {
+        "description": "Tie to ground for normal operation",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "TEST",
+        "numbers": [
+          "26"
+        ],
+        "power_domain": null,
+        "type": "input"
+      },
+      {
+        "description": "Optional external oscillator/crystal input",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "OSCI",
+        "numbers": [
+          "27"
+        ],
+        "power_domain": null,
+        "type": "input"
+      },
+      {
+        "description": "Optional oscillator/crystal output",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "Tables 3.1\u20133.4; Figure 3.1 on page 7"
+        },
+        "name": "OSCO",
+        "numbers": [
+          "28"
+        ],
+        "power_domain": null,
+        "type": "output"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Section 5.2 DC characteristics heading"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VCC": [
+        {
+          "condition": "Internal oscillator",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.2"
+          },
+          "max": 5.25,
+          "min": 4,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        },
+        {
+          "condition": "External crystal",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.2"
+          },
+          "max": 5.25,
+          "min": 3.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VCCIO": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Table 5.2"
+          },
+          "max": 5.25,
+          "min": 1.8,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    }
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-11-26T14:01:59Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": null,
+    "quality_score": 57,
+    "retention_note": "Final validated extraction retained; intermediate task/scout/plan files removed during project refactor."
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2020-05-21",
+    "datasheet_revision": "2.16",
+    "family_ref": null,
+    "local_path": "hardware/datasheets/FT232R_v2.16.pdf",
+    "manufacturer": "FTDI",
+    "mpn": "FT232RL",
+    "page_count": 40,
+    "sha256": "sha256:ab81490c3ddaf5edc26e1e271490a2891683d3ef5fc199c62236aa5b0ec6b087",
+    "source_url": "https://ftdichip.com/wp-content/uploads/2020/08/DS_FT232R.pdf"
+  }
+}

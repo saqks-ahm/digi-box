@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "references": [
+    "C101",
+    "C102"
+  ],
+  "supplier": "RoboComp",
+  "supplier_item": "RC-3216",
+  "supplier_url": "https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/",
+  "quantity_per_board": 2,
+  "selected_description": "2.2uF400V225J non-polar polyester film THT",
+  "status": "User-approved supplier-based footprint assigned; actual physical fit remains unqualified",
+  "manufacturer": null,
+  "MPN": null,
+  "datasheet_url": null,
+  "supplier_listed_dimensions": {
+    "lead_pitch_mm": 20,
+    "body_length_mm": 22,
+    "body_width_mm": 7,
+    "body_height_mm": 12,
+    "lead_diameter_mm": null,
+    "mechanical_tolerances": null
+  },
+  "supplier_dimensions_confirmed": true,
+  "evidence_boundary": "Pitch and body confirmed from supplier specifications table, not a manufacturer-controlled drawing. No measured-part fit or lead-size confirmation. Generic shipping Dimensions4x2x5cm excluded.",
+  "engineering_choices": {
+    "finished_hole_nominal_mm": 1.2,
+    "pad_diameter_mm": 2.4,
+    "annular_ring_nominal_mm": 0.6,
+    "non_polar_round_pads": true,
+    "hole_size_is_assumption": true,
+    "hole_basis": "Engineering hand-solder allowance; actual lead diameter and finished-hole tolerances remain to check. Not claimed to fit an unknown lead diameter.",
+    "courtyard_bounds_mm": [
+      -2,
+      -4.5,
+      22,
+      4.5
+    ],
+    "courtyard_size_mm": [
+      24,
+      9
+    ],
+    "courtyard_basis": "1mm reserve beyond supplier nominal body, plus pad coverage; not a manufacturer mechanical tolerance guarantee.",
+    "body_height_nominal_mm": 12,
+    "silkscreen_min_copper_clearance_mm": 0.2414659503298769,
+    "silkscreen_split_near_pads": true,
+    "three_dimensional_model_assigned": false
+  },
+  "footprint": "DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm",
+  "footprint_file_sha256": "dcb71dddc6f0d4a7f745b28195d1a10d2ec85fa4128a6758625ba1a57fb28f96",
+  "native_check": {
+    "native_parser": "KiCad pcbnew 10.0.8",
+    "footprint_loaded": true,
+    "pads": [
+      {
+        "number": "1",
+        "position_mm": [
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          2.4,
+          2.4
+        ],
+        "drill_mm": [
+          1.2,
+          1.2
+        ],
+        "round": true,
+        "plated_through_hole": true
+      },
+      {
+        "number": "2",
+        "position_mm": [
+          20.0,
+          0.0
+        ],
+        "size_mm": [
+          2.4,
+          2.4
+        ],
+        "drill_mm": [
+          1.2,
+          1.2
+        ],
+        "round": true,
+        "plated_through_hole": true
+      }
+    ]
+  },
+  "footprint_assigned": true,
+  "physical_fit_qualified": false,
+  "electrical_design_changed": false,
+  "schematic_modified": true,
+  "schematic_sha256": "fdda917b524ad15146a9a2821c134e1ac529feb53c6552f030048dc609f32a3c",
+  "instance_footprint_cache_synchronized": 2,
+  "next_required_evidence": "Actual part lead diameter, mechanical tolerances and fit before fabrication.",
+  "supersedes": "Earlier Robu item selection and unassigned C101/C102 footprints",
+  "previous_Robu_investigation": {
+    "supplier": "Robu.in",
+    "supplier_url": "https://robu.in/product/2-2uf-400v-dip-polyester-film-capacitor-pitch25mm/",
+    "attempts": [
+      {
+        "source": "https://robu.in/product/2-2uf-400v-dip-polyester-film-capacitor-pitch25mm/",
+        "method": "Web reader",
+        "result": "Product title and storefront shell only; no dimensional table or drawing retrieved"
+      },
+      {
+        "source": "https://robu.in/product/2-2uf-400v-dip-polyester-film-capacitor-pitch25mm/",
+        "method": "Direct public-page request",
+        "result": "HTTP403"
+      },
+      {
+        "source": "https://robu.in/wp-json/wc/store/v1/products?slug=2-2uf-400v-dip-polyester-film-capacitor-pitch25mm",
+        "method": "Public catalogue API request",
+        "result": "HTTP403"
+      },
+      {
+        "source": "https://robu.in/product-category/film-capacitors/",
+        "method": "Indexed supplier category",
+        "result": "Exact selected product title present; no matching dimensional drawing"
+      },
+      {
+        "method": "Focused exact-title and URL searches",
+        "result": "No dimensioned drawing or manufacturer MPN established for the selected supplier item"
+      }
+    ],
+    "other_supplier_comparison": {
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "supplier": "Electronic Spices",
+          "supplier_item": "UM8532A",
+          "url": "https://electronicspices.com/product/2-2%CE%BCf-205j-400v-cl21-metallized-polyester-film-capacitor-pack-of-5pcs",
+          "listed_description": "2.2uF 400V CL21 polyester film",
+          "lead_pitch_mm": 25,
+          "body_length_mm": 30,
+          "body_width_mm": 12,
+          "body_height_mm": 21,
+          "lead_diameter_mm": null,
+          "confidence": "Supplier-listed dimensions for its own item; not verified for Robu item",
+          "note": "Listing title uses205J alongside2.2uF; code and value are inconsistent. Confirm225 marking/2.2uF before procurement. Manufacturer MPN unspecified."
+        },
+        {
+          "supplier": "RoboComp",
+          "supplier_item": "RC-3216",
+          "url": "https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/",
+          "listed_description": "2.2uF 400V225J polyester film",
+          "lead_pitch_mm": 20,
+          "body_length_mm": 22,
+          "body_width_mm": 7,
+          "body_height_mm": 12,
+          "lead_diameter_mm": null,
+          "confidence": "Supplier-listed dimensions for its own item; not verified for Robu item",
+          "note": "Use specifications table22x7x12mm, not generic shipping Dimensions4x2x5cm."
+        }
+      ],
+      "conclusion": "A25mm-pitch version with30x12x21mm body is commercially listed, but2.2uF400V does not define a unique package. Neither supplier establishes Robu manufacturer identity. Leave exact Robu dimensions and footprint unassigned."
+    }
+  },
+  "native_export_comparison": {
+    "all_pin_partitions_unchanged": true,
+    "all_nominal_values_unchanged": true,
+    "other_component_footprints_unchanged": true,
+    "assigned_C101_C102_footprints_match": true,
+    "native_supplier_fields_match": true,
+    "native_ERC_violations": 0,
+    "text_margin_violations": 0,
+    "A4_PDF_pages": 1
+  }
+}

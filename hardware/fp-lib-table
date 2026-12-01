@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "DigiBox")(type "KiCad")(uri "${KIPRJMOD}/DigiBox.pretty")(options "")(descr "Project-specific through-hole footprints checked against manufacturer drawings"))
+)

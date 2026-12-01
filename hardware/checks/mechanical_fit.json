@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-01",
+  "revision": "v1.0",
+  "scope": "Native routing inventory, ground-domain check, reference plug envelopes and provisional enclosure space budget",
+  "source_sha256": {
+    "digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842"
+  },
+  "native_CAD_modified": false,
+  "track_and_via_count": 427,
+  "actual_copper_pours": 4,
+  "rule_areas": 5,
+  "routing_complete": true,
+  "ground_pad_checks": {
+    "GND_PC": 18,
+    "GND_RADIO": 8,
+    "all_PC_ground_pad_copper_left_of_x53_5": true,
+    "all_radio_ground_pad_copper_right_of_x56_5": true,
+    "floating_RX_pair_separate_from_both_grounds": true,
+    "positions": {
+      "GND_RADIO": [
+        {
+          "ref": "C110",
+          "pin": "2",
+          "pad_bbox_mm": [
+            63.5,
+            71.64,
+            64.825,
+            73.44
+          ]
+        },
+        {
+          "ref": "R116",
+          "pin": "2",
+          "pad_bbox_mm": [
+            73.425,
+            68.8,
+            75.175,
+            70.1
+          ]
+        },
+        {
+          "ref": "Q2",
+          "pin": "3",
+          "pad_bbox_mm": [
+            68.0,
+            68.92,
+            70.0,
+            70.92
+          ]
+        },
+        {
+          "ref": "J104",
+          "pin": "3",
+          "pad_bbox_mm": [
+            76.15,
+            5.025,
+            77.85,
+            6.975
+          ]
+        },
+        {
+          "ref": "C3",
+          "pin": "2",
+          "pad_bbox_mm": [
+            76.9,
+            12.6,
+            78.225,
+            14.4
+          ]
+        },
+        {
+          "ref": "J112",
+          "pin": "2",
+          "pad_bbox_mm": [
+            84.65,
+            69.0,
+            86.35,
+            71.0
+          ]
+        },
+        {
+          "ref": "T1",
+          "pin": "8",
+          "pad_bbox_mm": [
+            62.35,
+            32.81,
+            64.35,
+            34.81
+          ]
+        },
+        {
+          "ref": "R101",
+          "pin": "2",
+          "pad_bbox_mm": [
+            69.125,
+            16.3,
+            70.875,
+            17.6
+          ]
+        }
+      ],
+      "GND_PC": [
+        {
+          "ref": "J106",
+          "pin": "1",
+          "pad_bbox_mm": [
+            48.025,
+            12.15,
+            49.975,
+            13.85
+          ]
+        },
+        {
+          "ref": "J2",
+          "pin": "1",
+          "pad_bbox_mm": [
+            15.65,
+            54.65,
+            18.35,
+            57.35
+          ]
+        },
+        {
+          "ref": "J110",
+          "pin": "4",
+          "pad_bbox_mm": [
+            12.65,
+            17.025,
+            14.35,
+            18.975
+          ]
+        },
+        {
+          "ref": "R144",
+          "pin": "2",
+          "pad_bbox_mm": [
+            9.625,
+            67.3,
+            11.375,
+            68.6
+          ]
+        },
+        {
+          "ref": "C4",
+          "pin": "2",
+          "pad_bbox_mm": [
+            10.6,
+            53.775,
+            12.4,
+            55.1
+          ]
+        },
+        {
+          "ref": "R5",
+          "pin": "2",
+          "pad_bbox_mm": [
+            43.625,
+            41.8,
+            45.375,
+            43.1
+          ]
+        },
+        {
+          "ref": "RV1",
+          "pin": "1",
+          "pad_bbox_mm": [
+            39.72,
+            33.22,
+            41.28,
+            34.78
+          ]
+        },
+        {
+          "ref": "J102",
+          "pin": "2",
+          "pad_bbox_mm": [
+            4.0,
+            54.65,
+            6.0,
+            56.35
+          ]
+        },
+        {
+          "ref": "J101",
+          "pin": "3",
+          "pad_bbox_mm": [
+            5.025,
+            41.15,
+            6.975,
+            42.85
+          ]
+        },
+        {
+          "ref": "RV2",
+          "pin": "1",
+          "pad_bbox_mm": [
+            39.72,
+            48.22,
+            41.28,
+            49.78
+          ]
+        },
+        {
+          "ref": "C111",
+          "pin": "2",
+          "pad_bbox_mm": [
+            36.6,
+            56.775,
+            38.4,
+            58.1
+          ]
+        },
+        {
+          "ref": "J111",
+          "pin": "4",
+          "pad_bbox_mm": [
+            36.65,
+            17.025,
+            38.35,
+            18.975
+          ]
+        },
+        {
+          "ref": "J103",
+          "pin": "2",
+          "pad_bbox_mm": [
+            28.65,
+            74.025,
+            30.35,
+            75.975
+          ]
+        },
+        {
+          "ref": "U1",
+          "pin": "2",
+          "pad_bbox_mm": [
+            50.39,
+            71.74,
+            51.99,
+            73.34
+          ]
+        },
+        {
+          "ref": "J1",
+          "pin": "1",
+          "pad_bbox_mm": [
+            4.65,
+            32.65,
+            7.35,
+            35.35
+          ]
+        },
+        {
+          "ref": "T2",
+          "pin": "8",
+          "pad_bbox_mm": [
+            49.65,
+            47.19,
+            51.65,
+            49.19
+          ]
+        },
+        {
+          "ref": "T1",
+          "pin": "4",
+          "pad_bbox_mm": [
+            49.65,
+            25.19,
+            51.65,
+            27.19
+          ]
+        },
+        {
+          "ref": "R111",
+          "pin": "2",
+          "pad_bbox_mm": [
+            29.625,
+            56.8,
+            31.375,
+            58.1
+          ]
+        }
+      ],
+      "Net-(J105-SPK_+)": [
+        {
+          "ref": "JP1",
+          "pin": "1",
+          "pad_bbox_mm": [
+            82.15,
+            33.15,
+            83.85,
+            34.85
+          ]
+        },
+        {
+          "ref": "JP1",
+          "pin": "3",
+          "pad_bbox_mm": [
+            82.15,
+            35.69,
+            83.85,
+            37.39
+          ]
+        },
+        {
+          "ref": "JP1",
+          "pin": "5",
+          "pad_bbox_mm": [
+            82.15,
+            38.23,
+            83.85,
+            39.93
+          ]
+        },
+        {
+          "ref": "J105",
+          "pin": "1",
+          "pad_bbox_mm": [
+            91.65,
+            17.0,
+            93.35,
+            19.0
+          ]
+        }
+      ],
+      "Net-(J105-SPK_-)": [
+        {
+          "ref": "J105",
+          "pin": "2",
+          "pad_bbox_mm": [
+            94.15,
+            17.0,
+            95.85,
+            19.0
+          ]
+        },
+        {
+          "ref": "JP2",
+          "pin": "1",
+          "pad_bbox_mm": [
+            93.15,
+            33.15,
+            94.85,
+            34.85
+          ]
+        },
+        {
+          "ref": "JP2",
+          "pin": "3",
+          "pad_bbox_mm": [
+            93.15,
+            35.69,
+            94.85,
+            37.39
+          ]
+        },
+        {
+          "ref": "JP2",
+          "pin": "5",
+          "pad_bbox_mm": [
+            93.15,
+            38.23,
+            94.85,
+            39.93
+          ]
+        }
+      ]
+    }
+  },
+  "USB": {
+    "pass_through_VBUS_Dminus_GND_shield_nets_match": true,
+    "Dplus_via_J107_matches": true,
+    "CAT_VBUS_separate_from_UART_plus5_and_BAT": true,
+    "VBUS_native_net": "Net-(J110-VBUS)",
+    "VBUS_current_class": [
+      "Power"
+    ],
+    "USB_impedance_qualified": false,
+    "actual_routed_lengths_available": true,
+    "front_selector_harness_space_study": {
+      "PCB_front_edge_from_front_wall_mm": 30,
+      "J107_from_PCB_front_edge_mm": 6.0,
+      "J107_from_front_wall_mm": 36.0,
+      "assumed_selector_contact_depth_from_front_wall_mm": [
+        0,
+        25
+      ],
+      "conditional_Dplus_out_and_back_wire_lower_bound_mm": [
+        22.0,
+        72.0
+      ],
+      "limits": "Conditional straight-line lower bounds for the provisional floorplan; actual switch location, contacts and wire bends unknown. This is extra single-line D+ wiring, not a qualified USB pair."
+    }
+  },
+  "reference_plug_checks": [
+    {
+      "reference": "J1",
+      "reference_family": "VH N-type reference, conservative latch-direction union",
+      "mounted_height_mm": 16.5,
+      "plan_envelope_mm": [
+        0.3,
+        24.13,
+        11.7,
+        35.95
+      ],
+      "envelope_method": "11.82mm nominal housing width;11.4mm conservative depth union versus10.5mm actual nominal assembly depth",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "C101",
+          "gap_mm": 1.775
+        },
+        {
+          "ref": "C102",
+          "gap_mm": 1.851
+        },
+        {
+          "ref": "J110",
+          "gap_mm": 2.205
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J2",
+      "reference_family": "VH N-type reference, conservative latch-direction union",
+      "mounted_height_mm": 16.5,
+      "plan_envelope_mm": [
+        15.05,
+        50.3,
+        26.87,
+        61.7
+      ],
+      "envelope_method": "11.82mm nominal housing width;11.4mm conservative depth union versus10.5mm actual nominal assembly depth",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "C4",
+          "gap_mm": 2.375
+        },
+        {
+          "ref": "R111",
+          "gap_mm": 2.475
+        },
+        {
+          "ref": "C2",
+          "gap_mm": 3.525
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J101",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        3.125,
+        39.025,
+        9.925,
+        49.975
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "J102",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "J1",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "C4",
+          "gap_mm": 3.5427
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J102",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        2.125,
+        52.525,
+        8.925,
+        60.975
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "C4",
+          "gap_mm": 1.4
+        },
+        {
+          "ref": "J101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "JP4",
+          "gap_mm": 2.73
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J103",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        24.025,
+        72.125,
+        37.475,
+        78.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "R110",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "R119",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "JP3",
+          "gap_mm": 1.98
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J104",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        69.025,
+        3.125,
+        79.975,
+        9.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "C3",
+          "gap_mm": 2.4
+        },
+        {
+          "ref": "R101",
+          "gap_mm": 6.1
+        },
+        {
+          "ref": "C1",
+          "gap_mm": 7.3
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J105",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        89.525,
+        15.125,
+        97.975,
+        21.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "C1",
+          "gap_mm": 3.0
+        },
+        {
+          "ref": "H2",
+          "gap_mm": 6.65
+        },
+        {
+          "ref": "JP2",
+          "gap_mm": 10.28
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J106",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        46.125,
+        5.025,
+        52.925,
+        15.975
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "R114",
+          "gap_mm": 1.97
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 3.15
+        },
+        {
+          "ref": "R113",
+          "gap_mm": 4.47
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J107",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        19.025,
+        3.125,
+        37.475,
+        9.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "R113",
+          "gap_mm": 1.87
+        },
+        {
+          "ref": "R114",
+          "gap_mm": 4.37
+        },
+        {
+          "ref": "J111",
+          "gap_mm": 5.2
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J110",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        3.025,
+        15.125,
+        18.975,
+        21.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "J1",
+          "gap_mm": 1.68
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "J107",
+          "gap_mm": 5.2002
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J111",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        27.025,
+        15.125,
+        42.975,
+        21.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "R114",
+          "gap_mm": 2.15
+        },
+        {
+          "ref": "C101",
+          "gap_mm": 2.55
+        },
+        {
+          "ref": "R1",
+          "gap_mm": 2.6
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    },
+    {
+      "reference": "J112",
+      "reference_family": "XH top-entry reference",
+      "mounted_height_mm": 9.8,
+      "plan_envelope_mm": [
+        80.025,
+        67.125,
+        88.475,
+        73.925
+      ],
+      "envelope_method": "Existing reference header courtyard retained as conservative mated plan reserve; manufacturer assembly height9.8mm",
+      "neighbor_courtyard_overlaps": [],
+      "nearest_courtyards": [
+        {
+          "ref": "H4",
+          "gap_mm": 3.05
+        },
+        {
+          "ref": "R116",
+          "gap_mm": 4.57
+        },
+        {
+          "ref": "Q2",
+          "gap_mm": 8.25
+        }
+      ],
+      "purchased_plug_fit_verified": false
+    }
+  ],
+  "complete_mated_plug_or_enclosure_3D_models_present": false,
+  "enclosure": {
+    "user_selected_enclosure": false,
+    "mounting_pattern_mm": [
+      90,
+      70
+    ],
+    "PCB_only": {
+      "usable_bay_width_depth_mm": [
+        110,
+        90
+      ],
+      "per_side_board_allowance_mm": 5,
+      "floor_to_PCB_underside_mm": 6,
+      "board_mm": 1.6,
+      "highest_reference_mated_header_above_board_mm": 16.5,
+      "wire_exit_allowance_mm": 10,
+      "roof_margin_mm": 3,
+      "height_budget_mm": 37.1,
+      "rounded_usable_internal_height_mm": 40
+    },
+    "whole_box_provisional": {
+      "usable_internal_width_depth_height_mm": [
+        180,
+        140,
+        50
+      ],
+      "PCB_bay_mm": [
+        110,
+        90
+      ],
+      "side_accessory_bay_width_depth_mm": [
+        70,
+        90
+      ],
+      "front_panel_hardware_strip_depth_mm": 25,
+      "rear_panel_hardware_strip_depth_mm": 25,
+      "module_packing_verified": false,
+      "limits": "Space budget only; actual hub/UART/soundcard/battery dimensions and panel part rear projections remain to lay out before enclosure purchase.",
+      "floorplan_mm": {
+        "coordinate_origin": "Inside front-left corner; x across width, y toward rear",
+        "PCB_rectangle": [
+          5,
+          30,
+          105,
+          110
+        ],
+        "PCB_bay": [
+          0,
+          25,
+          110,
+          115
+        ],
+        "accessory_bay": [
+          110,
+          25,
+          180,
+          115
+        ],
+        "front_hardware_strip": [
+          0,
+          0,
+          180,
+          25
+        ],
+        "rear_hardware_strip": [
+          0,
+          115,
+          180,
+          140
+        ],
+        "PCB_mount_centres": [
+          [
+            10,
+            35
+          ],
+          [
+            100,
+            35
+          ],
+          [
+            10,
+            105
+          ],
+          [
+            100,
+            105
+          ]
+        ]
+      }
+    }
+  },
+  "ground_fill_intent": {
+    "B_Cu": "Separate GND_PC and GND_RADIO zones within their domains; reference-plane anti-pad/crossover gaps recorded in pcb_routing.json",
+    "F_Cu": "Optional same-domain connected ground fill after tracks; no floating islands or cross-barrier copper",
+    "avoid": "No bond of RX speaker return to either plane; no copper across 3mm separation or screw reserves",
+    "not_implemented": false
+  },
+  "limits": [
+    "Routed copper has a separate native DRC and routing audit; this report checks mechanical reference envelopes only",
+    "Reference envelopes do not certify generic purchased plugs, grip force, cable bends or tolerance stackups",
+    "Enclosure and full module packing unqualified; dimensions are usable internal allowances, not external box dimensions",
+    "CAT D+-only external selector remains a known discontinuity requiring complete-harness USB testing"
+  ]
+}

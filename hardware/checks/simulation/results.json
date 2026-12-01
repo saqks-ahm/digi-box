@@ -1,0 +1,1553 @@
+{
+  "schematic_sha256": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+  "netlist_sha256": "3366d141ec394dcfae9469a5030b0b172b337092256e347d6234dd64220c3625",
+  "simulator_library": "C:\\Program Files\\KiCad\\10.0\\bin\\ngspice.dll",
+  "simulator_version": [
+    "stderr Warning: can't find the initialization file spinit.",
+    "stdout ******",
+    "stdout ** ngspice-46 shared library",
+    "stdout ** Creation Date: Oct 29 2026   04:58:07",
+    "stdout ******",
+    "stdout ******",
+    "stdout ** ngspice-46 : Circuit level simulation program",
+    "stdout ** Compiled with KLU Direct Linear Solver",
+    "stdout ** The U. C. Berkeley CAD Group",
+    "stdout ** Copyright 1985-1994, Regents of the University of California.",
+    "stdout ** Copyright 2001-2025, The ngspice team.",
+    "stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html",
+    "stdout ** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html",
+    "stdout ** Creation Date: Oct 29 2026   04:58:07",
+    "stdout ******"
+  ],
+  "model_basis": "Ideal passives/transformers; generic BJT/LED equations and behavioral CTR. Not manufacturer simulation models.",
+  "defaults": {
+    "ptt": {
+      "USB_V": 5,
+      "logic_V": 0,
+      "polarity": "normal active-LOW",
+      "battery_V": 3.7,
+      "CTR_ratio": 0.1,
+      "external_pullup_V": 5,
+      "external_pullup_ohms": 1000,
+      "mode": "PTT",
+      "temperature_C": 25
+    },
+    "tx": {
+      "source_ohms_each_channel": 100,
+      "left_AC_V": 1,
+      "right_AC_V": 1,
+      "channels_in_phase": true
+    },
+    "rx": {
+      "differential_source_AC_V": 1,
+      "differential_source_ohms": 8,
+      "JP4": "open"
+    }
+  },
+  "ptt_cases": [
+    {
+      "case": "asserted_LOW",
+      "status": "info",
+      "parameters": {},
+      "usb_current_mA": 16.49489723724069,
+      "uart_source_mA": -1.3812989688700033,
+      "PCB_plus_UART_output_current_mA": 15.113598268370687,
+      "opto_led_mA": 13.754356259013111,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.31130328048492045,
+      "battery_current_mA": 1.2699335196148382,
+      "ptt_voltage_V": 0.019436567250433967,
+      "ptt_sink_mA": 4.980563432749566
+    },
+    {
+      "case": "asserted_LOW_limit",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6
+      },
+      "usb_current_mA": 16.258067005620155,
+      "uart_source_mA": -0.9455974778802556,
+      "PCB_plus_UART_output_current_mA": 15.3124695277399,
+      "opto_led_mA": 13.743221893476987,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.3110012521876111,
+      "battery_current_mA": 1.2698700780896834,
+      "ptt_voltage_V": 0.019437184017381814,
+      "ptt_sink_mA": 4.980562815982618
+    },
+    {
+      "case": "idle_HIGH_3V3",
+      "status": "info",
+      "parameters": {
+        "logic": 3.3
+      },
+      "usb_current_mA": 1.410149289989419,
+      "uart_source_mA": 0.012861101822636556,
+      "PCB_plus_UART_output_current_mA": 1.4230103918120556,
+      "opto_led_mA": 4.815231724065671e-09,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 1.0079396206563729e-10,
+      "battery_current_mA": 4.181523071377289e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "idle_HIGH_limit",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2
+      },
+      "usb_current_mA": 1.41450227811668,
+      "uart_source_mA": 0.001978630734811304,
+      "PCB_plus_UART_output_current_mA": 1.4164809088514914,
+      "opto_led_mA": 4.8082641937007125e-09,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 1.0072932904447995e-10,
+      "battery_current_mA": 4.180826318349293e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "mode_OFF_asserted",
+      "status": "info",
+      "parameters": {
+        "logic": 0,
+        "mode_r": 1000000000000.0
+      },
+      "usb_current_mA": 2.435821095374661,
+      "uart_source_mA": -1.386539889460422,
+      "PCB_plus_UART_output_current_mA": 1.0492812059142387,
+      "opto_led_mA": 4.794081044892066e-09,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 1.0059729438349763e-10,
+      "battery_current_mA": 4.1794080034857316e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "command_disconnected",
+      "status": "info",
+      "parameters": {
+        "logic": 5,
+        "rcommand": 1000000000000.0
+      },
+      "usb_current_mA": 1.4152937292951977,
+      "uart_source_mA": 2.999999692738505e-09,
+      "PCB_plus_UART_output_current_mA": 1.4152937322951975,
+      "opto_led_mA": 4.812112555898128e-09,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 1.007649977347036e-10,
+      "battery_current_mA": 4.181211154564339e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "reset_weak_pullup_assumed_200k",
+      "status": "info",
+      "parameters": {
+        "logic": 5,
+        "rcommand": 200000
+      },
+      "usb_current_mA": 1.411308078701957,
+      "uart_source_mA": 0.009964129455343498,
+      "PCB_plus_UART_output_current_mA": 1.4212722081573004,
+      "opto_led_mA": 4.813851359438268e-09,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 1.0078117645972994e-10,
+      "battery_current_mA": 4.1813850349162315e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "battery_forced_zero_volts",
+      "status": "info",
+      "parameters": {
+        "battery": 0
+      },
+      "usb_current_mA": 16.49480770066311,
+      "uart_source_mA": -1.38129593579385,
+      "PCB_plus_UART_output_current_mA": 15.113511764869262,
+      "opto_led_mA": 13.754272596846807,
+      "green_led_mA": 0.3041826026699113,
+      "red_led_mA": 0.311301216656784,
+      "battery_current_mA": -5.0014697562230343e-17,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "USB_low_asserted",
+      "status": "info",
+      "parameters": {
+        "usb": 4.35,
+        "logic": 0.6
+      },
+      "usb_current_mA": 13.465690888930116,
+      "uart_source_mA": -0.7059587957201074,
+      "PCB_plus_UART_output_current_mA": 12.759732093210008,
+      "opto_led_mA": 11.387478506899306,
+      "green_led_mA": 0.24039198951500093,
+      "red_led_mA": 0.24713987888644878,
+      "battery_current_mA": 1.1387478511649123,
+      "ptt_voltage_V": 0.020836939270885035,
+      "ptt_sink_mA": 4.979163060729115
+    },
+    {
+      "case": "idle_HIGH_5V_IO",
+      "status": "info",
+      "parameters": {
+        "usb": 5.25,
+        "logic": 5
+      },
+      "usb_current_mA": 1.4839736065071167,
+      "uart_source_mA": 0.028690149520116393,
+      "PCB_plus_UART_output_current_mA": 1.5126637560272331,
+      "opto_led_mA": 5.058320651098211e-09,
+      "green_led_mA": 0.32878298188767047,
+      "red_led_mA": 1.0300206937374767e-10,
+      "battery_current_mA": 4.205831963783974e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "USB_5V25_asserted",
+      "status": "info",
+      "parameters": {
+        "usb": 5.25,
+        "logic": 0
+      },
+      "usb_current_mA": 17.570017402224934,
+      "uart_source_mA": -1.4750417037083565,
+      "PCB_plus_UART_output_current_mA": 16.094975698516578,
+      "opto_led_mA": 14.661097909133225,
+      "green_led_mA": 0.32878298188767047,
+      "red_led_mA": 0.33590388409382055,
+      "battery_current_mA": 1.2747953272066042,
+      "ptt_voltage_V": 0.019389459185019553,
+      "ptt_sink_mA": 4.980610540814981
+    },
+    {
+      "case": "USB_5V5_stress_only",
+      "status": "info",
+      "parameters": {
+        "usb": 5.5,
+        "logic": 0
+      },
+      "usb_current_mA": 18.645983051811402,
+      "uart_source_mA": -1.568875722262985,
+      "PCB_plus_UART_output_current_mA": 17.07710732954842,
+      "opto_led_mA": 15.568587265547107,
+      "green_led_mA": 0.35341179600594,
+      "red_led_mA": 0.3605326140298204,
+      "battery_current_mA": 1.2791252901701786,
+      "ptt_voltage_V": 0.019347764555680214,
+      "ptt_sink_mA": 4.98065223544432
+    },
+    {
+      "case": "battery_3.2_CTR_0.01_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.01,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897199338208,
+      "uart_source_mA": -1.3812989675926262,
+      "PCB_plus_UART_output_current_mA": 15.11359823174558,
+      "opto_led_mA": 13.754356225274378,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130327957264137,
+      "battery_current_mA": 0.13754356444994087,
+      "ptt_voltage_V": 0.1046558383457139,
+      "ptt_sink_mA": 4.895344161654286
+    },
+    {
+      "case": "battery_3.2_CTR_0.01_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.01,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49480770066311,
+      "uart_source_mA": -1.38129593579385,
+      "PCB_plus_UART_output_current_mA": 15.113511764869262,
+      "opto_led_mA": 13.754272596846807,
+      "green_led_mA": 0.3041826026699113,
+      "red_led_mA": 0.311301216656784,
+      "battery_current_mA": 0.1375427281584177,
+      "ptt_voltage_V": 3.2729500982571267,
+      "ptt_sink_mA": 6.908199606971493
+    },
+    {
+      "case": "battery_3.2_CTR_0.03_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.03,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897236850765,
+      "uart_source_mA": -1.3812989688700823,
+      "PCB_plus_UART_output_current_mA": 15.113598267980683,
+      "opto_led_mA": 13.754356259015388,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804849837,
+      "battery_current_mA": 0.41263068935530023,
+      "ptt_voltage_V": 0.04049887652385742,
+      "ptt_sink_mA": 4.959501123476143
+    },
+    {
+      "case": "battery_3.2_CTR_0.03_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.03,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723655144,
+      "uart_source_mA": -1.3812989688701325,
+      "PCB_plus_UART_output_current_mA": 15.11359826768131,
+      "opto_led_mA": 13.754356259017053,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804850328,
+      "battery_current_mA": 0.412630689326312,
+      "ptt_voltage_V": 0.08826316875537543,
+      "ptt_sink_mA": 19.6469473249785
+    },
+    {
+      "case": "battery_3.2_CTR_0.1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897237396124,
+      "uart_source_mA": -1.3812989688699917,
+      "PCB_plus_UART_output_current_mA": 15.113598268526134,
+      "opto_led_mA": 13.754356259012058,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.311303280484895,
+      "battery_current_mA": 1.057957535154804,
+      "ptt_voltage_V": 0.021845542197964196,
+      "ptt_sink_mA": 4.978154457802036
+    },
+    {
+      "case": "battery_3.2_CTR_0.1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 0.1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.494897236996433,
+      "uart_source_mA": -1.381298968870045,
+      "PCB_plus_UART_output_current_mA": 15.11359826812639,
+      "opto_led_mA": 13.754356259014555,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.31130328048496037,
+      "battery_current_mA": 1.048550635184109,
+      "ptt_voltage_V": 0.048767545159789094,
+      "ptt_sink_mA": 19.804929819360844
+    },
+    {
+      "case": "battery_3.2_CTR_1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897236960902,
+      "uart_source_mA": -1.3812989688700785,
+      "PCB_plus_UART_output_current_mA": 15.113598268090824,
+      "opto_led_mA": 13.754356259014722,
+      "green_led_mA": 0.3041826026699194,
+      "red_led_mA": 0.31130328048496625,
+      "battery_current_mA": 1.1200878303827544,
+      "ptt_voltage_V": 0.02105883237948525,
+      "ptt_sink_mA": 4.978941167620515
+    },
+    {
+      "case": "battery_3.2_CTR_1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.2,
+        "ctr": 1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723701508,
+      "uart_source_mA": -1.381298968870063,
+      "PCB_plus_UART_output_current_mA": 15.113598268145019,
+      "opto_led_mA": 13.754356259014443,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130328048495715,
+      "battery_current_mA": 1.1103459179581943,
+      "ptt_voltage_V": 0.04717193939935793,
+      "ptt_sink_mA": 19.81131224240257
+    },
+    {
+      "case": "battery_3.7_CTR_0.01_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.01,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897199338208,
+      "uart_source_mA": -1.3812989675926262,
+      "PCB_plus_UART_output_current_mA": 15.11359823174558,
+      "opto_led_mA": 13.754356225274378,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130327957264137,
+      "battery_current_mA": 0.13754356494994086,
+      "ptt_voltage_V": 0.10465583766966446,
+      "ptt_sink_mA": 4.8953441623303355
+    },
+    {
+      "case": "battery_3.7_CTR_0.01_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.01,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49480770066311,
+      "uart_source_mA": -1.38129593579385,
+      "PCB_plus_UART_output_current_mA": 15.113511764869262,
+      "opto_led_mA": 13.754272596846807,
+      "green_led_mA": 0.3041826026699113,
+      "red_led_mA": 0.311301216656784,
+      "battery_current_mA": 0.13754272865841768,
+      "ptt_voltage_V": 3.2729500860845633,
+      "ptt_sink_mA": 6.908199655661747
+    },
+    {
+      "case": "battery_3.7_CTR_0.03_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.03,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897236850765,
+      "uart_source_mA": -1.3812989688700823,
+      "PCB_plus_UART_output_current_mA": 15.113598267980683,
+      "opto_led_mA": 13.754356259015388,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804849837,
+      "battery_current_mA": 0.4126306898553002,
+      "ptt_voltage_V": 0.0404988764910148,
+      "ptt_sink_mA": 4.959501123508986
+    },
+    {
+      "case": "battery_3.7_CTR_0.03_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.03,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723655144,
+      "uart_source_mA": -1.3812989688701325,
+      "PCB_plus_UART_output_current_mA": 15.11359826768131,
+      "opto_led_mA": 13.754356259017053,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804850328,
+      "battery_current_mA": 0.412630689826312,
+      "ptt_voltage_V": 0.0882631686688704,
+      "ptt_sink_mA": 19.64694732532452
+    },
+    {
+      "case": "battery_3.7_CTR_0.1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.49489723724069,
+      "uart_source_mA": -1.3812989688700033,
+      "PCB_plus_UART_output_current_mA": 15.113598268370687,
+      "opto_led_mA": 13.754356259013111,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.31130328048492045,
+      "battery_current_mA": 1.2699335196148382,
+      "ptt_voltage_V": 0.019436567250433967,
+      "ptt_sink_mA": 4.980563432749566
+    },
+    {
+      "case": "battery_3.7_CTR_0.1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 0.1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723724069,
+      "uart_source_mA": -1.3812989688700033,
+      "PCB_plus_UART_output_current_mA": 15.113598268370687,
+      "opto_led_mA": 13.754356259013111,
+      "green_led_mA": 0.30418260266991953,
+      "red_led_mA": 0.31130328048492045,
+      "battery_current_mA": 1.261195975769215,
+      "ptt_voltage_V": 0.04380391270260153,
+      "ptt_sink_mA": 19.824784349189592
+    },
+    {
+      "case": "battery_3.7_CTR_1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897236971564,
+      "uart_source_mA": -1.3812989688700568,
+      "PCB_plus_UART_output_current_mA": 15.113598268101509,
+      "opto_led_mA": 13.7543562590145,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130328048496486,
+      "battery_current_mA": 1.3445616419761608,
+      "ptt_voltage_V": 0.01874602651498114,
+      "ptt_sink_mA": 4.9812539734850185
+    },
+    {
+      "case": "battery_3.7_CTR_1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 3.7,
+        "ctr": 1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723709236,
+      "uart_source_mA": -1.3812989688700354,
+      "PCB_plus_UART_output_current_mA": 15.113598268222326,
+      "opto_led_mA": 13.754356259013834,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130328048494454,
+      "battery_current_mA": 1.335534036862207,
+      "ptt_voltage_V": 0.04236564156134914,
+      "ptt_sink_mA": 19.830537433754603
+    },
+    {
+      "case": "battery_4.2_CTR_0.01_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.01,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897199338208,
+      "uart_source_mA": -1.3812989675926262,
+      "PCB_plus_UART_output_current_mA": 15.11359823174558,
+      "opto_led_mA": 13.754356225274378,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130327957264137,
+      "battery_current_mA": 0.13754356544994087,
+      "ptt_voltage_V": 0.10465583699357595,
+      "ptt_sink_mA": 4.895344163006424
+    },
+    {
+      "case": "battery_4.2_CTR_0.01_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.01,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49480770066311,
+      "uart_source_mA": -1.38129593579385,
+      "PCB_plus_UART_output_current_mA": 15.113511764869262,
+      "opto_led_mA": 13.754272596846807,
+      "green_led_mA": 0.3041826026699113,
+      "red_led_mA": 0.311301216656784,
+      "battery_current_mA": 0.1375427291584177,
+      "ptt_voltage_V": 3.272950073911062,
+      "ptt_sink_mA": 6.908199704355752
+    },
+    {
+      "case": "battery_4.2_CTR_0.03_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.03,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.49489723655144,
+      "uart_source_mA": -1.3812989688701325,
+      "PCB_plus_UART_output_current_mA": 15.11359826768131,
+      "opto_led_mA": 13.754356259017053,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804850328,
+      "battery_current_mA": 0.41263069035535016,
+      "ptt_voltage_V": 0.04049887665464613,
+      "ptt_sink_mA": 4.959501123345354
+    },
+    {
+      "case": "battery_4.2_CTR_0.03_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.03,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49480770066311,
+      "uart_source_mA": -1.38129593579385,
+      "PCB_plus_UART_output_current_mA": 15.113511764869262,
+      "opto_led_mA": 13.754272596846807,
+      "green_led_mA": 0.3041826026699113,
+      "red_led_mA": 0.311301216656784,
+      "battery_current_mA": 0.41262818046120914,
+      "ptt_voltage_V": 0.0882632060714279,
+      "ptt_sink_mA": 19.64694717571429
+    },
+    {
+      "case": "battery_4.2_CTR_0.1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897236850765,
+      "uart_source_mA": -1.3812989688700823,
+      "PCB_plus_UART_output_current_mA": 15.113598267980683,
+      "opto_led_mA": 13.754356259015388,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.3113032804849837,
+      "battery_current_mA": 1.3754356263527934,
+      "ptt_voltage_V": 0.018479390897861214,
+      "ptt_sink_mA": 4.981520609102139
+    },
+    {
+      "case": "battery_4.2_CTR_0.1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 0.1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723681346,
+      "uart_source_mA": -1.381298968870092,
+      "PCB_plus_UART_output_current_mA": 15.113598267943372,
+      "opto_led_mA": 13.754356259015498,
+      "green_led_mA": 0.3041826026699195,
+      "red_led_mA": 0.31130328048499006,
+      "battery_current_mA": 1.375435626332961,
+      "ptt_voltage_V": 0.0416435825292778,
+      "ptt_sink_mA": 19.83342566988289
+    },
+    {
+      "case": "battery_4.2_CTR_1_load_5mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 1,
+        "rload": 1000
+      },
+      "usb_current_mA": 16.494897237385466,
+      "uart_source_mA": -1.3812989688699784,
+      "PCB_plus_UART_output_current_mA": 15.113598268515489,
+      "opto_led_mA": 13.754356259012113,
+      "green_led_mA": 0.3041826026699194,
+      "red_led_mA": 0.3113032804848967,
+      "battery_current_mA": 1.5691675499355795,
+      "ptt_voltage_V": 0.017017044256297964,
+      "ptt_sink_mA": 4.982982955743702
+    },
+    {
+      "case": "battery_4.2_CTR_1_load_20mA",
+      "status": "info",
+      "parameters": {
+        "battery": 4.2,
+        "ctr": 1,
+        "rload": 250
+      },
+      "usb_current_mA": 16.49489723701553,
+      "uart_source_mA": -1.381298968870057,
+      "PCB_plus_UART_output_current_mA": 15.113598268145473,
+      "opto_led_mA": 13.754356259014388,
+      "green_led_mA": 0.3041826026699194,
+      "red_led_mA": 0.31130328048495687,
+      "battery_current_mA": 1.5607527588095693,
+      "ptt_voltage_V": 0.038670150548906435,
+      "ptt_sink_mA": 19.845319397804374
+    },
+    {
+      "case": "logic_0.6_USB_4.35_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 4.35,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 13.489685175114044,
+      "uart_source_mA": -0.611731421827244,
+      "PCB_plus_UART_output_current_mA": 12.8779537532868,
+      "opto_led_mA": 11.431630080947219,
+      "green_led_mA": 0.2568708165821002,
+      "red_led_mA": 0.26177260571287303,
+      "battery_current_mA": 1.14316300846013,
+      "ptt_voltage_V": 0.016371115447388673,
+      "ptt_sink_mA": 4.983628884552611
+    },
+    {
+      "case": "logic_0.6_USB_4.35_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 4.35,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 13.440147540881549,
+      "uart_source_mA": -0.6887335172223175,
+      "PCB_plus_UART_output_current_mA": 12.751414023659231,
+      "opto_led_mA": 11.374599098700255,
+      "green_led_mA": 0.24039198951500093,
+      "red_led_mA": 0.24679100288701156,
+      "battery_current_mA": 1.1374599103478578,
+      "ptt_voltage_V": 0.020852054359869254,
+      "ptt_sink_mA": 4.979147945640131
+    },
+    {
+      "case": "logic_0.6_USB_4.35_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 4.35,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 13.409788082349936,
+      "uart_source_mA": -0.7611055460756688,
+      "PCB_plus_UART_output_current_mA": 12.648682536274267,
+      "opto_led_mA": 11.33597475732051,
+      "green_led_mA": 0.22565480245529865,
+      "red_led_mA": 0.23346476794601972,
+      "battery_current_mA": 1.133597476313831,
+      "ptt_voltage_V": 0.024931788657732712,
+      "ptt_sink_mA": 4.9750682113422675
+    },
+    {
+      "case": "logic_0.6_USB_5.25_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 5.25,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 17.36769673547951,
+      "uart_source_mA": -0.94043511342079,
+      "PCB_plus_UART_output_current_mA": 16.42726162205872,
+      "opto_led_mA": 14.70643501505242,
+      "green_led_mA": 0.345677660535054,
+      "red_led_mA": 0.3506845212110393,
+      "battery_current_mA": 1.2326402963332845,
+      "ptt_voltage_V": 0.015594388175089291,
+      "ptt_sink_mA": 4.9844056118249105
+    },
+    {
+      "case": "logic_0.6_USB_5.25_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 5.25,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 17.304670038021644,
+      "uart_source_mA": -1.0164992086174607,
+      "PCB_plus_UART_output_current_mA": 16.288170829404184,
+      "opto_led_mA": 14.638110850103804,
+      "green_led_mA": 0.32878298188767047,
+      "red_led_mA": 0.3352801240021067,
+      "battery_current_mA": 1.2746790818935518,
+      "ptt_voltage_V": 0.01939058191668419,
+      "ptt_sink_mA": 4.980609418083316
+    },
+    {
+      "case": "logic_0.6_USB_5.25_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 0.6,
+        "usb": 5.25,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 17.262187241823117,
+      "uart_source_mA": -1.0884796322443435,
+      "PCB_plus_UART_output_current_mA": 16.173707609578774,
+      "opto_led_mA": 14.58882243183468,
+      "green_led_mA": 0.3136228782218682,
+      "red_led_mA": 0.3215239300866794,
+      "battery_current_mA": 1.3148347086288785,
+      "ptt_voltage_V": 0.02270265171532898,
+      "ptt_sink_mA": 4.977297348284671
+    },
+    {
+      "case": "logic_2.2_USB_4.35_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 4.35,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.2197279659686875,
+      "uart_source_mA": 0.004757114311360056,
+      "PCB_plus_UART_output_current_mA": 1.2244850802800475,
+      "opto_led_mA": 3.732968998875766e-09,
+      "green_led_mA": 0.2568708165821002,
+      "red_led_mA": 3.1661844257513393e-10,
+      "battery_current_mA": 4.073296800193357e-09,
+      "ptt_voltage_V": 4.99999999,
+      "ptt_sink_mA": 9.99999993922529e-09
+    },
+    {
+      "case": "logic_2.2_USB_4.35_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 4.35,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.2032491391340785,
+      "uart_source_mA": 0.004757114311360056,
+      "PCB_plus_UART_output_current_mA": 1.2080062534454385,
+      "opto_led_mA": 4.160977533443974e-09,
+      "green_led_mA": 0.24039198951500093,
+      "red_led_mA": 9.433725467467013e-11,
+      "battery_current_mA": 4.1160976531133084e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "logic_2.2_USB_4.35_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 4.35,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.1885119767600265,
+      "uart_source_mA": 0.004757114311360056,
+      "PCB_plus_UART_output_current_mA": 1.1932690910713866,
+      "opto_led_mA": 2.6828621872534743e-08,
+      "green_led_mA": 0.22565480245529865,
+      "red_led_mA": 3.302032397511923e-11,
+      "battery_current_mA": 6.382862023943061e-09,
+      "ptt_voltage_V": 4.999999967554886,
+      "ptt_sink_mA": 3.244511415090301e-08
+    },
+    {
+      "case": "logic_2.2_USB_5.25_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 5.25,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.509526338613898,
+      "uart_source_mA": 0.0012381528904370498,
+      "PCB_plus_UART_output_current_mA": 1.510764491504335,
+      "opto_led_mA": 4.627729757578303e-09,
+      "green_led_mA": 0.345677660535054,
+      "red_led_mA": 3.2587611498158254e-10,
+      "battery_current_mA": 4.162772874972003e-09,
+      "ptt_voltage_V": 4.99999999,
+      "ptt_sink_mA": 9.99999993922529e-09
+    },
+    {
+      "case": "logic_2.2_USB_5.25_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 5.25,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.4926316601998035,
+      "uart_source_mA": 0.0012381528904370498,
+      "PCB_plus_UART_output_current_mA": 1.4938698130902406,
+      "opto_led_mA": 5.057705285157311e-09,
+      "green_led_mA": 0.32878298188767047,
+      "red_led_mA": 1.0299667507762677e-10,
+      "battery_current_mA": 4.205770427190635e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "logic_2.2_USB_5.25_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 2.2,
+        "usb": 5.25,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.477471581875596,
+      "uart_source_mA": 0.001238152435689699,
+      "PCB_plus_UART_output_current_mA": 1.4787097343112856,
+      "opto_led_mA": 2.7987654663420862e-08,
+      "green_led_mA": 0.3136228782218682,
+      "red_led_mA": 3.411571719569295e-11,
+      "battery_current_mA": 6.498765301617652e-09,
+      "ptt_voltage_V": 4.999999967554885,
+      "ptt_sink_mA": 3.244511503908143e-08
+    },
+    {
+      "case": "logic_3.2_USB_4.35_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 4.35,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.2158180088379276,
+      "uart_source_mA": 0.01465049081161851,
+      "PCB_plus_UART_output_current_mA": 1.230468499649546,
+      "opto_led_mA": 3.741729313074816e-09,
+      "green_led_mA": 0.2568708165821002,
+      "red_led_mA": 3.167204942755575e-10,
+      "battery_current_mA": 4.074172831602575e-09,
+      "ptt_voltage_V": 4.99999999,
+      "ptt_sink_mA": 9.99999993922529e-09
+    },
+    {
+      "case": "logic_3.2_USB_4.35_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 4.35,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.199339182003322,
+      "uart_source_mA": 0.01465049081161851,
+      "PCB_plus_UART_output_current_mA": 1.2139896728149404,
+      "opto_led_mA": 4.170212233895485e-09,
+      "green_led_mA": 0.24039198951500088,
+      "red_led_mA": 9.443415910359576e-11,
+      "battery_current_mA": 4.1170211231471935e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "logic_3.2_USB_4.35_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 4.35,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.1846020196227907,
+      "uart_source_mA": 0.01465049081161851,
+      "PCB_plus_UART_output_current_mA": 1.1992525104344092,
+      "opto_led_mA": 2.6825318743463578e-08,
+      "green_led_mA": 0.22565480245529865,
+      "red_led_mA": 3.301717302339746e-11,
+      "battery_current_mA": 6.382531711039975e-09,
+      "ptt_voltage_V": 4.999999967554886,
+      "ptt_sink_mA": 3.244511415090301e-08
+    },
+    {
+      "case": "logic_3.2_USB_5.25_temp_-40_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 5.25,
+        "temperature": -40,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.505616381483201,
+      "uart_source_mA": 0.011131529390695505,
+      "PCB_plus_UART_output_current_mA": 1.5167479108738966,
+      "opto_led_mA": 4.63199512366079e-09,
+      "green_led_mA": 0.345677660535054,
+      "red_led_mA": 3.2591527254766104e-10,
+      "battery_current_mA": 4.163199411575048e-09,
+      "ptt_voltage_V": 4.99999999,
+      "ptt_sink_mA": 9.99999993922529e-09
+    },
+    {
+      "case": "logic_3.2_USB_5.25_temp_25_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 5.25,
+        "temperature": 25,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.4887217030691031,
+      "uart_source_mA": 0.011131529390695505,
+      "PCB_plus_UART_output_current_mA": 1.4998532324597986,
+      "opto_led_mA": 5.052115803148754e-09,
+      "green_led_mA": 0.32878298188767047,
+      "red_led_mA": 1.0294685937051185e-10,
+      "battery_current_mA": 4.205211478996599e-09,
+      "ptt_voltage_V": 4.999999989990691,
+      "ptt_sink_mA": 1.0009308937242167e-08
+    },
+    {
+      "case": "logic_3.2_USB_5.25_temp_85_tolerance",
+      "status": "info",
+      "parameters": {
+        "logic": 3.2,
+        "usb": 5.25,
+        "temperature": 85,
+        "rbscale": 1.01,
+        "rbescale": 0.99,
+        "rrefscale": 1.01,
+        "rdrivescale": 1.01,
+        "bfpc": 100,
+        "bfpnp": 100
+      },
+      "usb_current_mA": 1.473561624355597,
+      "uart_source_mA": 0.011131529390695505,
+      "PCB_plus_UART_output_current_mA": 1.4846931537462924,
+      "opto_led_mA": 2.798850683563728e-08,
+      "green_led_mA": 0.3136228782218682,
+      "red_led_mA": 3.411651100515556e-11,
+      "battery_current_mA": 6.4988505188382554e-09,
+      "ptt_voltage_V": 4.999999967554885,
+      "ptt_sink_mA": 3.244511503908143e-08
+    }
+  ],
+  "audio_cases": [
+    {
+      "case": "tx_TX_pot50_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 0.5,
+      "range": "TX",
+      "gain_dB": {
+        "200": -22.45978123600012,
+        "500": -22.453519093327728,
+        "1500": -22.452541228882378,
+        "2500": -22.452624916249675,
+        "3000": -22.452726301991277
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.07540027651457173
+    },
+    {
+      "case": "tx_TX_pot100_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 1,
+      "range": "TX",
+      "gain_dB": {
+        "200": -6.980266106910043,
+        "500": -6.865866215626222,
+        "1500": -6.846246353753001,
+        "2500": -6.8447465870145585,
+        "3000": -6.844528494716599
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.4546609785453622
+    },
+    {
+      "case": "tx_TX_pot50_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 0.5,
+      "range": "TX",
+      "gain_dB": {
+        "200": -20.776828911655784,
+        "500": -20.77343944172656,
+        "1500": -20.77298732021184,
+        "2500": -20.773189535246065,
+        "3000": -20.773352363360498
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.09148515621460429
+    },
+    {
+      "case": "tx_TX_pot100_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 1,
+      "range": "TX",
+      "gain_dB": {
+        "200": -5.852875904133138,
+        "500": -5.763283227197848,
+        "1500": -5.747979116810392,
+        "2500": -5.74684727027318,
+        "3000": -5.7467038304916995
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.5159421916511374
+    },
+    {
+      "case": "rx_SENSITIVE_pot50_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 0.5,
+      "range": "SENSITIVE",
+      "gain_dB": {
+        "200": -12.981036638657876,
+        "500": -12.92087690041125,
+        "1500": -12.911089366760324,
+        "2500": -12.911240593734702,
+        "3000": -12.911769035553172
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.22617548572479576
+    },
+    {
+      "case": "rx_NORMAL_pot50_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 0.5,
+      "range": "NORMAL",
+      "gain_dB": {
+        "200": -25.38709954205543,
+        "500": -25.382818262057228,
+        "1500": -25.38259157383181,
+        "2500": -25.38354745662805,
+        "3000": -25.38423491533364
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.05381092050905474
+    },
+    {
+      "case": "rx_STRONG_pot50_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 0.5,
+      "range": "STRONG",
+      "gain_dB": {
+        "200": -37.02421909546166,
+        "500": -37.02309796975115,
+        "1500": -37.0234111974197,
+        "2500": -37.02441929069184,
+        "3000": -37.0251205567071
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.014087354390491153
+    },
+    {
+      "case": "rx_SENSITIVE_pot100_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 1,
+      "range": "SENSITIVE",
+      "gain_dB": {
+        "200": -0.6466759191306144,
+        "500": -0.5454767791098295,
+        "1500": -0.5281214392801148,
+        "2500": -0.5267368083206966,
+        "3000": -0.5265025763841916
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.9410093269821863
+    },
+    {
+      "case": "rx_NORMAL_pot100_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 1,
+      "range": "NORMAL",
+      "gain_dB": {
+        "200": -14.42082853496003,
+        "500": -14.413836544165017,
+        "1500": -14.412723695194558,
+        "2500": -14.41277463111431,
+        "3000": -14.412858597317086
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.1902671510001613
+    },
+    {
+      "case": "rx_STRONG_pot100_load2200",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 2200,
+      "pot_fraction": 1,
+      "range": "STRONG",
+      "gain_dB": {
+        "200": -26.352636902711193,
+        "500": -26.349636861616855,
+        "1500": -26.34922298979311,
+        "2500": -26.34937405276572,
+        "3000": -26.349498965826445
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.048143631973301494
+    },
+    {
+      "case": "rx_SENSITIVE_pot50_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 0.5,
+      "range": "SENSITIVE",
+      "gain_dB": {
+        "200": -8.206129013777208,
+        "500": -8.149599196269591,
+        "1500": -8.141390585604592,
+        "2500": -8.143537390770598,
+        "3000": -8.145412039636742
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.39167916539562075
+    },
+    {
+      "case": "rx_NORMAL_pot50_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 0.5,
+      "range": "NORMAL",
+      "gain_dB": {
+        "200": -20.484426158598936,
+        "500": -20.481122644421845,
+        "1500": -20.482103807399643,
+        "2500": -20.485191884496963,
+        "3000": -20.487338272935062
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.09460080012266814
+    },
+    {
+      "case": "rx_STRONG_pot50_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 0.5,
+      "range": "STRONG",
+      "gain_dB": {
+        "200": -32.09118196199941,
+        "500": -32.09097761345724,
+        "1500": -32.09250892376404,
+        "2500": -32.0956901791676,
+        "3000": -32.097878947060835
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.024852755873861904
+    },
+    {
+      "case": "rx_SENSITIVE_pot100_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 1,
+      "range": "SENSITIVE",
+      "gain_dB": {
+        "200": -0.27818150893208005,
+        "500": -0.21543897128655776,
+        "1500": -0.2047301549459736,
+        "2500": -0.20387962819309247,
+        "3000": -0.20373748945296108
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.9767051827604274
+    },
+    {
+      "case": "rx_NORMAL_pot100_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 1,
+      "range": "NORMAL",
+      "gain_dB": {
+        "200": -12.866458740012703,
+        "500": -12.862841929534643,
+        "1500": -12.862331659504447,
+        "2500": -12.862490871620501,
+        "3000": -12.862625708798696
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.22744867805309385
+    },
+    {
+      "case": "rx_STRONG_pot100_load10000",
+      "status": "info",
+      "input_V_AC": 1,
+      "assumed_load_ohms": 10000,
+      "pot_fraction": 1,
+      "range": "STRONG",
+      "gain_dB": {
+        "200": -24.54598337287018,
+        "500": -24.545564405221214,
+        "1500": -24.545636224846998,
+        "2500": -24.54592096557976,
+        "3000": -24.546119786335844
+      },
+      "notes": "Lossless 1:1 transformer. External impedances assumed, not selected module measurements.",
+      "gain_V_per_V_1500Hz": 0.05925407034803432
+    }
+  ],
+  "isolated_rc": {
+    "status": "pass",
+    "expected_fc_Hz": 1591549.4309189534,
+    "simulated_fc_Hz": 1591548.8080742126,
+    "error_percent": 3.913448923809071e-05,
+    "criterion": "Nominal isolated R3/C3 and equal-valued R6/C4, cutoff error <0.1%. Not full circuit/RF validation."
+  },
+  "schematic_modified": false,
+  "run_diagnostics": [
+    {
+      "run_index": 1,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 2,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 11,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 12,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 17,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 18,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 19,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 20,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 25,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 26,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 27,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 28,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 35,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 36,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 40,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 41,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    },
+    {
+      "run_index": 42,
+      "title": "Digi Box normal active-LOW PTT: generic-model sensitivity only",
+      "analysis": "op",
+      "messages": [
+        "stderr Note: Starting dynamic gmin stepping",
+        "stderr Note: Dynamic gmin stepping completed"
+      ]
+    }
+  ],
+  "deck_sha256": {
+    "ptt.cir": "e4a47a576035cc81a6c881a4742bf0282c39800d98053f8a9b1b58c6ade79061",
+    "tx_audio.cir": "11e426e0c5d8aad556ee9124d80969efffb81f39098fa1e81a6768855387f055",
+    "rx_audio.cir": "1447605f3d9354cafad4be17c28cc936c4ca913ee8f43ca97c7fa1528a0631f3",
+    "isolated_rc.cir": "dcdcc4cc41ad6121011dedab15b629fda458cd4fb0cecdd22d8855de26ef2251"
+  }
+}

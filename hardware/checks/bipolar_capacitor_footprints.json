@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "references": [
+    "C1",
+    "C2",
+    "C103"
+  ],
+  "manufacturer": "Nichicon",
+  "MPN": "UES1H100MPM",
+  "footprint": "DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm",
+  "source_url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf",
+  "source_file": "hardware/datasheets/Nichicon_UES.pdf",
+  "source_pdf_sha256": "7de25e14dde9d7d04fe8b6586b69e6f07d5974a4b735d62bb700c4f388988c7f",
+  "evidence_method": "Manufacturer CAT.8100N PDF pages1/2 text and package drawing visually inspected; native KiCad pcbnew footprint load; full-source metadata reversal comparison",
+  "specifications": {
+    "capacitance_uF": 10,
+    "rated_voltage_V": 50,
+    "capacitance_tolerance_percent": 20,
+    "polarization": "bipolar/non-polar",
+    "construction": "radial through-hole electrolytic",
+    "nominal_body_diameter_mm": 8,
+    "maximum_body_diameter_mm": 8.5,
+    "nominal_body_length_mm": 11.5,
+    "maximum_body_length_mm": 13,
+    "lead_pitch_mm": 3.5,
+    "lead_pitch_tolerance_mm": 0.5,
+    "lead_diameter_mm": 0.6,
+    "temperature_range_C": [
+      -40,
+      85
+    ],
+    "bulk_no_terminal_forming": true
+  },
+  "lifecycle_evidence": {
+    "status": "Mass Production as listed on manufacturer product page",
+    "url": "https://www.nichicon.com/en-us/part/ues1h100mpm/5422/"
+  },
+  "india_sourcing_candidate": {
+    "url": "https://www.digikey.in/en/products/detail/nichicon/UES1H100MPM/2597899",
+    "stock_note": "India storefront lists stock; no order placed; price and stock may change"
+  },
+  "rejected_candidate": {
+    "MPN": "ECEA1HN100U",
+    "reason": "Manufacturer Japan page marks discontinued; not assigned",
+    "url": "https://industrial.panasonic.com/jp/eol/pt/aluminum-cap-lead/models/ECEA1HN100U"
+  },
+  "footprint_derivation": {
+    "base": "Capacitor_THT:C_Radial_D8.0mm_H11.5mm_P3.50mm",
+    "changes": "Project copy with courtyard radius increased from4.25 to4.75mm to allow maximum8.5mm body plus0.5mm radial clearance; reference/value positions moved outward; same two round pads and nominal 3D model",
+    "no_polarity_marks": true,
+    "courtyard_clearance_at_maximum_body_mm": 0.5,
+    "clear_height_to_reserve_mm": 13,
+    "3D_model_note": "Inherited KiCad model is nominal11.5mm height; reserve13mm maximum body plus practical enclosure clearance"
+  },
+  "native_check": {
+    "native_parser": "KiCad pcbnew 10.0.8",
+    "footprint_loaded": true,
+    "pad_coordinates_mm": {
+      "1": [
+        0.0,
+        0.0
+      ],
+      "2": [
+        3.5,
+        0.0
+      ]
+    },
+    "all_pads_round_plated_through_hole": true,
+    "drill_mm": 0.8,
+    "pad_diameter_mm": 1.6,
+    "courtyard_diameter_mm": 9.5,
+    "polarity_marks_present": false,
+    "board_created": false
+  },
+  "prior_schematic_sha256": "268ea816401be88056a7c7a88f28b8146a97453b65a6c5728076965994aad5b2",
+  "schematic_sha256": "9c9bde47635f2c87fd6f2531d3ee48c9ab9508133ee5aebbc96a9a3630c824f0",
+  "footprint_file_sha256": "7c11f05ea347cb599da2a2d01ea836550beef7cd1e2f7f71ad61a1d14607e00d",
+  "only_planned_metadata_fields_changed": true,
+  "electrical_design_changed": false,
+  "physical_fit_qualified": false,
+  "board_created": false,
+  "confidence": "High for manufacturer reference dimensions and native pad geometry; actual purchased parts and finished-hole tolerances remain to check",
+  "native_netlist_partitions_unchanged": true,
+  "native_component_values_unchanged": true,
+  "only_selected_three_footprint_assignments_changed": true,
+  "native_ERC_violations": 0,
+  "connected_terminals_checked": 132,
+  "text_margin_violations": 0,
+  "native_export_receipt": "hardware/checks/export_receipt.json"
+}

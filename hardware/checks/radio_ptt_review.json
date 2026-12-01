@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-30",
+  "scope": "Focused radio-side PTT electrical review; footprints/layout paused",
+  "recommendation": "Retain current4N35/P2N2222AG/R1152k2/R11610k initial design; physical qualification pending",
+  "schematic_sha256": "7dda60b288e5a950b8f3807ce29b1706cd4e503ec4c4a90b9053d28c9e49af93",
+  "netlist_sha256": "bf5755de6d896df82adbcf87f2932568f4c2bc761d4173cff4b610659ff2d257",
+  "report": "hardware/checks/radio_ptt_review.md",
+  "simulation_results": "hardware/checks/simulation/radio_ptt_results.json",
+  "simulation_cases": 168,
+  "simulation_status": "info",
+  "battery_target_V": [
+    3.2,
+    4.2
+  ],
+  "headroom_at_3V2_for_500uA_example_V": 0.5449999999999999,
+  "critical_wiring_error_found": false,
+  "universal_output_rating_qualified": false,
+  "hardware_tested": false,
+  "schematic_modified": false,
+  "warnings": [
+    "Actual low-voltage optical transfer and real radio PTT load unqualified",
+    "Assumed4.4V delivered USB corner gives9.17mA optical input below10mA datasheet test point"
+  ],
+  "manufacturer_sources": [
+    "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf",
+    "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf"
+  ]
+}

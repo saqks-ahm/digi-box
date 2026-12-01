@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-30",
+  "revision": "v1.0",
+  "reference": "J112",
+  "status": "User-approved XH2.50mm battery connector assigned; supplied plug and physical polarity remain unverified",
+  "footprint": "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+  "footprint_file_sha256": "2232aec22ac928e45560907af562b7bda39d1c6c1e74e985e57397980daac67e",
+  "manufacturer_reference": "JST B2B-XH-A, top entry without boss",
+  "datasheet_url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+  "datasheet_local": "hardware/datasheets/JST_XH.pdf",
+  "family": "JST XH / dimensionally matching XH-style",
+  "pitch_mm": 2.5,
+  "contacts": 2,
+  "mounting": "Straight vertical male through-hole",
+  "mating_housing_reference": "XHP-2",
+  "mating_contacts": "Suitable female contacts for actual wire gauge/insulation, or matched pre-crimped pigtail",
+  "project_pins": {
+    "1": "BAT_RADIO / BAT+",
+    "2": "GND_RADIO / BAT-"
+  },
+  "manufacturer_evidence": {
+    "catalogue_pages": [
+      2,
+      4,
+      5
+    ],
+    "pitch_mm": 2.5,
+    "standard_two_circuit_mounting_hole_mm": 1.0,
+    "PCB_thickness_mm": 1.6,
+    "connector_pin1_is_not_battery_polarity_standard": true
+  },
+  "battery_supplier": {
+    "supplier": "Roboman",
+    "supplier_item": "ETE0665",
+    "url": "https://roboman.in/product/li-ion-18650-rechargeable-battery-1200mah-wired-with-bms/",
+    "listed_capacity_mAh": 1200,
+    "listed_nominal_voltage_V": 3.63,
+    "listed_maximum_charge_voltage_V": 4.2,
+    "BMS_claimed_by_supplier": true,
+    "BMS_thresholds_verified": false,
+    "capacity_verified": false,
+    "supplied_plug_family_verified": false,
+    "supplied_plug_polarity_verified": false,
+    "photo_observation": "White two-contact wired plug; insufficient to identify family or pitch"
+  },
+  "harness_requirement": "Fit a matching two-pin XH female-contact housing if supplied battery plug differs. Verify complete cable polarity by measurement before connecting. Preserve pack protection and strain relief. No claim of factory-plug compatibility.",
+  "design_operating_range_V": [
+    3.2,
+    4.2
+  ],
+  "below_3_2V_PTT_qualified": false,
+  "charging_policy": "Disconnect both pack leads from PCB; external compatible1S charging only. No onboard charger or PC-USB charge path.",
+  "physical_mating_qualified": false,
+  "physical_polarity_verified": false,
+  "native_check": {
+    "native_parser": "KiCad pcbnew 10.0.8",
+    "footprint_loaded": true,
+    "pads": [
+      {
+        "number": "1",
+        "position_mm": [
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          1.7,
+          2.0
+        ],
+        "drill_mm": [
+          1.0,
+          1.0
+        ],
+        "plated_through_hole": true,
+        "pin1_marker": true
+      },
+      {
+        "number": "2",
+        "position_mm": [
+          2.5,
+          0.0
+        ],
+        "size_mm": [
+          1.7,
+          2.0
+        ],
+        "drill_mm": [
+          1.0,
+          1.0
+        ],
+        "plated_through_hole": true,
+        "pin1_marker": false
+      }
+    ]
+  },
+  "schematic_sha256": "819e34a7460ceb675780cbfee440c8807833baaf808b7cb80e20ecc0c0cbdb1a",
+  "instance_footprint_cache_synchronized": true,
+  "electrical_design_changed": false,
+  "board_created": false,
+  "datasheet_sha256": "9426b136902f11900825077535e5c65032b7fbc31ffb59c5e9e1f463bb20fb90",
+  "native_export_comparison": {
+    "all_pin_partitions_unchanged": true,
+    "all_nominal_values_unchanged": true,
+    "other_component_footprints_unchanged": true,
+    "J112_footprint_and_MPN_match": true,
+    "native_ERC_violations": 0,
+    "text_margin_violations": 0,
+    "A4_PDF_pages": 1
+  }
+}
