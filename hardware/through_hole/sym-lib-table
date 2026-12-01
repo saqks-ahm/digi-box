@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "DigiBox")(type "KiCad")(uri "${KIPRJMOD}/../DigiBox.kicad_sym")(options "")(descr "Current A4 IEC symbols with explicit recorded pins")))

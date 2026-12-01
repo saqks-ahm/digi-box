@@ -1,5 +1,7 @@
 # Project tools
 
+The existing CAD-specific exporters/checkers default to the original mixed board in `hardware/`. The additional all-through-hole project has independent source/export bindings in `hardware/through_hole/checks/verification.json`; open/export its own native project when working on it. The portable `check_project.py` audits both variants' retained source/output hashes. The all-through-hole layout must not be checked against the mixed board's fixed placement baseline.
+
 The tools read native CAD and write derived reports/PDFs. None regenerates the schematic or board. Run from any working directory; paths resolve relative to the script. Native KiCad remains the source of truth.
 
 | Tool | Purpose | Python environment |

@@ -1,6 +1,13 @@
 # VU3HZW Digi Interface v1.0
 
-The current design is a USB-connected digital-mode interface for uBITX v5 and similar homebrew radios. The electrical circuit is frozen. Its100 × 80 mm PCB is routed, with separate PC-side and radio-side ground pours. Native KiCad reports0 ERC violations,0 PCB DRC violations,0 unconnected items and0 schematic-parity findings.
+The current design is a USB-connected digital-mode interface for uBITX v5 and similar homebrew radios. The electrical circuit is frozen. Two routed assembly options are available: the original 100 × 80 mm mixed SMD/through-hole board and a separate 120 × 90 mm all-through-hole board. Both retain separate PC-side and radio-side ground pours. Both pass native ERC, PCB DRC, connectivity and schematic-parity checks. The final assembly option has not been selected.
+
+| Assembly option | KiCad project | Manufacturing ZIP |
+|---|---|---|
+| Mixed SMD/through-hole, 100 × 80 mm | [Original project](hardware/digi_box.kicad_pro) | [Mixed-board Gerbers](hardware/digi_box_v1.0_gerbers.zip) |
+| All through-hole, 120 × 90 mm | [Through-hole project](hardware/through_hole/digi_box_tht.kicad_pro) | [Through-hole Gerbers](hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip) |
+
+The [through-hole option guide](hardware/through_hole/README.md) includes its drawings, passive-component list and verification records. The original native CAD and manufacturing outputs remain unchanged. The following main-project links refer to the original mixed board.
 
 | Open / read | File |
 |---|---|
@@ -26,7 +33,7 @@ The Gerber/drill package has been exported using Windows KiCad 10.0.8 and checke
 ## Project organization
 
 - Root numbered documents describe only the current v1.0 design; [design decisions](09_DESIGN_DECISIONS.md) lists the accepted choices.
-- `hardware/` contains native CAD, required custom libraries and the two drawing PDFs.
+- `hardware/` contains the original native CAD, shared custom libraries and drawing PDFs; `hardware/through_hole/` contains the separate all-through-hole option.
 - `hardware/checks/` contains current checks, the approved placement baseline and simulation evidence.
 - `hardware/datasheets/` contains manufacturer/supplier references and final structured extractions.
 - `hardware/tools/` contains documented export, analysis and validation tools; see[the tool guide](hardware/tools/README.md).

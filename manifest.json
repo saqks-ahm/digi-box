@@ -158,7 +158,7 @@
     "native_CAD_common_basename": "digi_box",
     "page_size_in_filenames": false
   },
-  "status": "v1.0 circuit frozen; PCB routed; Gerbers and drills exported and checked; physical/fabrication qualification open",
+  "status": "v1.0 circuit frozen; mixed and all-through-hole PCB options routed and exported; final assembly option undecided; physical qualification remains open",
   "current_design_authority": "hardware/digi_box.kicad_sch",
   "hardware": {
     "main_project": "hardware/digi_box.kicad_pro",
@@ -223,7 +223,8 @@
     "17_USB_SIDE_LOAD_CHECK.md",
     "18_COMPLETE_PCB_CONNECTION_LIST.md",
     "hardware/README.md",
-    "hardware/tools/README.md"
+    "hardware/tools/README.md",
+    "hardware/through_hole/README.md"
   ],
   "review": {
     "date": "2026-12-01",
@@ -242,5 +243,30 @@
     "superseded_design_evidence_directories_removed": true,
     "required_placement_baseline": "hardware/checks/placement_baseline.json",
     "optional_PDF_plot_dependencies": "hardware/tools/requirements.txt"
-  }
+  },
+  "selected_assembly_variant": null,
+  "assembly_variants": {
+    "mixed": {
+      "directory": "hardware",
+      "project": "hardware/digi_box.kicad_pro",
+      "outline_mm": [
+        100,
+        80
+      ],
+      "SMD_passives": 26,
+      "gerber_archive": "hardware/digi_box_v1.0_gerbers.zip"
+    },
+    "through_hole": {
+      "directory": "hardware/through_hole",
+      "project": "hardware/through_hole/digi_box_tht.kicad_pro",
+      "outline_mm": [
+        120,
+        90
+      ],
+      "SMD_passives": 0,
+      "gerber_archive": "hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip",
+      "verification": "hardware/through_hole/checks/verification.json"
+    }
+  },
+  "battery_assembly": "Solder matching SM-2P pigtail into existing J112 holes; omit XH header; pin1 BAT+, pin2 BAT-; enclosure strain relief required."
 }

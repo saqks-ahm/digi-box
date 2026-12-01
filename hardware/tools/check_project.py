@@ -48,6 +48,20 @@ def main():
     manifest=json.loads((ROOT/'manifest.json').read_text())
     for name,expected in manifest['source_sha256'].items():
         if digest(HARDWARE/name)!=expected:errors.append('CAD differs from reviewed manifest: '+name)
+    for variant in manifest.get('assembly_variants',{}).values():
+        if not variant.get('verification'):continue
+        record=variant['verification'];base=ROOT/variant['directory']
+        data=json.loads((ROOT/record).read_text())
+        for key in ['source_sha256','outputs_sha256']:
+            for name,expected in data[key].items():
+                p=base/name
+                if not p.is_file() or digest(p)!=expected:
+                    errors.append(f'Stale/missing variant artifact: {record} -> {name}')
+        if data['reference_schematic_sha256']!=digest(HARDWARE/'digi_box.kicad_sch'):
+            errors.append('Variant circuit comparison is stale: '+record)
+        native=json.loads((base/'checks/drc.json').read_text())
+        if any(native[k] for k in ['violations','unconnected_items','schematic_parity']):
+            errors.append('Native variant PCB check has findings: '+record)
     bindings=[('hardware/checks/export_receipt.json',HARDWARE,'outputs_sha256'),
               ('hardware/checks/summary.json',HARDWARE,'files'),
               ('hardware/checks/simulation/system_receipt.json',HARDWARE/'checks/simulation','outputs_sha256')]

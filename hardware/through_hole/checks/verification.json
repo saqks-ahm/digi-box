@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-01",
+  "revision": "v1.0",
+  "assembly_variant": "all_through_hole",
+  "project_directory": "hardware/through_hole",
+  "source_sha256": {
+    "digi_box_tht.kicad_pro": "70236a753a9dd7426490cb99fa6a74c1aa2bfe577c87d1347928a4c802b608ca",
+    "digi_box_tht.kicad_pcb": "de9ba886cefd330aa801225d816e894277d7e3245ababfada40936a64ce12623",
+    "digi_box_tht.kicad_sch": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c"
+  },
+  "original_hardware_sha256": {
+    "hardware/fp-lib-table": "563d3cd536d0b0c93f0022342767ed69b5ef5f24f4619b722ef8f252d2f2d352",
+    "hardware/digi_box_schematic.pdf": "889a2853cf4a17733064bbf33a05d45787ea7439e642adb8f78d69ee28d372cd",
+    "hardware/digi_box_pcb_layout.pdf": "cd35b19699b24f631b38a75073e3ee908f2874cecd4042da0be9b47c2b13a9ee",
+    "hardware/digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842",
+    "hardware/DigiBox.kicad_sym": "a02dbab4f8a4ff7e22cc34a05d23cc325a0745bfb773a46c23d488d2ed19109f",
+    "hardware/digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "hardware/digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "hardware/digi_box_v1.0_gerbers.zip": "6303e27138a1ec6906de6e2b561e9b7cacbe3fe2d3e069172255dfb97e47b646",
+    "hardware/sym-lib-table": "db254db8691a9e3dc6232ab93ec774588b8acf410b670dc133ee5dc6a2c374b1"
+  },
+  "original_native_CAD_and_outputs_unchanged": true,
+  "board": {
+    "outline_mm": [
+      120,
+      90
+    ],
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "mount_centres_mm": [
+      [
+        5,
+        5
+      ],
+      [
+        115,
+        5
+      ],
+      [
+        5,
+        85
+      ],
+      [
+        115,
+        85
+      ]
+    ],
+    "mask": "green",
+    "silkscreen": "white",
+    "substrate": "FR-4",
+    "through_hole_functional_positions": 55,
+    "mounting_holes": 4,
+    "SMD_positions": 0,
+    "fixed_resistors": 22,
+    "capacitors": 9,
+    "footprints_changed": 26,
+    "track_segments": 197,
+    "vias": 1,
+    "ground_pours": 4,
+    "rule_areas": 5,
+    "isolation_barrier_mm": 3
+  },
+  "verification": {
+    "native_KiCad": "10.0.8",
+    "native_ERC": 0,
+    "native_DRC": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "DRC_exclusions_added": false,
+    "component_values_match_original": 55,
+    "pad_net_entries_match_native_XML": 149,
+    "functional_net_partitions_unchanged": 47,
+    "no_SMD_footprints_or_pads": true,
+    "all_native_pads_have_through_hole_drills": true,
+    "all_exported_holes_match_native_at_export_precision": true,
+    "drill_coordinate_resolution_mm": 0.001,
+    "maximum_drill_quantization_mm": 0.000462,
+    "drill_counts": {
+      "PTH": 150,
+      "NPTH": 4
+    },
+    "outline_closed": true,
+    "outline_centerlines_match_native": true,
+    "gerber_analysis_summary": {
+      "total_findings": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "gerber_layers_complete": true,
+    "gerber_alignment_passed": true,
+    "USB_data_front_only_no_vias": true,
+    "USB_data_length_change_mm_max": 0.0,
+    "schematic_margin_violations": 0,
+    "PDF_pages": {
+      "schematic": 1,
+      "PCB_layout": 2
+    },
+    "PDF_paper_mm": [
+      297,
+      210
+    ],
+    "PCB_back_PDF_mirrored": true
+  },
+  "routing_tool": "Freerouting CLI 2.6.0, local temporary installation; native KiCad checks are the acceptance basis",
+  "gerber_archive": "digi_box_v1.0_through_hole_gerbers.zip",
+  "gerber_members_sha256": {
+    "digi_box_tht-B_Cu.gbl": "6a9e901a08178585e7264d12cc8f8eb29b6169b4c7d3deda8dc8559f631409b9",
+    "digi_box_tht-B_Mask.gbs": "ac5e4ce3a4de6872366792ec1f03b53a3cd3fd313d3be9419856cf2e808c5470",
+    "digi_box_tht-B_Silkscreen.gbo": "41bd5a4cefacbbcdf7902998cc397c845f9d8bcc5d785face5b546333dc826ee",
+    "digi_box_tht-Edge_Cuts.gm1": "98f61352957c9ea74a51a87c1b9a15acb1f246737fd6c0c1649b1e0760facb5b",
+    "digi_box_tht-F_Cu.gtl": "01adf336b842ba859fe67342a304a4d6b9df1e294a29f74eeba95559032eb0b1",
+    "digi_box_tht-F_Mask.gts": "d50a32521a8c765f9eec479bc954ec6efefbb054665c8007d9f3e23b52b034ce",
+    "digi_box_tht-F_Silkscreen.gto": "165aa30846a73f298c067798443dd4b31888a6faa1b03c4a608629308d112b54",
+    "digi_box_tht-NPTH.drl": "ad194d09d24c76a90e93cc262478bea41686296cdd48b2bf93c6a17d9fdb2ced",
+    "digi_box_tht-PTH.drl": "26989b4d5289976986abbd2002865c4cccda6678fb22237089705212995d4490",
+    "digi_box_tht-job.gbrjob": "8b386269e2a137d3b54a6f5c26ae13f50b887dfb167edf06304aed56bfa434a6"
+  },
+  "gerber_job_size_note": "Job bbox includes the 0.05 mm outline stroke; physical cutting centerlines are 120 x 90 mm.",
+  "assembly_notes": [
+    "Use either panel pots or corresponding onboard presets, never both.",
+    "Selected battery arrangement: omit J112 XH header; solder matching SM-2P pigtail into its 1.0 mm holes, pin1 BAT+, pin2 BAT-; add enclosure strain relief.",
+    "Through-hole resistor/capacitor footprint envelopes are reference packages; match purchased parts to their specified dimensions."
+  ],
+  "physical_qualification_complete": false,
+  "fabrication_order_placed": false,
+  "scope": "Same electrical netlist and values, with a separate through-hole PCB layout. Export/native consistency checks do not establish purchased-part fit, module startup, CAT harness behaviour or prototype RF/audio/PTT qualification.",
+  "outputs_sha256": {
+    "digi_box_tht_schematic.pdf": "96ea22551c75f5541df18b732991e38fcd191020e04d2602636b8b78eb68c467",
+    "digi_box_tht_pcb_layout.pdf": "ec4cb3db089ab32ca66ceed2522064bc86ec6ce8564e19ee156a5cbc3dceaff7",
+    "digi_box_v1.0_through_hole_gerbers.zip": "dcfd691c5c8d2ddfc1970af320a06c3449aba063600fb2091648af1dabeb71d5",
+    "passives.csv": "ff74af286d2d5f306eca18fbd779ba8f9c0e43127be97512581138a56afd6e11",
+    "checks/erc.json": "de8a717b0805d825ee02e853af5303630e6a0af67f0922bd071ecd45345deb47",
+    "checks/drc.json": "557b3c2e35d34a75ff82398e36ee497a350e65d15573f82a19293018736baf56",
+    "checks/netlist.xml": "ea69576a7c89119fbb62ac7c986dad169f7fd03728a194d95761c6e4114f1db2",
+    "checks/page_margins.json": "f6a63222d08c8c991963d56d90c10767550cdfe23ffe12c77167116ef3ca47f2",
+    "fp-lib-table": "d6a747db30725fb75f38385295332711c99b7ddf5bb5ef8413c83cdd956acd77",
+    "sym-lib-table": "f0151ea51114a5a089c16068d4bdf155018cd2fc4481a34c04ee26a722cde76e",
+    "README.md": "376117f0ded69cc78e981c1d4816e4134767cc51a888f57e0c3bbcbc81d38e19"
+  },
+  "reference_schematic_sha256": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421"
+}

@@ -1,5 +1,7 @@
 # Complete PCB connection list — v1.0, 2026-12-01
 
+The electrical values and terminal functions below apply to both assembly options. Footprint/package descriptions refer to the original mixed board; see the [all-through-hole option](hardware/through_hole/README.md) for its different packages, 120 × 90 mm layout and manufacturing files. The battery uses the selected soldered SM pigtail at J112; leave its XH header unfitted and preserve pin1positive/pin2negative.
+
 The native [KiCad schematic](hardware/digi_box.kicad_sch) is authoritative. [A4 landscape PDF](hardware/digi_box_schematic.pdf), [routed PCB](hardware/digi_box.kicad_pcb), [native checks](hardware/checks/summary.json), and [machine-readable comparison record](design_evidence/connections/connections.json). The independent comparison record uses a stable undated directory.
 
 **Normal active-LOW DTR/RTS; no FT_PROG inversion or high-drive programming required by this PCB.** Q3 BC547B common-base input drives Q1 BC557B high-side optical/red driver. LOW≤0.6V commands TX; HIGH≥2.2V releases PTT; intermediate values unspecified. An open command is biased OFF throughR120 toPC_REF. Normal3.3V/5V TTL modules with suitable exposed outputs can be evaluated; pin order and startup behaviour still require checking.

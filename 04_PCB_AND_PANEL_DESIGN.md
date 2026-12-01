@@ -1,5 +1,7 @@
 # PCB and enclosure panels — v1.0
 
+Two PCB options are retained: the original **100 × 80 mm mixed board**, described below, and the separate **120 × 90 mm all-through-hole board** with its own mounting pattern, [drawings and Gerbers](hardware/through_hole/README.md). Electrical values, ports and pin functions are identical. Size the enclosure and mounting posts for the option actually ordered; the original PCB bay estimate does not apply unchanged to the larger option.
+
 The saved[native PCB](hardware/digi_box.kicad_pcb) is100 × 80 mm, two copper layers, nominal1.6mmFR-4. Requested fabrication appearance: green solder mask, white silkscreen and `Designed by VU3HZW v1.0`. Larger components/connectors are THT;22 resistors and four small capacitors use top-side1206 hand-solder footprints. All55circuit positions and four M3 holes are placed; copper is routed and filled.
 
 ## Copper and marking

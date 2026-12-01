@@ -1,5 +1,7 @@
 # Components and footprints — v1.0
 
+The table below describes the original mixed SMD/through-hole board. The separate [all-through-hole option](hardware/through_hole/README.md) preserves the same values and pin functions; its [passive assembly list](hardware/through_hole/passives.csv) gives the through-hole packages. The assembly option for printing is undecided. For the selected battery pigtail arrangement on either board, leave the J112 XH header unfitted and solder the matching SM lead into its existing holes, pin 1 positive and pin 2 negative, with enclosure strain relief.
+
 The saved schematic contains55 functional component/connector positions. This table is derived from its native XML export. It is an assembly/reference list, not a stock-checked purchase order. Manufacturer selections described below must not be silently inferred for schematic properties left blank.
 
 | Ref | Saved value | Saved footprint | Encoded MPN |
