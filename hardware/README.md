@@ -2,6 +2,8 @@
 
 This directory retains the original **100 × 80 mm mixed SMD/through-hole** option. The separate **120 × 90 mm all-through-hole** option is in [through_hole/](through_hole/README.md), with its own project, drawings and Gerber/drill ZIP. The final printing option is undecided. Both have the same circuit values and pin functions; the original native CAD and manufacturing outputs are unchanged.
 
+For LionCircuits SMT-only assembly of the original mixed board, use root [BOM.xlsx](../BOM.xlsx) and [CPL.xlsx](../CPL.xlsx), paired with the original mixed-board Gerber ZIP. The factory fits 26 top-side 1206 resistors/capacitors; all 29 through-hole references are marked DNP for customer assembly. This is an assembly-file preparation, not a final variant selection or order. Both workbooks' Guidelines explain coordinates, DNP scope and the missing solder-paste layer in the existing bare-board ZIP. [Export checks](checks/lioncircuits_assembly.json).
+
 Open[digi_box.kicad_pro](digi_box.kicad_pro). The saved[schematic](digi_box.kicad_sch) defines connectivity; the saved[PCB](digi_box.kicad_pcb) defines placement and copper. All three share the same basename so KiCadopens them together.
 
 | File | Purpose |

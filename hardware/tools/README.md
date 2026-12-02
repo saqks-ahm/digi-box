@@ -12,6 +12,7 @@ The tools read native CAD and write derived reports/PDFs. None regenerates the s
 | `check_schematic.py` | Saved export/hash/ERC/netlist/margin consistency | Standard Python3 |
 | `export_schematic.py` | Native ERC,XML,temporary SVGmargin check and schematic PDF | Python3with KiCadCLI |
 | `export_pcb.py` | Native front/back PDFpages, lossless concatenation, export receipt | Python3with KiCadCLIandpypdfium2 |
+| `export_lioncircuits.py` | Fill supplied LionCircuits XLSX templates; original mixed board, 26 SMT factory placements, 29 THT references excluded from factory assembly | Standard Python3 with KiCad CLI |
 | `check_pcb_routing.py` | Native pad/net/placement/copper/domain/DRCconsistency | KiCadbundled Python withpcbnew |
 | `measure_pcb_geometry.py` | Native pad/body/courtyard/reference-envelope measurements | KiCadbundled Python |
 | `check_mechanical_fit.py` | Current routed-board reference plug/enclosure allowances | KiCadbundled Python |
@@ -23,6 +24,8 @@ The tools read native CAD and write derived reports/PDFs. None regenerates the s
 | `report_system_simulation.py` | Simulation report PDF/plots and output receipt | Python3withmatplotlib/numpy |
 
 `project_paths.py`, `net_connectivity.py` and `ngspice_shared.py` are support modules. The former stage-specific unrouted-board checkers and duplicate geometry helpers were removed.
+
+Run `python3 hardware/tools/export_lioncircuits.py` to regenerate root [BOM.xlsx](../../BOM.xlsx) and [CPL.xlsx](../../CPL.xlsx) from the supplied root `LionCircuits-*.xlsx` templates. This export is specifically for SMT-only factory assembly of the original 100 × 80 mm mixed board. It does not select a final PCB variant, change CAD DNP flags, substitute parts or order assembly. The BOM preserves 55 references, with the 29 through-hole positions marked DNP for factory work; the CPL contains only the 26 fitted SMT references. Native positions are checked against all 52 corresponding front-copper pad flashes in the existing Gerber ZIP. Both workbooks retain the template upload worksheet and Guidelines, with project-specific origin, sourcing and assembly notes. Negative CPL Y coordinates match the existing absolute-origin Gerbers. The [assembly receipt](../checks/lioncircuits_assembly.json) binds templates, CAD, Gerbers, exporter and outputs. The bare-board ZIP still has no solder-paste layers; the assembler may require a native F.Paste export for stencil engineering.
 
 ## Native tools on this Windows/WSL system
 

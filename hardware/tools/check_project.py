@@ -64,12 +64,17 @@ def main():
             errors.append('Native variant PCB check has findings: '+record)
     bindings=[('hardware/checks/export_receipt.json',HARDWARE,'outputs_sha256'),
               ('hardware/checks/summary.json',HARDWARE,'files'),
-              ('hardware/checks/simulation/system_receipt.json',HARDWARE/'checks/simulation','outputs_sha256')]
+              ('hardware/checks/simulation/system_receipt.json',HARDWARE/'checks/simulation','outputs_sha256'),
+              ('hardware/checks/lioncircuits_assembly.json',ROOT,'outputs_sha256')]
     for record,base,key in bindings:
         data=json.loads((ROOT/record).read_text())
         for name,expected in data[key].items():
             p=base/name
             if not p.is_file() or digest(p)!=expected:errors.append(f'Stale/missing bound output: {record} -> {name}')
+        for name,expected in data.get('inputs_sha256',{}).items():
+            p=ROOT/name
+            if not p.is_file() or digest(p)!=expected:
+                errors.append(f'Stale/missing assembly input: {record} -> {name}')
         for name,expected in data.get('regenerable_inputs_sha256',{}).items():
             p=base/name
             if p.exists() and (not p.is_file() or digest(p)!=expected):

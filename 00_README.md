@@ -9,6 +9,8 @@ The current design is a USB-connected digital-mode interface for uBITX v5 and si
 
 The [through-hole option guide](hardware/through_hole/README.md) includes its drawings, passive-component list and verification records. The original native CAD and manufacturing outputs remain unchanged. The following main-project links refer to the original mixed board.
 
+LionCircuits files for SMT-only assembly of the original mixed board: [BOM.xlsx](BOM.xlsx) and [CPL.xlsx](CPL.xlsx). These specify 26 factory-fitted top-side SMD parts; the through-hole parts remain for customer assembly. Select the BOM/CPL worksheet when uploading; each workbook also includes project-specific Guidelines.
+
 | Open / read | File |
 |---|---|
 | KiCad project | [digi_box.kicad_pro](hardware/digi_box.kicad_pro) |

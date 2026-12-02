@@ -1,0 +1,277 @@
+{
+  "generated_UTC": "2026-12-02T13:29:56.405722+00:00",
+  "assembly_variant": "original_mixed_100x80",
+  "factory_scope": "26 SMT passives only; customer hand-assembles through-hole parts",
+  "board_quantity_basis": 1,
+  "inputs_sha256": {
+    "hardware/digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+    "hardware/digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "hardware/digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842",
+    "LionCircuits-BOM.xlsx": "ff4b823638c6fb9bbc5938a0132ff9e51c501c94ffeae7780c9473f8befa28ce",
+    "LionCircuits-CPL.xlsx": "e65107824f6c3cbd4d4e2ebe218a87884f8e0abb540abc4a61897d8922e9098d",
+    "hardware/digi_box_v1.0_gerbers.zip": "6303e27138a1ec6906de6e2b561e9b7cacbe3fe2d3e069172255dfb97e47b646",
+    "hardware/checks/gerber_export.json": "289120036901771c4eb8edfcb8c067587a442a1604a691c5ecb177ab134a5eb3",
+    "hardware/tools/export_lioncircuits.py": "f378b484f9a0f3defab8bdeaa05f2d45232351ed1d8cc956997e637409b54226"
+  },
+  "outputs_sha256": {
+    "BOM.xlsx": "30dada75a6e7114cef2cc47e1a05047bc8842fff1db47a4a398aa24830626514",
+    "CPL.xlsx": "b81b8c5d3c471b999bd08d25c10ad4e95d15ac41c28169b8fd9b874cd2f7e54d"
+  },
+  "BOM": {
+    "sheet": "BOM",
+    "grouped_lines": 37,
+    "references": 55,
+    "fitted_SMT": 26,
+    "customer_hand_assembly_DNP": 29,
+    "all_fitted_MPNs_present": true
+  },
+  "CPL": {
+    "sheet": "CPL",
+    "positions": 26,
+    "side": "top",
+    "units": "mm",
+    "origin": "same absolute origin as supplied mixed-board Gerbers",
+    "Y_axis": "up",
+    "rotation": "CCW viewed from top, normalized [0,360)",
+    "outline_xy_mm": [
+      [
+        50,
+        -130
+      ],
+      [
+        150,
+        -50
+      ]
+    ],
+    "all_52_pad_positions_match_Gerber": true,
+    "all_fitted_BOM_references_match": true,
+    "rows": [
+      [
+        "C3",
+        126.0,
+        -63.5,
+        0.0,
+        "top",
+        "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+      ],
+      [
+        "C4",
+        61.5,
+        -106.0,
+        90.0,
+        "top",
+        "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+      ],
+      [
+        "C110",
+        112.6,
+        -122.54,
+        0.0,
+        "top",
+        "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+      ],
+      [
+        "C111",
+        87.5,
+        -109.0,
+        90.0,
+        "top",
+        "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+      ],
+      [
+        "R1",
+        91.0,
+        -77.0,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R2",
+        90.5,
+        -93.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R3",
+        120.0,
+        -76.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R4",
+        133.0,
+        -96.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R5",
+        94.5,
+        -94.0,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R6",
+        83.9,
+        -104.5,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R9",
+        133.0,
+        -101.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R15",
+        144.0,
+        -96.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R16",
+        144.0,
+        -101.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R101",
+        120.0,
+        -68.5,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R110",
+        80.5,
+        -119.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R111",
+        80.5,
+        -109.0,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R112",
+        98.5,
+        -120.5,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R113",
+        90.5,
+        -55.5,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R114",
+        93.0,
+        -60.5,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R115",
+        112.5,
+        -128.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R116",
+        124.3,
+        -121.0,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R117",
+        84.0,
+        -109.0,
+        270.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R118",
+        94.5,
+        -109.0,
+        270.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R119",
+        89.0,
+        -119.0,
+        0.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R120",
+        91.0,
+        -109.0,
+        270.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ],
+      [
+        "R144",
+        60.5,
+        -119.5,
+        90.0,
+        "top",
+        "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+      ]
+    ]
+  },
+  "inputs_unchanged": true,
+  "templates_preserved": true,
+  "live_sourcing_checked": false,
+  "fabrication_order_placed": false,
+  "limitations": [
+    "No solder-paste layers in existing bare-board Gerber ZIP; native F.Paste export may be required by assembler.",
+    "No new component substitutions, physical qualification, assembly process approval or fabrication release."
+  ],
+  "independent_XLSX_validation": {
+    "reader": "openpyxl 3.1.5, temporary reader only",
+    "opened_both_workbooks": true,
+    "BOM_reference_coverage": 55,
+    "SMT_fit_references": 26,
+    "factory_DNP_through_hole_references": 29,
+    "all_CPL_rows_match_native_KiCad_CSV": true,
+    "formulas_present": false,
+    "missing_fitted_MPNs": []
+  }
+}

@@ -26,7 +26,7 @@
   },
   "fabrication_released": false,
   "artifacts_sha256": {
-    "00_README.md": "2dbe48f757651347215fa20adff1c918175a0162f9ae9f216bd315d422b105f5",
+    "00_README.md": "e4458bc4577e89b321d33b2d27f19db6ff1f0f9057075219cce5798eec88cdd7",
     "01_PROJECT_BRIEF_AND_ARCHITECTURE.md": "ba774871ba4d7150cb73cafa63af265451fc83d45c39c862584dac37ad9f8972",
     "02_SIGNAL_PATHS_AND_CONNECTORS.md": "5a94b0c2b026b8d6fa730d126013a0c5e0279cd6a70250b553c88888cb45dfdd",
     "03_BOM_AND_COMPONENTS.md": "7b6fef4767a9fcedeac53cece7832a2bb893448b2dfbb4e68879230851e427d2",
@@ -53,7 +53,7 @@
     "hardware/DigiBox.pretty/C_Radial_Bipolar_D8.0mm_P3.50mm.kicad_mod": "7c11f05ea347cb599da2a2d01ea836550beef7cd1e2f7f71ad61a1d14607e00d",
     "hardware/DigiBox.pretty/TO-92_Inline_Wide_HandSolder.kicad_mod": "4a1c3cb26d8ea78446bb76a8dfd7f768ff4a983d6ca62193f262ad29181a3760",
     "hardware/DigiBox.pretty/Transformer_Bourns_LM-NP-1001-B1L.kicad_mod": "e4d66aa8e83dafcdc5bf58dd3a850d726deaf8c29c0c6d148e8127cf80c7b00c",
-    "hardware/README.md": "8d1aa0c5d7bb0fe88d599b88779df3c84d69581d5dc843cb2e918bc03992d410",
+    "hardware/README.md": "520a3014eb02568e1f4a7b0e61d5ee26f1e54904ede0271e274abe16ffcd97de",
     "hardware/checks/active_low_ptt.json": "4bfcba834ea84192e6328eccc206be4642515806f0d5315d7eb7248a8e36c741",
     "hardware/checks/active_low_ptt.md": "344a1a419a1351f2a9c2f1027d5086d9be0978e2dfe83e63bf7108ac1c6c0ffa",
     "hardware/checks/annotation_map.json": "58847a6884b6e11a5e33ec2082a611713fa51422823ed47f3bc6dab323ef4d78",
@@ -97,7 +97,7 @@
     "hardware/digi_box_schematic.pdf": "889a2853cf4a17733064bbf33a05d45787ea7439e642adb8f78d69ee28d372cd",
     "hardware/fp-lib-table": "563d3cd536d0b0c93f0022342767ed69b5ef5f24f4619b722ef8f252d2f2d352",
     "hardware/sym-lib-table": "db254db8691a9e3dc6232ab93ec774588b8acf410b670dc133ee5dc6a2c374b1",
-    "hardware/tools/README.md": "92d5dcdb6cd7f8aca40968bc27c3e769c9365cfd0dec7944c9063a36e4ad0204",
+    "hardware/tools/README.md": "b89863e5e79bf1a161e693fef7be290b5ef71cbe0c07d26557a32288c2af1cb8",
     "hardware/tools/check_active_low_ptt.py": "32b0c21f1c396993df2260895bb22d4aff6343717cdc1a68a03daa99020ed43c",
     "hardware/tools/check_audio_filters.py": "d1354d9791112107148b76836c8b689fcdfa057f6d85b8e12b8a7aba641e316f",
     "hardware/tools/check_components.py": "4fca557c54447d17e5defe6c40983758f2dd80ecb5693dd59764cf91e88c331e",
@@ -105,7 +105,7 @@
     "hardware/tools/check_mechanical_fit.py": "e0ad435e7d53fb5555040866d24747572b037180b2436cd1232165d6b1948c1f",
     "hardware/tools/check_page_margins.py": "e34bf370fc29666ff2290787863ffa6ae12ccda7fe2be31983567ca44907e1b6",
     "hardware/tools/check_pcb_routing.py": "524538634bde1f3c0564365fda78ab780cf3535cc1aad66de87666815d941cc2",
-    "hardware/tools/check_project.py": "33c02c1d0e31ac708cec0b7c0bf4e21494e1b878d0ac895cb07e9fc00ba8d668",
+    "hardware/tools/check_project.py": "94d837cd1c9a6483ea07dddd39a2e7f2ab530097cdaaa123d319173679d43c64",
     "hardware/tools/check_radio_ptt.py": "d62000bbd1b1f18f6281699e749ae10ca362d69732a7e3ff1f5ee4fb81241c32",
     "hardware/tools/check_schematic.py": "b6e42070f35ac0d5c91830f16b122020b64f82bbdd9d97ac46c92831b4859ba5",
     "hardware/tools/export_pcb.py": "9dc861a6deb274a53db20d2c916fe4082d4a15ab4a3581f2c6960d72f64c4643",
@@ -136,7 +136,13 @@
     "hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip": "dcfd691c5c8d2ddfc1970af320a06c3449aba063600fb2091648af1dabeb71d5",
     "hardware/through_hole/fp-lib-table": "d6a747db30725fb75f38385295332711c99b7ddf5bb5ef8413c83cdd956acd77",
     "hardware/through_hole/passives.csv": "ff74af286d2d5f306eca18fbd779ba8f9c0e43127be97512581138a56afd6e11",
-    "hardware/through_hole/sym-lib-table": "f0151ea51114a5a089c16068d4bdf155018cd2fc4481a34c04ee26a722cde76e"
+    "hardware/through_hole/sym-lib-table": "f0151ea51114a5a089c16068d4bdf155018cd2fc4481a34c04ee26a722cde76e",
+    "LionCircuits-BOM.xlsx": "ff4b823638c6fb9bbc5938a0132ff9e51c501c94ffeae7780c9473f8befa28ce",
+    "LionCircuits-CPL.xlsx": "e65107824f6c3cbd4d4e2ebe218a87884f8e0abb540abc4a61897d8922e9098d",
+    "BOM.xlsx": "30dada75a6e7114cef2cc47e1a05047bc8842fff1db47a4a398aa24830626514",
+    "CPL.xlsx": "b81b8c5d3c471b999bd08d25c10ad4e95d15ac41c28169b8fd9b874cd2f7e54d",
+    "hardware/tools/export_lioncircuits.py": "f378b484f9a0f3defab8bdeaa05f2d45232351ed1d8cc956997e637409b54226",
+    "hardware/checks/lioncircuits_assembly.json": "a6f4cbfa481bdbba60a9259c5b36071470c7ce65b998bdc637f4d02079fd1774"
   },
   "local_artifacts_sha256": {
     "hardware/checks/capability_mode.json": "4802f07714b1d05338cd0b158c816cda4bd09ecfb291dc36291cb9b3941acd88",
@@ -148,5 +154,6 @@
   },
   "git_tracking_note": "Required reviewed artifacts remain tracked. Optional local analysis intermediates retain their original hashes and are checked when present. CAD, verification results and drawing snapshots are unchanged.",
   "manufacturing_export_note": "Gerber/drill files exported from unchanged native CAD using Windows KiCad 10.0.8. Fresh refilled DRC, outline centerline and all-hole comparison passed; no new fabrication order or hardware qualification.",
-  "through_hole_variant_note": "Separate 120 x 90 mm, all-through-hole assembly option added from the frozen v1.0 circuit. Original native CAD, libraries, PDFs and manufacturing ZIP are byte-identical; alternate source/export checks are in hardware/through_hole/checks/verification.json."
+  "through_hole_variant_note": "Separate 120 x 90 mm, all-through-hole assembly option added from the frozen v1.0 circuit. Original native CAD, libraries, PDFs and manufacturing ZIP are byte-identical; alternate source/export checks are in hardware/through_hole/checks/verification.json.",
+  "LionCircuits_assembly_note": "Original mixed-board SMT-only factory files: BOM.xlsx and CPL.xlsx; 26 SMT fitted, 29 THT factory DNP. User templates, both native PCB variants and original Gerber archives unchanged. Assembly-file preparation only; no order or release."
 }
