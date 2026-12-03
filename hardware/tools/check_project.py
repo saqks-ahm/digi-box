@@ -63,7 +63,8 @@ def main():
         native=json.loads((base/'checks/drc.json').read_text())
         if any(native[k] for k in ['violations','unconnected_items','schematic_parity']):
             errors.append('Native variant PCB check has findings: '+record)
-    bindings=[('hardware/checks/export_receipt.json',HARDWARE,'outputs_sha256'),
+    bindings=[('hardware/checks/pot_header_3d.json',ROOT,'model_files_sha256'),
+              ('hardware/checks/export_receipt.json',HARDWARE,'outputs_sha256'),
               ('hardware/checks/summary.json',HARDWARE,'files'),
               ('hardware/checks/simulation/system_receipt.json',HARDWARE/'checks/simulation','outputs_sha256'),
               ('hardware/checks/lioncircuits_assembly.json',ROOT,'outputs_sha256')]

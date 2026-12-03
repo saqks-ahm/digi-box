@@ -1,5 +1,7 @@
 # Hardware — VU3HZW Digi Interface
 
+J1/J2 use the shared project-local [pot-header 3D preview](DigiBox.3dshapes/README.md). Keep that model directory with the projects; reload the board and 3D viewer after this model-path update.
+
 Latest design: [Minimal Through Hole v1.1](minimal_through_hole/README.md), with its own schematic, routed 120 × 90 mm board, BOM and manufacturing ZIP. It removes CAT, TX stereo mixing, onboard presets, RTS selection and the green LED; it retains the red indicator and PTT enable/OFF switch. Its connector pin schedules differ from v1.0.
 
 The description below applies to v1.0. This directory retains the original **100 × 80 mm mixed SMD/through-hole** option. The separate **120 × 90 mm all-through-hole** option is in [through_hole/](through_hole/README.md), with its own project, drawings and Gerber/drill ZIP. The final printing option is undecided. Both have the same circuit values and pin functions; the original native CAD and manufacturing outputs are unchanged.

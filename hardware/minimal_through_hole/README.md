@@ -1,5 +1,7 @@
 # Minimal Through Hole v1.1 — VU3HZW Digi Interface
 
+J1/J2 use the shared project-local [pot-header 3D preview](../DigiBox.3dshapes/README.md). Keep that model directory with the projects; reload the board and 3D viewer after this model-path update.
+
 This is the separate minimal circuit requested on 3 December 2026. It is based on the all-through-hole v1.0 project, with no CAT interface, no left/right TX mixer, no onboard level presets, DTR-only hardware PTT and no green power indicator. The red hardware-PTT indicator and a simple PTT enable/OFF switch remain. Both v1.0 projects and the original mixed-board LionCircuits spreadsheets remain separate and unchanged.
 
 | Open / use | File |

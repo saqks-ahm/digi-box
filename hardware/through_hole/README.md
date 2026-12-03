@@ -1,5 +1,7 @@
 # Digi Box v1.0 — all-through-hole option
 
+J1/J2 use the shared project-local [pot-header 3D preview](../DigiBox.3dshapes/README.md). Keep that model directory with the projects; reload the board and 3D viewer after this model-path update.
+
 This is a separate assembly/layout option for the same v1.0 circuit. The original mixed SMD/through-hole project and its manufacturing ZIP remain unchanged. Neither option has been selected for the final order.
 
 | Open / use | File |

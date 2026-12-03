@@ -345,8 +345,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "digi_box_tht.kicad_sch",
-        "name": "digi_box",
+        "filename": "digi_box_minimal_tht.kicad_sch",
+        "name": "digi_box_minimal_tht",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

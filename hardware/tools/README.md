@@ -6,6 +6,7 @@ The tools read native CAD and write derived reports/PDFs. None regenerates the s
 
 | Tool | Purpose | Python environment |
 |---|---|---|
+| `generate_pot_header_model.py` | Regenerate the shared simplified J1/J2 STEP preview; viewing the saved model needs no Python package | Python with cadquery-ocp |
 | `check_project.py` | Repository links, JSON, Python syntax, required files and active hashes | Standard Python3 |
 | `check_connections.py` | Independent connection record and144 conditional mode cases | Standard Python3 |
 | `check_components.py` | All55positions and33 passive/pot values; cited semiconductor pinouts | Standard Python3 |

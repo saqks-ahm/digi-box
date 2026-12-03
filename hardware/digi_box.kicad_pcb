@@ -1916,7 +1916,7 @@
 			(uuid "d8f59593-dc51-4dda-9420-aa1b7ed90b43")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step"
+		(model "${KIPRJMOD}/DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12288,7 +12288,7 @@
 			(uuid "58ef1f45-7bf9-4b55-a528-5bacdf4af751")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step"
+		(model "${KIPRJMOD}/DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)

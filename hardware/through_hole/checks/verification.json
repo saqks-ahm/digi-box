@@ -5,7 +5,7 @@
   "project_directory": "hardware/through_hole",
   "source_sha256": {
     "digi_box_tht.kicad_pro": "70236a753a9dd7426490cb99fa6a74c1aa2bfe577c87d1347928a4c802b608ca",
-    "digi_box_tht.kicad_pcb": "de9ba886cefd330aa801225d816e894277d7e3245ababfada40936a64ce12623",
+    "digi_box_tht.kicad_pcb": "db3c06328329c6e0a2a7326dfce52e9dbff704ffc27ddb5099e6a45549b96306",
     "digi_box_tht.kicad_sch": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c"
   },
   "original_hardware_sha256": {
@@ -133,12 +133,17 @@
     "digi_box_v1.0_through_hole_gerbers.zip": "dcfd691c5c8d2ddfc1970af320a06c3449aba063600fb2091648af1dabeb71d5",
     "passives.csv": "ff74af286d2d5f306eca18fbd779ba8f9c0e43127be97512581138a56afd6e11",
     "checks/erc.json": "de8a717b0805d825ee02e853af5303630e6a0af67f0922bd071ecd45345deb47",
-    "checks/drc.json": "557b3c2e35d34a75ff82398e36ee497a350e65d15573f82a19293018736baf56",
+    "checks/drc.json": "8c53d86663def49e19bc8116e6f3b86befee29220ad6df8b013143abe412d6a5",
     "checks/netlist.xml": "ea69576a7c89119fbb62ac7c986dad169f7fd03728a194d95761c6e4114f1db2",
     "checks/page_margins.json": "f6a63222d08c8c991963d56d90c10767550cdfe23ffe12c77167116ef3ca47f2",
     "fp-lib-table": "d6a747db30725fb75f38385295332711c99b7ddf5bb5ef8413c83cdd956acd77",
     "sym-lib-table": "f0151ea51114a5a089c16068d4bdf155018cd2fc4481a34c04ee26a722cde76e",
-    "README.md": "376117f0ded69cc78e981c1d4816e4134767cc51a888f57e0c3bbcbc81d38e19"
+    "README.md": "78fa11148cad198f560bc2627bdb08ca22f769e8b1f186b2be4b81165511e358"
   },
-  "reference_schematic_sha256": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421"
+  "reference_schematic_sha256": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+  "model_only_update": {
+    "date": "2026-12-03",
+    "evidence": "hardware/checks/pot_header_3d.json",
+    "scope": "Only J1/J2 model paths changed in PCB sources. Original electrical, copper, placement, measurements and 2D exports are unchanged; retained reports/exports were not rerun unless the native DRC is explicitly fresh."
+  }
 }

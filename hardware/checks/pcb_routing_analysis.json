@@ -16708,7 +16708,7 @@
       "/home/devmode/projects/digi-box/hardware/digi_box.kicad_pcb"
     ],
     "source_hashes": {
-      "/home/devmode/projects/digi-box/hardware/digi_box.kicad_pcb": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8"
+      "/home/devmode/projects/digi-box/hardware/digi_box.kicad_pcb": "d14f4374fa816150e26708df1cb1fcedaf6d6a8b5e46748eb7739ab2b2edb38d"
     },
     "run_id": "20261129T054343Z-cc6806",
     "config_hash": null,
@@ -16896,5 +16896,10 @@
   "capability_mode_ref": {
     "source": "analysis/capability_mode.json",
     "run_id": "20261129T054343Z-cc6806"
+  },
+  "model_only_update": {
+    "date": "2026-12-03",
+    "evidence": "hardware/checks/pot_header_3d.json",
+    "scope": "Only J1/J2 model paths changed in PCB sources. Original electrical, copper, placement, measurements and 2D exports are unchanged; retained reports/exports were not rerun unless the native DRC is explicitly fresh."
   }
 }

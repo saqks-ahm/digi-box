@@ -4,9 +4,9 @@
   "assembly_variant": "minimal_through_hole",
   "project_directory": "hardware/minimal_through_hole",
   "source_sha256": {
-    "digi_box_minimal_tht.kicad_pro": "41030a1c1d49c3a69afeb8b7048a0b72bd5e8ade6873337e47c0249736d64621",
+    "digi_box_minimal_tht.kicad_pro": "9fea13e92ff6f99e279ce6f74c9ebe13e3ec90ce5c7235b52bef924ed9564d63",
     "digi_box_minimal_tht.kicad_sch": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a",
-    "digi_box_minimal_tht.kicad_pcb": "9a33705c138df83e81301fef6846e37fe03c47c263e1f38a49699cbbfa879942"
+    "digi_box_minimal_tht.kicad_pcb": "7df9e65686bd3c1eacc6e9fc388385a0853916f7bcc1ab653413dd6396235332"
   },
   "reference_schematic_path": "hardware/through_hole/digi_box_tht.kicad_sch",
   "reference_schematic_sha256": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c",
@@ -142,9 +142,9 @@
   "fabrication_order_placed": false,
   "outputs_sha256": {
     "DigiBoxMinimal.kicad_sym": "49cdcffdb3a43e3a75897c7de9aafe276d572e1a306b2c55484cefba68d79b0b",
-    "README.md": "e998131568a9df92ef14e9e999b1477f275ecbe90385f5dd80026a252b4e014b",
+    "README.md": "d86f06b9ad877f401bb939e7d4c1f223595070efc13997523a4a8c10e92edb17",
     "bom.csv": "b9faacfcfdbb39a08f9607903f2f6a83b9ff481a43098d306463306b312e13f9",
-    "checks/drc.json": "77ef5fb1d3cab428a79b65a6ef3b6e4d86ce4358d552202a56346b6241835f29",
+    "checks/drc.json": "457cf5e01b4b5d054b71881445c12ef494ceb1af7b9378a0f69f4679c217e20f",
     "checks/erc.json": "cb2a6a6d0d7cc2066e5ea4c22309316ea1e83f122ea9f5b14427eca234daa682",
     "checks/netlist.xml": "a5140e806904143faca631d8f8bd077f6c56aa4995a9a45985c70dd4ebba684c",
     "checks/page_margins.json": "f68f7e13ba563d4c1889f0a1de33401a22df313cd8d675c5cdc54dd79d2959a8",
@@ -153,5 +153,10 @@
     "digi_box_v1.1_minimal_through_hole_gerbers.zip": "f65b4da41dcc53d21a60c0664c26c9e9143fd52150a9ed84b7fc7f3b9eb48eaa",
     "fp-lib-table": "8d159e4a8f3370cbb4cf5d7211cd5ef2ed435b18000142014821bf0d657044c4",
     "sym-lib-table": "0087b7d77352cafff70cfe04bbdf35b68ed1cc246ffebf8e3b5ca6ea6b6e1cb1"
+  },
+  "model_only_update": {
+    "date": "2026-12-03",
+    "evidence": "hardware/checks/pot_header_3d.json",
+    "scope": "Only J1/J2 model paths changed in PCB sources. Original electrical, copper, placement, measurements and 2D exports are unchanged; retained reports/exports were not rerun unless the native DRC is explicitly fresh."
   }
 }

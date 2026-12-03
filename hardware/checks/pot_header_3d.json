@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-03",
+  "scope": "J1/J2 3D preview repair in all three PCB variants; no electrical or 2D manufacturing changes",
+  "model": "hardware/DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step",
+  "model_type": "Project-authored simplified STEP; white housing and three metal contacts",
+  "license": "CC0-1.0",
+  "source_drawing": "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf",
+  "source_drawing_page": 3,
+  "source_drawing_sha256": "d51e669c597988b20c0963daf5bef7356cbd2104c1f867e9107c6fa6cd2b899c",
+  "native_KiCad": "10.0.8",
+  "CAD_kernel": "Open CASCADE via cadquery-ocp 7.8.1.1, temporary build environment",
+  "valid_closed_solids": 4,
+  "contact_centres_model_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      3.96,
+      0
+    ],
+    [
+      7.92,
+      0
+    ]
+  ],
+  "bounds_model_mm": [
+    -1.95,
+    -4.8,
+    -3.7,
+    9.87,
+    3.7,
+    10.9
+  ],
+  "coordinate_convention": "Model Y=-footprint Y, model Z=0 at top PCB surface",
+  "physical_fit_qualification": false,
+  "six_model_references_updated": true,
+  "boards": {
+    "hardware/digi_box.kicad_pcb": {
+      "before_sha256": "169c95d2e8f9905dbe21a8fff72292b93f9cbd79fb63e135d0a39d00f4c4d0b8",
+      "after_sha256": "d14f4374fa816150e26708df1cb1fcedaf6d6a8b5e46748eb7739ab2b2edb38d",
+      "model_path": "${KIPRJMOD}/DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step",
+      "only_two_model_path_strings_changed": true
+    },
+    "hardware/through_hole/digi_box_tht.kicad_pcb": {
+      "before_sha256": "de9ba886cefd330aa801225d816e894277d7e3245ababfada40936a64ce12623",
+      "after_sha256": "db3c06328329c6e0a2a7326dfce52e9dbff704ffc27ddb5099e6a45549b96306",
+      "model_path": "${KIPRJMOD}/../DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step",
+      "only_two_model_path_strings_changed": true
+    },
+    "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_pcb": {
+      "before_sha256": "9a33705c138df83e81301fef6846e37fe03c47c263e1f38a49699cbbfa879942",
+      "after_sha256": "7df9e65686bd3c1eacc6e9fc388385a0853916f7bcc1ab653413dd6396235332",
+      "model_path": "${KIPRJMOD}/../DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step",
+      "only_two_model_path_strings_changed": true
+    }
+  },
+  "native_checks": {
+    "mixed": {
+      "native_DRC": {
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "native_render_success": true,
+      "model_paths_resolved_project_relative": true
+    },
+    "through_hole": {
+      "native_DRC": {
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "native_render_success": true,
+      "model_paths_resolved_project_relative": true
+    },
+    "minimal": {
+      "native_DRC": {
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "native_render_success": true,
+      "model_paths_resolved_project_relative": true
+    }
+  },
+  "drawings_Gerbers_BOMs_and_schematics_unchanged": true,
+  "protected_outputs_sha256": {
+    "BOM.xlsx": "30dada75a6e7114cef2cc47e1a05047bc8842fff1db47a4a398aa24830626514",
+    "CPL.xlsx": "b81b8c5d3c471b999bd08d25c10ad4e95d15ac41c28169b8fd9b874cd2f7e54d",
+    "LionCircuits-BOM.xlsx": "ff4b823638c6fb9bbc5938a0132ff9e51c501c94ffeae7780c9473f8befa28ce",
+    "LionCircuits-CPL.xlsx": "e65107824f6c3cbd4d4e2ebe218a87884f8e0abb540abc4a61897d8922e9098d",
+    "hardware/DigiBox.kicad_sym": "a02dbab4f8a4ff7e22cc34a05d23cc325a0745bfb773a46c23d488d2ed19109f",
+    "hardware/DigiBox.pretty/C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm.kicad_mod": "dcb71dddc6f0d4a7f745b28195d1a10d2ec85fa4128a6758625ba1a57fb28f96",
+    "hardware/DigiBox.pretty/C_Radial_Bipolar_D8.0mm_P3.50mm.kicad_mod": "7c11f05ea347cb599da2a2d01ea836550beef7cd1e2f7f71ad61a1d14607e00d",
+    "hardware/DigiBox.pretty/TO-92_Inline_Wide_HandSolder.kicad_mod": "4a1c3cb26d8ea78446bb76a8dfd7f768ff4a983d6ca62193f262ad29181a3760",
+    "hardware/DigiBox.pretty/Transformer_Bourns_LM-NP-1001-B1L.kicad_mod": "e4d66aa8e83dafcdc5bf58dd3a850d726deaf8c29c0c6d148e8127cf80c7b00c",
+    "hardware/checks/simulation/simulation_report.pdf": "fad2644400db37989d8ef43e1e2f80b22926226f4520aa07edfebfd47bc761e5",
+    "hardware/datasheets/4N35_Everlight.pdf": "7e8bde6775c093f0e62f22cdbe4d17c4b1d0a7df356bf7d9300366c0f80c882e",
+    "hardware/datasheets/BC547B_onsemi.pdf": "3c9cb390e5daadfaca42bf6fb73a30e2b7ee94f68ed70444f19bc029e4ce0eb7",
+    "hardware/datasheets/BC557B_onsemi.pdf": "5a28847b38a52309c117409c8ed927732f5df8d15f65be04d63e28c80a9c1c64",
+    "hardware/datasheets/CC1206JRNPO9BN102_Yageo.pdf": "fbe0a0b85ebd1aa20ac475d010dc506849110b2382412af7fa4aac01ccb4bf15",
+    "hardware/datasheets/CC1206KRX7R9BB104_Yageo.pdf": "48d30e13666a784b01492b23a54f977ffbd1882f1ef81434696b288f69429c03",
+    "hardware/datasheets/FT232R_v2.16.pdf": "ab81490c3ddaf5edc26e1e271490a2891683d3ef5fc199c62236aa5b0ec6b087",
+    "hardware/datasheets/JST_XH.pdf": "9426b136902f11900825077535e5c65032b7fbc31ffb59c5e9e1f463bb20fb90",
+    "hardware/datasheets/LM-NP-1001-B1L.pdf": "3ad23168c4218a64b7c7741608681cb28d36c11a3f240273e166819f2f2b2f20",
+    "hardware/datasheets/Nichicon_UES.pdf": "7de25e14dde9d7d04fe8b6586b69e6f07d5974a4b735d62bb700c4f388988c7f",
+    "hardware/datasheets/P2N2222A.pdf": "e67cb25a25529a21b464d2422c676b1c6194efd1069c8162425f4fdeda443618",
+    "hardware/datasheets/RC1206FR-07100RL_Yageo.pdf": "c7ce82b1cd27a9b51dca3ec0df989bde2eeb583a47f7fd46d0dc521469758906",
+    "hardware/datasheets/Runtron_RM065_RM063.pdf": "9ef480c67f986005603c5c761f3a3fca94706a629367c9b6effe7283beceefe3",
+    "hardware/datasheets/uBITX_V5.pdf": "224e5c91b98bcfea05d8078aa5d6d063cc36397b10f84767977cdedb5e9e6e51",
+    "hardware/digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "hardware/digi_box_pcb_layout.pdf": "cd35b19699b24f631b38a75073e3ee908f2874cecd4042da0be9b47c2b13a9ee",
+    "hardware/digi_box_schematic.pdf": "889a2853cf4a17733064bbf33a05d45787ea7439e642adb8f78d69ee28d372cd",
+    "hardware/digi_box_v1.0_gerbers.zip": "6303e27138a1ec6906de6e2b561e9b7cacbe3fe2d3e069172255dfb97e47b646",
+    "hardware/minimal_through_hole/DigiBoxMinimal.kicad_sym": "49cdcffdb3a43e3a75897c7de9aafe276d572e1a306b2c55484cefba68d79b0b",
+    "hardware/minimal_through_hole/bom.csv": "b9faacfcfdbb39a08f9607903f2f6a83b9ff481a43098d306463306b312e13f9",
+    "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_sch": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a",
+    "hardware/minimal_through_hole/digi_box_minimal_tht_pcb_layout.pdf": "13cccfaac2730a5b42bedc133efd7ff653e15523d67ca83d2b7c1e17bd2da7e8",
+    "hardware/minimal_through_hole/digi_box_minimal_tht_schematic.pdf": "cc2537a1770a67b89028b280b5ef71d454011c347793f608b498b0d3dda4f6dc",
+    "hardware/minimal_through_hole/digi_box_v1.1_minimal_through_hole_gerbers.zip": "f65b4da41dcc53d21a60c0664c26c9e9143fd52150a9ed84b7fc7f3b9eb48eaa",
+    "hardware/through_hole/digi_box_tht.kicad_sch": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c",
+    "hardware/through_hole/digi_box_tht_pcb_layout.pdf": "ec4cb3db089ab32ca66ceed2522064bc86ec6ce8564e19ee156a5cbc3dceaff7",
+    "hardware/through_hole/digi_box_tht_schematic.pdf": "96ea22551c75f5541df18b732991e38fcd191020e04d2602636b8b78eb68c467",
+    "hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip": "dcfd691c5c8d2ddfc1970af320a06c3449aba063600fb2091648af1dabeb71d5",
+    "hardware/through_hole/passives.csv": "ff74af286d2d5f306eca18fbd779ba8f9c0e43127be97512581138a56afd6e11"
+  },
+  "existing_minimal_project_sheet_filename_correction_preserved": true,
+  "inputs_sha256": {
+    "hardware/digi_box.kicad_pcb": "d14f4374fa816150e26708df1cb1fcedaf6d6a8b5e46748eb7739ab2b2edb38d",
+    "hardware/digi_box.kicad_sch": "c1aa8e67ac9d81bbd0bbc5c6aa537b5cd870c893e02fc1b807497f89b3daf421",
+    "hardware/digi_box.kicad_pro": "19b94cf116e1c87e436087c93e7eaa3b1740148887597ba75e64895b55c43842",
+    "hardware/through_hole/digi_box_tht.kicad_pcb": "db3c06328329c6e0a2a7326dfce52e9dbff704ffc27ddb5099e6a45549b96306",
+    "hardware/through_hole/digi_box_tht.kicad_sch": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c",
+    "hardware/through_hole/digi_box_tht.kicad_pro": "70236a753a9dd7426490cb99fa6a74c1aa2bfe577c87d1347928a4c802b608ca",
+    "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_pcb": "7df9e65686bd3c1eacc6e9fc388385a0853916f7bcc1ab653413dd6396235332",
+    "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_sch": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a",
+    "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_pro": "9fea13e92ff6f99e279ce6f74c9ebe13e3ec90ce5c7235b52bef924ed9564d63"
+  },
+  "model_files_sha256": {
+    "hardware/DigiBox.3dshapes/JST_VH_B3P-VH_1x03_P3.96mm_Vertical.step": "055f70e1df81fef878036259f2e045cf519b6726e18a95016f9a75d235169390",
+    "hardware/DigiBox.3dshapes/README.md": "d1cc46010b547edb0a0a460c0fae8b3feb191c0f7a59c10fa5de484a6d8fe06d",
+    "hardware/tools/generate_pot_header_model.py": "2bf94416acd55e5ed1241f1aaac458c18103e5b6673a10d742a231b6021fc455"
+  },
+  "limitations": "Simplified visual model omits manufacturing detail and cable plug; not a new enclosure or purchased-part fit qualification. Other components 3D models are outside this repair."
+}
