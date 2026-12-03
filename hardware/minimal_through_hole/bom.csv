@@ -1,0 +1,35 @@
+Reference,Qty,Value,Footprint,MPN,Manufacturer,Chosen_Distributor,Datasheet,Validated,DNP,Notes
+"C1,C103,C2",3,10u BP,DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm,UES1H100MPM,Nichicon,,https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf,,,"10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"
+"C3,C4",2,1n C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+C101,1,2u2 film,DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm,,,,,,,"User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity1 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."
+"C110,C111",2,100n,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+J1,1,TX PANEL POT / 10k,Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical,,,,,,,"Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."
+J2,1,RX PANEL POT / 10k,Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical,,,,,,,"Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."
+J101,1,TX AUDIO / LEFT,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Single TX audio channel: sound-card LEFT and PC return. Leave RIGHT disconnected; no L/R joining.
+J102,1,RECORD MIC,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Sound-card microphone input/return
+J103,1,UART / DTR ONLY,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,,,,,,"Harness pin1 USB +5V, pin2 GND_PC, pin3 normal active-LOW DTR#. No RTS or selection jumper."
+J104,1,RADIO,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,,,,,,Radio MIC/PTT/return
+J105,1,SPEAKER,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Floating radio speaker pair
+J106,1,RED PTT LED,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,"External red LED only: pin1 cathode/GND_PC, pin2 anode. No green indicator."
+J107,1,PTT ENABLE / OFF,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,External enable/OFF contact. Close1-2 to permit DTR PTT; open to disable optical/red feed. No CAT switching.
+J112,1,1S BATTERY,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,"Wire-entry pads: omit XH header; solder matching SM-2P pigtail. Pin1 BAT+, pin2 BAT-. Add enclosure strain relief."
+JP1,1,RX +,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,,,,,,
+JP2,1,RX -,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,,,,,,
+JP4,1,OPEN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,,,,,,
+Q1,1,BC557B,DigiBox:TO-92_Inline_Wide_HandSolder,BC557B,onsemi,,https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf,,,Active-LOW PTT high-side optical/red driver; driven by common-base BC547B Q3; no UART inversion required
+Q2,1,P2N2222AG,DigiBox:TO-92_Inline_Wide_HandSolder,P2N2222AG,onsemi,,https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf,,,
+Q3,1,BC547B,DigiBox:TO-92_Inline_Wide_HandSolder,BC547B,onsemi,,https://www.onsemi.com/pdf/datasheet/bc546-d.pdf,,,Common-base active-LOW TTL input; emitter to DTR through R110; base referenced by R117/R111; idle HIGH keeps Q3 off
+R1,1,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Single-channel TX series resistor; no left/right summing. Retained 1k value.
+"R4,R15",2,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R3,R6",2,100R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R9,R16,R119",3,4k7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R101,R5",2,680R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R110,1,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R111,1,1k8,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R112,1,270R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R114,R116,R118",3,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R117,1,2k7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R120,1,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R144,R115",2,2k2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"T1,T2",2,1:1 LM-NP-1001,DigiBox:Transformer_Bourns_LM-NP-1001-B1L,LM-NP-1001-B1L,Bourns,,https://www.bourns.com/pdfs/LMNPLP.pdf,,,
+U1,1,4N35 (Everlight),Package_DIP:DIP-6_W7.62mm,4N35,Everlight,,https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/4N2X_3X_H11AX.pdf,,,

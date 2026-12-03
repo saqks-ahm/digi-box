@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "DigiBox")(type "KiCad")(uri "${KIPRJMOD}/../DigiBox.pretty")(options "")(descr "Shared through-hole footprint references for Minimal Through Hole v1.1"))
+)

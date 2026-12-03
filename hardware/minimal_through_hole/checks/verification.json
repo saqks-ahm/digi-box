@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-03",
+  "revision": "v1.1",
+  "assembly_variant": "minimal_through_hole",
+  "project_directory": "hardware/minimal_through_hole",
+  "source_sha256": {
+    "digi_box_minimal_tht.kicad_pro": "41030a1c1d49c3a69afeb8b7048a0b72bd5e8ade6873337e47c0249736d64621",
+    "digi_box_minimal_tht.kicad_sch": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a",
+    "digi_box_minimal_tht.kicad_pcb": "9a33705c138df83e81301fef6846e37fe03c47c263e1f38a49699cbbfa879942"
+  },
+  "reference_schematic_path": "hardware/through_hole/digi_box_tht.kicad_sch",
+  "reference_schematic_sha256": "1a140ac6d1187e27777b21550e269f39e1745982703cc104ef9c0ddd89e2730c",
+  "removed_references": [
+    "C102",
+    "J110",
+    "J111",
+    "JP3",
+    "R113",
+    "R2",
+    "RV1",
+    "RV2"
+  ],
+  "connector_pin_remapping_from_v1_0": {
+    "J101": {
+      "1": "1",
+      "3": "2"
+    },
+    "J103": {
+      "1": "1",
+      "2": "2",
+      "3": "3"
+    },
+    "J106": {
+      "1": "1",
+      "3": "2"
+    },
+    "J107": {
+      "4": "1",
+      "6": "2"
+    }
+  },
+  "v1_0_native_CAD_libraries_and_exports_unchanged": true,
+  "original_mixed_LionCircuits_files_unchanged": true,
+  "board": {
+    "outline_mm": [
+      120,
+      90
+    ],
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "substrate": "FR-4",
+    "mask": "green",
+    "silkscreen": "white",
+    "marking": "Designed by VU3HZW v1.1",
+    "functional_positions": 47,
+    "mounting_holes": 4,
+    "SMD_positions": 0,
+    "fixed_resistors": 20,
+    "capacitors": 8,
+    "track_segments": 193,
+    "vias": 0,
+    "ground_pours": 4,
+    "rule_areas": 5,
+    "isolation_barrier_mm": 3,
+    "mount_centres_mm": [
+      [
+        5,
+        5
+      ],
+      [
+        115,
+        5
+      ],
+      [
+        5,
+        85
+      ],
+      [
+        115,
+        85
+      ]
+    ]
+  },
+  "verification": {
+    "native_KiCad": "10.0.8",
+    "native_ERC": 0,
+    "native_DRC": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "new_ignored_checks_or_exclusions": false,
+    "BOM_positions_match_native_XML": 47,
+    "pad_net_entries_match_native_XML": 117,
+    "net_partitions_match_planned_reduction": 39,
+    "no_SMD_footprints_or_pads": true,
+    "all_exported_holes_match_native_at_export_precision": true,
+    "drill_coordinate_resolution_mm": 0.001,
+    "maximum_drill_quantization_mm": 0.000462,
+    "drill_counts": {
+      "PTH": 117,
+      "NPTH": 4
+    },
+    "outline_closed": true,
+    "outline_centerlines_match_native": true,
+    "gerber_analysis_summary": {
+      "total_findings": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "gerber_layers_complete": true,
+    "gerber_alignment_passed": true,
+    "schematic_margin_violations": 0,
+    "PDF_pages": {
+      "schematic": 1,
+      "PCB_layout": 2
+    },
+    "PDF_paper_mm": [
+      297,
+      210
+    ],
+    "PCB_back_PDF_mirrored": true
+  },
+  "gerber_archive": "digi_box_v1.1_minimal_through_hole_gerbers.zip",
+  "gerber_members_sha256": {
+    "digi_box_minimal_tht-B_Cu.gbl": "1a6dd0c23793479f24a58104637a5a8189380ab2221eacac988d8ba4f4eb1570",
+    "digi_box_minimal_tht-B_Mask.gbs": "1162bac897528ec4907284c6347ed645a3e4addacb4e79b671726b1ef6e5c249",
+    "digi_box_minimal_tht-B_Silkscreen.gbo": "2f5879b00528f680e8e2930d3dc9f7de4232f5c44d36ab625b6b9ac55ebeaf43",
+    "digi_box_minimal_tht-Edge_Cuts.gm1": "f3e7abc7e262eba3aeeddaf15785a3a42eb14ab551041274c3ce6ad40a6e5c08",
+    "digi_box_minimal_tht-F_Cu.gtl": "0357181c32fc60d6dc678cfd6cc44b8af8c7ce441fd257028cae90dbf52c8bb5",
+    "digi_box_minimal_tht-F_Mask.gts": "de4db4d36696caf6edebdfc37a2bd1a08d1f3934cb362c4d811c1cd06667898a",
+    "digi_box_minimal_tht-F_Silkscreen.gto": "e2cc8322aeb2151aff577f68d23dd5d01c8e38b798b8dd18e4047da04cc4ec97",
+    "digi_box_minimal_tht-NPTH.drl": "c9d78b8b00f1c2741afcfc1caef6e870d44f5fae3e4679f057325ea825f1fe12",
+    "digi_box_minimal_tht-PTH.drl": "9f1185d61e3dd3f244a67da88f70e07a80497944d7ca2dc0d26e84decb7ee0ea",
+    "digi_box_minimal_tht-job.gbrjob": "650333c57194ce5e467a0b5ce8ba53307943bdc24f20442f25df5da4eb3d219f"
+  },
+  "gerber_job_size_note": "Job bbox includes 0.05 mm outline stroke; cutting centerlines are 120 x 90 mm.",
+  "scope": "Independent reduced circuit and fully through-hole layout. Native checks and export consistency do not establish actual purchased-part fit, module startup, enclosure fit or prototype RF/audio/PTT performance. No whole-radio/USB/software or new semiconductor-corner simulation is claimed.",
+  "physical_qualification_complete": false,
+  "fabrication_released": false,
+  "fabrication_order_placed": false,
+  "outputs_sha256": {
+    "DigiBoxMinimal.kicad_sym": "49cdcffdb3a43e3a75897c7de9aafe276d572e1a306b2c55484cefba68d79b0b",
+    "README.md": "e998131568a9df92ef14e9e999b1477f275ecbe90385f5dd80026a252b4e014b",
+    "bom.csv": "b9faacfcfdbb39a08f9607903f2f6a83b9ff481a43098d306463306b312e13f9",
+    "checks/drc.json": "77ef5fb1d3cab428a79b65a6ef3b6e4d86ce4358d552202a56346b6241835f29",
+    "checks/erc.json": "cb2a6a6d0d7cc2066e5ea4c22309316ea1e83f122ea9f5b14427eca234daa682",
+    "checks/netlist.xml": "a5140e806904143faca631d8f8bd077f6c56aa4995a9a45985c70dd4ebba684c",
+    "checks/page_margins.json": "f68f7e13ba563d4c1889f0a1de33401a22df313cd8d675c5cdc54dd79d2959a8",
+    "digi_box_minimal_tht_pcb_layout.pdf": "13cccfaac2730a5b42bedc133efd7ff653e15523d67ca83d2b7c1e17bd2da7e8",
+    "digi_box_minimal_tht_schematic.pdf": "cc2537a1770a67b89028b280b5ef71d454011c347793f608b498b0d3dda4f6dc",
+    "digi_box_v1.1_minimal_through_hole_gerbers.zip": "f65b4da41dcc53d21a60c0664c26c9e9143fd52150a9ed84b7fc7f3b9eb48eaa",
+    "fp-lib-table": "8d159e4a8f3370cbb4cf5d7211cd5ef2ed435b18000142014821bf0d657044c4",
+    "sym-lib-table": "0087b7d77352cafff70cfe04bbdf35b68ed1cc246ffebf8e3b5ca6ea6b6e1cb1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "paper": "A4 landscape, 297 x 210 mm",
+  "frame_mm": [
+    12,
+    12,
+    285,
+    198
+  ],
+  "evidence": "Rendered KiCad SVG stroke-font geometry from the same schematic as the PDF",
+  "text_groups_checked": 370,
+  "drawing_sheet_zone_labels_excluded": 20,
+  "violations": [],
+  "passed": true,
+  "schematic_sha256": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a"
+}

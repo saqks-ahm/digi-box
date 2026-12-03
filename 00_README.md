@@ -1,13 +1,16 @@
-# VU3HZW Digi Interface v1.0
+# VU3HZW Digi Interface
 
-The current design is a USB-connected digital-mode interface for uBITX v5 and similar homebrew radios. The electrical circuit is frozen. Two routed assembly options are available: the original 100 × 80 mm mixed SMD/through-hole board and a separate 120 × 90 mm all-through-hole board. Both retain separate PC-side and radio-side ground pours. Both pass native ERC, PCB DRC, connectivity and schematic-parity checks. The final assembly option has not been selected.
+The latest design is **Minimal Through Hole v1.1**, a separate 120 × 90 mm board with no CAT, one TX audio channel, front-panel pots only, DTR-only hardware PTT and no green power indicator. The red PTT indicator and PTT enable/OFF switch remain. Its [guide, pin schedules and verification](hardware/minimal_through_hole/README.md) describe the reduced circuit.
+
+The two frozen v1.0 options retain their original full circuit and exports. All three projects pass native ERC, PCB DRC, connectivity and schematic-parity checks. Physical qualification and the final fabrication choice remain open.
 
 | Assembly option | KiCad project | Manufacturing ZIP |
 |---|---|---|
-| Mixed SMD/through-hole, 100 × 80 mm | [Original project](hardware/digi_box.kicad_pro) | [Mixed-board Gerbers](hardware/digi_box_v1.0_gerbers.zip) |
-| All through-hole, 120 × 90 mm | [Through-hole project](hardware/through_hole/digi_box_tht.kicad_pro) | [Through-hole Gerbers](hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip) |
+| v1.0 mixed SMD/through-hole, 100 × 80 mm | [Original project](hardware/digi_box.kicad_pro) | [Mixed-board Gerbers](hardware/digi_box_v1.0_gerbers.zip) |
+| v1.0 all through-hole, 120 × 90 mm | [Through-hole project](hardware/through_hole/digi_box_tht.kicad_pro) | [Through-hole Gerbers](hardware/through_hole/digi_box_v1.0_through_hole_gerbers.zip) |
+| **v1.1 minimal through-hole, 120 × 90 mm** | [Minimal project](hardware/minimal_through_hole/digi_box_minimal_tht.kicad_pro) | [Minimal Gerbers](hardware/minimal_through_hole/digi_box_v1.1_minimal_through_hole_gerbers.zip) |
 
-The [through-hole option guide](hardware/through_hole/README.md) includes its drawings, passive-component list and verification records. The original native CAD and manufacturing outputs remain unchanged. The following main-project links refer to the original mixed board.
+The [through-hole option guide](hardware/through_hole/README.md) includes its drawings, passive-component list and verification records. The original native CAD and manufacturing outputs remain unchanged. The following main-project links and circuit description refer to the original v1.0 mixed board.
 
 LionCircuits files for SMT-only assembly of the original mixed board: [BOM.xlsx](BOM.xlsx) and [CPL.xlsx](CPL.xlsx). These specify 26 factory-fitted top-side SMD parts; the through-hole parts remain for customer assembly. Select the BOM/CPL worksheet when uploading; each workbook also includes project-specific Guidelines.
 

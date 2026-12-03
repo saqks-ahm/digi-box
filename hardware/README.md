@@ -1,6 +1,8 @@
-# Current hardware — VU3HZW Digi Interface v1.0
+# Hardware — VU3HZW Digi Interface
 
-This directory retains the original **100 × 80 mm mixed SMD/through-hole** option. The separate **120 × 90 mm all-through-hole** option is in [through_hole/](through_hole/README.md), with its own project, drawings and Gerber/drill ZIP. The final printing option is undecided. Both have the same circuit values and pin functions; the original native CAD and manufacturing outputs are unchanged.
+Latest design: [Minimal Through Hole v1.1](minimal_through_hole/README.md), with its own schematic, routed 120 × 90 mm board, BOM and manufacturing ZIP. It removes CAT, TX stereo mixing, onboard presets, RTS selection and the green LED; it retains the red indicator and PTT enable/OFF switch. Its connector pin schedules differ from v1.0.
+
+The description below applies to v1.0. This directory retains the original **100 × 80 mm mixed SMD/through-hole** option. The separate **120 × 90 mm all-through-hole** option is in [through_hole/](through_hole/README.md), with its own project, drawings and Gerber/drill ZIP. The final printing option is undecided. Both have the same circuit values and pin functions; the original native CAD and manufacturing outputs are unchanged.
 
 For LionCircuits SMT-only assembly of the original mixed board, use root [BOM.xlsx](../BOM.xlsx) and [CPL.xlsx](../CPL.xlsx), paired with the original mixed-board Gerber ZIP. The factory fits 26 top-side 1206 resistors/capacitors; all 29 through-hole references are marked DNP for customer assembly. This is an assembly-file preparation, not a final variant selection or order. Both workbooks' Guidelines explain coordinates, DNP scope and the missing solder-paste layer in the existing bare-board ZIP. [Export checks](checks/lioncircuits_assembly.json).
 

@@ -57,7 +57,8 @@ def main():
                 p=base/name
                 if not p.is_file() or digest(p)!=expected:
                     errors.append(f'Stale/missing variant artifact: {record} -> {name}')
-        if data['reference_schematic_sha256']!=digest(HARDWARE/'digi_box.kicad_sch'):
+        reference = ROOT/data.get('reference_schematic_path','hardware/digi_box.kicad_sch')
+        if data['reference_schematic_sha256']!=digest(reference):
             errors.append('Variant circuit comparison is stale: '+record)
         native=json.loads((base/'checks/drc.json').read_text())
         if any(native[k] for k in ['violations','unconnected_items','schematic_parity']):
