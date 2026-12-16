@@ -1,0 +1,66 @@
+name: Publish PCB prerelease
+
+on:
+  push:
+    tags:
+      - v1.0-mixed
+      - v1.0-through-hole
+      - v1.1-minimal-through-hole
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing PCB tag to package and publish
+        required: true
+        type: choice
+        options:
+          - v1.0-mixed
+          - v1.0-through-hole
+          - v1.1-minimal-through-hole
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pcb-release-${{ inputs.release_tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
+    steps:
+      - name: Check out the tagged design
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.release_tag || github.ref }}
+          persist-credentials: false
+      - name: Check repository and retained design evidence
+        run: python3 hardware/tools/check_project.py
+      - name: Prepare the selected variant
+        run: python3 hardware/tools/package_release.py --tag "$RELEASE_TAG" --output-dir dist
+      - name: Verify release checksums
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Publish prototype prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$RELEASE_TAG" in
+            v1.0-mixed|v1.0-through-hole|v1.1-minimal-through-hole) ;;
+            *) echo "Unsupported PCB tag" >&2; exit 1 ;;
+          esac
+          notes=".github/release-notes/${RELEASE_TAG}.md"
+          title=$(sed -n '1s/^# //p' "$notes")
+          assets=(dist/*)
+          gh release create "$RELEASE_TAG" "${assets[@]}" \
+            --verify-tag --title "$title" --notes-file "$notes" \
+            --prerelease --latest=false
+          gh release view "$RELEASE_TAG" --json url,isPrerelease,assets --jq \
+            '{url: .url, prerelease: .isPrerelease, assets: [.assets[].name]}'

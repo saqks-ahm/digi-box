@@ -203,7 +203,7 @@
   "fabrication_released": false,
   "physical_qualification_complete": false,
   "documents": [
-    "00_README.md",
+    "README.md",
     "01_PROJECT_BRIEF_AND_ARCHITECTURE.md",
     "02_SIGNAL_PATHS_AND_CONNECTORS.md",
     "03_BOM_AND_COMPONENTS.md",
@@ -225,7 +225,10 @@
     "hardware/README.md",
     "hardware/tools/README.md",
     "hardware/through_hole/README.md",
-    "hardware/minimal_through_hole/README.md"
+    "hardware/minimal_through_hole/README.md",
+    "CONTRIBUTING.md",
+    "THIRD_PARTY.md",
+    ".github/RELEASING.md"
   ],
   "review": {
     "date": "2026-12-01",
@@ -292,5 +295,14 @@
     "date": "2026-12-03",
     "evidence": "hardware/checks/pot_header_3d.json",
     "scope": "Only J1/J2 model paths changed in PCB sources. Original electrical, copper, placement, measurements and 2D exports are unchanged; retained reports/exports were not rerun unless the native DRC is explicitly fresh."
+  },
+  "public_release_preparation": {
+    "date": "2026-12-16",
+    "hardware_and_documentation_license": "CERN-OHL-P-2.0",
+    "project_utilities_license": "MIT",
+    "explicit_file_and_third_party_licenses_preserved": true,
+    "repository_visibility_not_changed": true,
+    "release_classification": "prototype prereleases",
+    "CAD_and_manufacturing_files_unchanged": true
   }
 }

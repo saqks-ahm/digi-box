@@ -1,5 +1,7 @@
 # Project tools
 
+For GitHub release assets, use `package_release.py` with one of the tags in [the release guide](../../.github/RELEASING.md). It copies reviewed manufacturing files and exports a board-only BOM from the retained native XML; it does not modify CAD. Generated packages belong in ignored `dist/` directories.
+
 The existing CAD-specific exporters/checkers default to the original mixed board in `hardware/`. The additional all-through-hole project has independent source/export bindings in `hardware/through_hole/checks/verification.json`; open/export its own native project when working on it. The new [Minimal Through Hole v1.1](../minimal_through_hole/README.md) has a reduced circuit and its own `checks/verification.json`; use its own native project and pin schedule. The portable `check_project.py` audits all three projects' retained source/output hashes. The fixed v1.0 component/connection checks and LionCircuits exporter do not apply to v1.1. The all-through-hole layout must not be checked against the mixed board's fixed placement baseline.
 
 The tools read native CAD and write derived reports/PDFs. None regenerates the schematic or board. Run from any working directory; paths resolve relative to the script. Native KiCad remains the source of truth.

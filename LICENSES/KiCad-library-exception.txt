@@ -1,0 +1,11 @@
+KiCad library licence exception
+
+The KiCad libraries are licensed under Creative Commons Attribution-ShareAlike
+4.0 International, with the following exception:
+
+To the extent that the creation of electronic designs that use 'Licensed Material'
+can be considered to be 'Adapted Material', then the copyright holder waives
+article 3 of the license with respect to these designs and any generated files
+which use data provided as part of the 'Licensed Material'.
+
+Source: https://www.kicad.org/libraries/license/

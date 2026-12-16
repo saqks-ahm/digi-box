@@ -35,3 +35,24 @@ __pycache__/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Release packages are built from tracked, reviewed source files.
+/dist/
+/build/
+
+# KiCad's rebuildable footprint metadata and editor temporary files.
+fp-info-cache
+*.swp
+*.swo
+*~
+*.tmp
+
+# Python tool caches.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Additional machine-local tooling and SSH configuration.
+/.ssh/
+/.idea/
+/.vscode/settings.json

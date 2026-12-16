@@ -12,7 +12,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 HARDWARE = ROOT/'hardware'
-SKIP = {'.agents','.git','.codex','.aws','.venv','__pycache__'}
+SKIP = {'.agents','.git','.codex','.aws','.venv','__pycache__','dist','build'}
 
 
 def digest(path):
