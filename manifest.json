@@ -228,7 +228,8 @@
     "hardware/minimal_through_hole/README.md",
     "CONTRIBUTING.md",
     "THIRD_PARTY.md",
-    ".github/RELEASING.md"
+    ".github/RELEASING.md",
+    "hardware/simplified/README.md"
   ],
   "review": {
     "date": "2026-12-01",
@@ -285,10 +286,25 @@
       "SMD_passives": 0,
       "gerber_archive": "hardware/minimal_through_hole/digi_box_v1.1_minimal_through_hole_gerbers.zip",
       "verification": "hardware/minimal_through_hole/checks/verification.json"
+    },
+    "simplified": {
+      "name": "DigiBox Simplified",
+      "revision": "Initial",
+      "independent_circuit": true,
+      "directory": "hardware/simplified",
+      "project": "hardware/simplified/digi_box_simplified.kicad_pro",
+      "outline_mm": [
+        120,
+        90
+      ],
+      "SMD_passives": 0,
+      "verification": "hardware/simplified/checks/verification.json",
+      "control": "Direct Raduino USB CAT and PTT; no PCB control or power circuitry",
+      "gerber_archive": null
     }
   },
   "battery_assembly": "Solder matching SM-2P pigtail into existing J112 holes; omit XH header; pin1 BAT+, pin2 BAT-; enclosure strain relief required.",
-  "active_design_variant": "minimal_through_hole",
+  "active_design_variant": "simplified",
   "minimal_design_authority": "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_sch",
   "baseline_scope": "Top-level v1.0 revision, circuit details, board counts, hardware paths and source hashes describe the original mixed board; minimal v1.1 has independent source/output bindings.",
   "model_only_update": {
@@ -304,5 +320,6 @@
     "repository_visibility_not_changed": true,
     "release_classification": "prototype prereleases",
     "CAD_and_manufacturing_files_unchanged": true
-  }
+  },
+  "simplified_design_authority": "hardware/simplified/digi_box_simplified.kicad_sch"
 }

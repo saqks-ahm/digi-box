@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-17",
+  "name": "DigiBox Simplified",
+  "revision": "Initial",
+  "assembly_variant": "simplified",
+  "project_directory": "hardware/simplified",
+  "source_sha256": {
+    "digi_box_simplified.kicad_pro": "3de35f13381b59b0893596ca6c7e8c02397dc60b15636748ff85ee994151ac0f",
+    "digi_box_simplified.kicad_sch": "d7172407ca78becfc8f21ae5d4cfd70229e36bf26951c1c2113bd514b02a8197",
+    "digi_box_simplified.kicad_pcb": "4f1afae0d735f14eec8fb2b511d05d287d53eef957e2c521daf98b6d53d1f68c"
+  },
+  "reference_schematic_path": "hardware/minimal_through_hole/digi_box_minimal_tht.kicad_sch",
+  "reference_schematic_sha256": "683012f0312014eecfd6d0577a4fe78817462edae1065203b7539b7ebc2ce10a",
+  "reference_netlist_sha256": "a5140e806904143faca631d8f8bd077f6c56aa4995a9a45985c70dd4ebba684c",
+  "removed_references": [
+    "C110",
+    "C111",
+    "J103",
+    "J106",
+    "J107",
+    "J112",
+    "Q1",
+    "Q2",
+    "Q3",
+    "R110",
+    "R111",
+    "R112",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R120",
+    "U1"
+  ],
+  "connector_pin_remapping": {
+    "J104": {
+      "old_1": "new_1 MIC",
+      "old_2": "removed PTT",
+      "old_3": "new_2 GND_RADIO"
+    }
+  },
+  "board": {
+    "outline_mm": [
+      120,
+      90
+    ],
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "functional_positions": 27,
+    "mounting_holes": 4,
+    "SMD_positions": 0,
+    "fixed_resistors": 10,
+    "capacitors": 6,
+    "audio_transformers": 2,
+    "cable_headers": 6,
+    "setup_headers": 3,
+    "track_segments": 76,
+    "vias": 0,
+    "ground_pours": 4,
+    "isolation_barrier_mm": 3,
+    "size_choice": "Existing Minimal board outline and audio placement retained; no enclosure-size reduction claimed."
+  },
+  "verification": {
+    "native_KiCad": "10.0.8",
+    "native_ERC": 0,
+    "native_DRC": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "new_ignored_checks_or_exclusions": false,
+    "BOM_positions_match_native_XML": 27,
+    "pad_net_entries_match_native_XML": 68,
+    "net_partitions_match_reference_audio": 23,
+    "all_retained_audio_values_and_footprints_unchanged_except_J104": true,
+    "no_SMD_pads": true,
+    "no_active_components_or_PCB_power_input": true,
+    "schematic_margin_violations": 0,
+    "PDF_pages": {
+      "schematic": 1,
+      "PCB_layout": 2
+    },
+    "PDF_paper_mm": [
+      297,
+      210
+    ],
+    "PCB_back_PDF_mirrored": true
+  },
+  "firmware_basis": {
+    "stock_v5_1_source_supports_CAT_PTT": true,
+    "KD8CEC_source_supports_CAT_PTT": true,
+    "physical_CAT_or_USB_test_performed": false
+  },
+  "scope": "Native CAD and exact reference audio-connectivity checks. Does not qualify actual parts, audio performance, CAT/USB operation, RF immunity, startup, enclosure fit or radio compatibility. Direct Raduino USB may join computer/radio grounds externally.",
+  "trust_summary": {
+    "confidence": "deterministic",
+    "evidence_sources": [
+      "native KiCad ERC/DRC with schematic parity",
+      "complete native XML audio-net partition comparison",
+      "complete native PCB pad/value/footprint comparison"
+    ],
+    "physical_qualification_claimed": false
+  },
+  "physical_qualification_complete": false,
+  "fabrication_released": false,
+  "fabrication_order_placed": false,
+  "outputs_sha256": {
+    "DigiBoxSimplified.kicad_sym": "f9e7a845e061559ffb3d1cbd2770c82a212c797c1c5a571ade1819240c9ff482",
+    "README.md": "b68bb715686af7762fafff98bfaa426dea708abb5b3701efda654fa4cb590d24",
+    "bom.csv": "cc33af74cd88e641f1fd34da398d566a421f587534772c3f036c971cd4b7aff0",
+    "checks/drc.json": "89b13f92bb10ea74144888d04e916a626c50b1be04dd3a06ef01164d40071288",
+    "checks/erc.json": "daab75bfe34e2488000cdfa43b2802133525032ef3f9e7ec71b908ed4788dbfc",
+    "checks/netlist.xml": "bdfe73a3f9062c0d212dc17f13db04df6bbbb03c56f150c2abc6bb5472c39c36",
+    "checks/page_margins.json": "973c97c4f6bc4a2a56a7a3df84a4ef7e185967ba29e0b3b398acb2c1523f6368",
+    "digi_box_simplified_pcb_layout.pdf": "580e5ed4de5a770a6fd1bd6bc085005d56de0ca0ab0a54df5f484990ae7c76d3",
+    "digi_box_simplified_schematic.pdf": "1dbe02926ac40bcb9265305833e20f02358d5de32cf67612c792c5e73b98b0aa",
+    "fp-lib-table": "050e201bba7015b32b183d6095d70cc934aaef92ec9fd0d3ceb0b8db81626b80",
+    "sym-lib-table": "2c069e7e87dc246fb5966cc5e694a77ee2e8d7563df9a89461f7c96b8f1bb80e"
+  },
+  "existing_three_variants_unchanged": true,
+  "gerber_archive": null
+}

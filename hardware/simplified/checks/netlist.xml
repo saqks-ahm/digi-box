@@ -1,0 +1,1463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>\\wsl.localhost\Ubuntu\home\devmode\projects\digi-box\hardware\simplified\digi_box_simplified.kicad_sch</source>
+    <date>2026-12-17T12:02:09</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>VU3HZW DigiBox Simplified</title>
+        <company>VU3HZW</company>
+        <rev>Initial</rev>
+        <date>2026-12-17</date>
+        <source>digi_box_simplified.kicad_sch</source>
+        <comment number="1" value="Passive audio PCB / direct Raduino USB CAT + PTT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C1</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C1" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C1"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>794dcd30-0ac5-56dd-a988-eeb997ca43bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C2</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C2" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C2"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08b33536-b425-5b24-adfb-669bad07b86c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1n C0G</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1e-09 F</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">C3</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C3" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1e-09 F"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="C3"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d155c2b-5e61-50e0-8c62-01e1d1d6912b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1n C0G</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1e-09 F</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">C4</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C4" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1e-09 F"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="C4"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7888c001-86c5-5476-b636-749ef6338f83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C101">
+      <value>2u2 film</value>
+      <footprint>DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2.2e-06 F</field>
+        <field name="BOM Comments">User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity1 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection.</field>
+        <field name="Design Record Alias">C101</field>
+        <field name="Footprint Status">Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified</field>
+        <field name="Voltage Rating">400 V</field>
+        <field name="Supplier URL">https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/</field>
+        <field name="Supplier">RoboComp</field>
+        <field name="Tolerance">5%</field>
+        <field name="Supplier PN">RC-3216</field>
+        <field name="Footprint">DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C101" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2.2e-06 F"/>
+      <property name="BOM Comments" value="User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity1 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."/>
+      <property name="Design Record Alias" value="C101"/>
+      <property name="Footprint Status" value="Assigned from supplier-listed pitch/body; 1.2mm drill and courtyard are engineering allowances; actual fit unverified"/>
+      <property name="Voltage Rating" value="400 V"/>
+      <property name="Supplier URL" value="https://robocomp.in/product/2-2uf-400v-2200nf-225j-myler-polyester-film-capacitor/"/>
+      <property name="Supplier" value="RoboComp"/>
+      <property name="Tolerance" value="5%"/>
+      <property name="Supplier PN" value="RC-3216"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbd7d3a0-1fca-5eb4-a434-d7c102e6e1b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>10u BP</value>
+      <footprint>DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</footprint>
+      <datasheet>https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</datasheet>
+      <fields>
+        <field name="MPN">UES1H100MPM</field>
+        <field name="Manufacturer">Nichicon</field>
+        <field name="Specification">1e-05 F</field>
+        <field name="BOM Comments">10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match</field>
+        <field name="Design Record Alias">C103</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm</field>
+        <field name="Datasheet">https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="C103" description=""/>
+      <property name="MPN" value="UES1H100MPM"/>
+      <property name="Manufacturer" value="Nichicon"/>
+      <property name="Specification" value="1e-05 F"/>
+      <property name="BOM Comments" value="10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"/>
+      <property name="Design Record Alias" value="C103"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>effe2123-6df8-5cca-800c-2b19d0c62347</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>TX PANEL POT / 10k</value>
+      <footprint>Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset.</field>
+        <field name="Design Record Alias">J1</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."/>
+      <property name="Design Record Alias" value="J1"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44cd048c-3354-52d1-a7d6-1ce5bd38c5c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>RX PANEL POT / 10k</value>
+      <footprint>Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">3 contacts</field>
+        <field name="BOM Comments">Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset.</field>
+        <field name="Design Record Alias">J2</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J2" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="3 contacts"/>
+      <property name="BOM Comments" value="Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."/>
+      <property name="Design Record Alias" value="J2"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>442b2ef4-28a7-5afd-b81a-91061bb6c4f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>TX AUDIO / LEFT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Single TX audio channel: sound-card LEFT and PC return. Leave RIGHT disconnected; no L/R joining.</field>
+        <field name="Design Record Alias">J101</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J101" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Single TX audio channel: sound-card LEFT and PC return. Leave RIGHT disconnected; no L/R joining."/>
+      <property name="Design Record Alias" value="J101"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98c8ff0b-e4e6-5b38-af65-2e7d29b62073</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>RECORD MIC</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Sound-card microphone input/return; ; </field>
+        <field name="Design Record Alias">J102</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J102" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Sound-card microphone input/return; ; "/>
+      <property name="Design Record Alias" value="J102"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>640f70c0-f457-5e54-a946-0ed9fdff4657</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J104">
+      <value>RADIO MIC</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Audio only: pin1 radio MIC, pin2 GND_RADIO. No hardware PTT contact; CAT/PTT uses direct Raduino USB.</field>
+        <field name="Design Record Alias">J104</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J104" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Audio only: pin1 radio MIC, pin2 GND_RADIO. No hardware PTT contact; CAT/PTT uses direct Raduino USB."/>
+      <property name="Design Record Alias" value="J104"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6333a969-cf8b-50f9-9426-351a60a40009</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J105">
+      <value>SPEAKER</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2 contacts</field>
+        <field name="BOM Comments">Floating radio speaker pair; ; </field>
+        <field name="Design Record Alias">J105</field>
+        <field name="Footprint Status">Pending physical part selection</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="J105" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2 contacts"/>
+      <property name="BOM Comments" value="Floating radio speaker pair; ; "/>
+      <property name="Design Record Alias" value="J105"/>
+      <property name="Footprint Status" value="Pending physical part selection"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c3cec25-df0e-50a9-9134-05b70609da94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>RX +</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2x3 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP1</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="JP1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2x3 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP1"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eee5c3a8-e40e-5241-af50-503d06923a24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>RX -</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2x3 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP2</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="JP2" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2x3 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP2"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3218fbb1-60fd-573c-98b3-365adf0ba7b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP4">
+      <value>OPEN</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1x2 pins,2.54mm</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">JP4</field>
+        <field name="Footprint Status">Provisional standard footprint; check before layout</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="JP4" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1x2 pins,2.54mm"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="JP4"/>
+      <property name="Footprint Status" value="Provisional standard footprint; check before layout"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a71c73a-5603-5e65-a3a9-9dfce032fff1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">Single-channel TX series resistor; no left/right summing. Retained 1k value.</field>
+        <field name="Design Record Alias">R1</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R1" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="Single-channel TX series resistor; no left/right summing. Retained 1k value."/>
+      <property name="Design Record Alias" value="R1"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>258c09c1-07ef-568b-bc3f-28cc09c333d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">100 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R3</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R3" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="100 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R3"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f467eccc-dd11-54d1-b8fd-3531d53a87b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R4</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R4" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R4"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e838ec0b-5e6a-5f29-998f-5d655af52c6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>680R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">680 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R5</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R5" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="680 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R5"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9966e785-7785-5452-acfa-d1794efe5760</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">100 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R6</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R6" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="100 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R6"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b091958f-c503-56ed-96f9-01f8e10e10cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4k7</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">4700 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R9</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R9" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="4700 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R9"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2dba425f-89d4-56e5-b463-61a4a507b21f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">1000 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R15</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R15" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="1000 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R15"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cda537e-b08f-521c-b9a6-9edcb99909d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>4k7</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">4700 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R16</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R16" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="4700 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R16"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>222cd68b-3637-5543-b562-2fd772a307b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>680R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">680 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R101</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R101" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="680 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R101"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bde02d6-2a6e-5f55-a86e-de42e8d6c6a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R144">
+      <value>2k2</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Manufacturer"/>
+        <field name="Specification">2200 ohm</field>
+        <field name="BOM Comments">Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.</field>
+        <field name="Design Record Alias">R144</field>
+        <field name="Footprint Status">Standard through-hole reference package; verify purchased part fit</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="R144" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="Specification" value="2200 ohm"/>
+      <property name="BOM Comments" value="Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify."/>
+      <property name="Design Record Alias" value="R144"/>
+      <property name="Footprint Status" value="Standard through-hole reference package; verify purchased part fit"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24f299f6-0a5b-5605-be9a-74ca9021b168</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T1">
+      <value>1:1 LM-NP-1001</value>
+      <footprint>DigiBox:Transformer_Bourns_LM-NP-1001-B1L</footprint>
+      <datasheet>https://www.bourns.com/pdfs/LMNPLP.pdf</datasheet>
+      <fields>
+        <field name="MPN">LM-NP-1001-B1L</field>
+        <field name="Manufacturer">Bourns</field>
+        <field name="Specification">Bourns LM-NP-1001-B1L,1:1</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">T1</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:Transformer_Bourns_LM-NP-1001-B1L</field>
+        <field name="Datasheet">https://www.bourns.com/pdfs/LMNPLP.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="T1" description=""/>
+      <property name="MPN" value="LM-NP-1001-B1L"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="Specification" value="Bourns LM-NP-1001-B1L,1:1"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="T1"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>006767bb-351a-5cf8-9862-a750e25ca77c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T2">
+      <value>1:1 LM-NP-1001</value>
+      <footprint>DigiBox:Transformer_Bourns_LM-NP-1001-B1L</footprint>
+      <datasheet>https://www.bourns.com/pdfs/LMNPLP.pdf</datasheet>
+      <fields>
+        <field name="MPN">LM-NP-1001-B1L</field>
+        <field name="Manufacturer">Bourns</field>
+        <field name="Specification">Bourns LM-NP-1001-B1L,1:1</field>
+        <field name="BOM Comments">; ; </field>
+        <field name="Design Record Alias">T2</field>
+        <field name="Footprint Status">Manufacturer drawing checked; physical fit pending</field>
+        <field name="Footprint">DigiBox:Transformer_Bourns_LM-NP-1001-B1L</field>
+        <field name="Datasheet">https://www.bourns.com/pdfs/LMNPLP.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DigiBoxSimplified" part="T2" description=""/>
+      <property name="MPN" value="LM-NP-1001-B1L"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="Specification" value="Bourns LM-NP-1001-B1L,1:1"/>
+      <property name="BOM Comments" value="; ; "/>
+      <property name="Design Record Alias" value="T2"/>
+      <property name="Footprint Status" value="Manufacturer drawing checked; physical fit pending"/>
+      <property name="Sheetname" value="digi_box_simplified"/>
+      <property name="Sheetfile" value="digi_box_simplified.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72e87592-3dca-51ef-b044-0583e2cc46aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="DigiBoxSimplified" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="C101">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">2u2 film</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="C103">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u BP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1n C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1n C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LOW_/_GND" type="passive"/>
+        <pin num="2" name="WIPER" type="passive"/>
+        <pin num="3" name="HIGH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J101">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">TX AUDIO / LEFT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUDIO" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J102">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MIC" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J104">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MIC" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J105">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SPK_+" type="passive"/>
+        <pin num="2" name="SPK_-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">3 contacts</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LOW_/_GND" type="passive"/>
+        <pin num="2" name="WIPER" type="passive"/>
+        <pin num="3" name="HIGH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="JP1">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">2x3 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="JP2">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">2x3 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="JP4">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">1x2 pins,2.54mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R101">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">680R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R144">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2k2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R16">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">680R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4k7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="T1">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">LM-NP-1001-B1L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DigiBoxSimplified" part="T2">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">LM-NP-1001-B1L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="DigiBoxSimplified">
+      <uri>${KIPRJMOD}/DigiBoxSimplified.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/TX_DRIVE" class="Default">
+      <node ref="J1" pin="2" pinfunction="WIPER_2" pintype="passive"/>
+      <node ref="T1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/TX_LEVEL_HIGH" class="Default">
+      <node ref="J1" pin="3" pinfunction="HIGH_3" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="3" name="GND_PC" class="Default">
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="LOW_/_GND_1" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="LOW_/_GND_1" pintype="passive"/>
+      <node ref="R144" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="T2" pin="8" pinfunction="8_8" pintype="passive"/>
+    </net>
+    <net code="4" name="GND_RADIO" class="Default">
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J104" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T1" pin="8" pinfunction="8_8" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(C1-Pad1)" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(C2-Pad1)" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(C101-Pad2)" class="Default">
+      <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(C103-Pad1)" class="Default">
+      <node ref="C103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(C103-Pad2)" class="Default">
+      <node ref="C103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(J2-HIGH)" class="Default">
+      <node ref="J2" pin="3" pinfunction="HIGH_3" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T2" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(J2-WIPER)" class="Default">
+      <node ref="J2" pin="2" pinfunction="WIPER_2" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(J101-AUDIO)" class="Default">
+      <node ref="C101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="AUDIO_1" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(J102-MIC)" class="Default">
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="MIC_1" pintype="passive"/>
+      <node ref="JP4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(J104-MIC)" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J104" pin="1" pinfunction="MIC_1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(J105-SPK_+)" class="Default">
+      <node ref="J105" pin="1" pinfunction="SPK_+_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="JP1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(J105-SPK_-)" class="Default">
+      <node ref="J105" pin="2" pinfunction="SPK_-_2" pintype="passive"/>
+      <node ref="JP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JP2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="JP2" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(JP1-Pad4)" class="Default">
+      <node ref="JP1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(JP1-Pad6)" class="Default">
+      <node ref="JP1" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(JP2-Pad2)" class="Default">
+      <node ref="JP2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="T2" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(JP2-Pad4)" class="Default">
+      <node ref="JP2" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(JP2-Pad6)" class="Default">
+      <node ref="JP2" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(JP4-Pad2)" class="Default">
+      <node ref="JP4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R144" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(R101-Pad1)" class="Default">
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="T1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+  </nets>
+</export>

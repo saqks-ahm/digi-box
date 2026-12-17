@@ -1,6 +1,6 @@
 # Contributing to Digi Box
 
-Please identify the exact board in an issue or pull request: full mixed v1.0, full through-hole v1.0, or minimal through-hole v1.1. The minimal circuit has different connections; results from one variant do not automatically apply to the others.
+Please identify the exact board in an issue or pull request: full mixed v1.0, full through-hole v1.0, minimal through-hole v1.1, or DigiBox Simplified. The reduced circuits have different connections; results from one variant do not automatically apply to the others.
 
 ## Hardware changes
 

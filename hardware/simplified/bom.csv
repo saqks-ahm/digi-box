@@ -1,0 +1,19 @@
+Reference,Qty,Value,Footprint,MPN,Manufacturer,Chosen_Distributor,Datasheet,Validated,DNP,Notes
+"C1,C2,C103",3,10u BP,DigiBox:C_Radial_Bipolar_D8.0mm_P3.50mm,UES1H100MPM,Nichicon,,https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ues.pdf,,,"10uF bipolar/non-polar electrolytic; 50V +/-20%; radial THT; D8x11.5mm nominal, P3.5mm; D8.5x13mm maximum body; straight-lead bulk reference; no polarity; substitute dimensions must match"
+"C3,C4",2,1n C0G,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+C101,1,2u2 film,DigiBox:C_Film_RoboComp_RC3216_L22.0mm_W7.0mm_P20.00mm,,,,,,,"User-selected RoboComp RC-3216 2.2uF 400V 225J non-polar polyester film THT; quantity1 per PCB. Supplier-listed pitch20mm, body22x7x12mm. Manufacturer/MPN unspecified. Round2.4mm pads and1.2mm holes are engineering allowances, not supplier-verified lead fit. Confirm actual fit/lead diameter and tolerances before fabrication. Supersedes Robu selection."
+J1,1,TX PANEL POT / 10k,Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical,,,,,,,"Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."
+J2,1,RX PANEL POT / 10k,Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical,,,,,,,"Required external 10k LINEAR front-panel pot. Pin1 LOW/GND_PC, pin2 WIPER, pin3 HIGH. No onboard preset."
+J101,1,TX AUDIO / LEFT,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Single TX audio channel: sound-card LEFT and PC return. Leave RIGHT disconnected; no L/R joining.
+J102,1,RECORD MIC,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Sound-card microphone input/return
+J104,1,RADIO MIC,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,"Audio only: pin1 radio MIC, pin2 GND_RADIO. No hardware PTT contact; CAT/PTT uses direct Raduino USB."
+J105,1,SPEAKER,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,,Floating radio speaker pair
+JP1,1,RX +,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,,,,,,
+JP2,1,RX -,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,,,,,,
+JP4,1,OPEN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,,,,,,
+"R1,R4,R15",3,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.; Single-channel TX series resistor; no left/right summing. Retained 1k value.
+"R3,R6",2,100R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R5,R101",2,680R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"R9,R16",2,4k7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+R144,1,2k2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,,Through-hole assembly option; same electrical value/rating. Exact purchased dimensions remain to verify.
+"T1,T2",2,1:1 LM-NP-1001,DigiBox:Transformer_Bourns_LM-NP-1001-B1L,LM-NP-1001-B1L,Bourns,,https://www.bourns.com/pdfs/LMNPLP.pdf,,,
